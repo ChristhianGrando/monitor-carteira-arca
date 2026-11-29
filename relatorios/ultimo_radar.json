@@ -1,72 +1,23 @@
 [
   {
-    "titulo": "Prévia da inflação: IPCA-15 fica em 0,22% em novembro - Agência Brasil",
-    "resumo": "Prévia da inflação: IPCA-15 fica em 0,22% em novembro Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0JLYzU4MDZUeENEZGJ2TkFGbUxadmVnUHhSNXBIQXRyRFJuR0NwRnMtQVBWSzktbE1LcVlrUF8zMDdObUU0Qk5QcVRVRWNLV2lnZGpNZ1pkc3RTY0RlZHF5ZjdISVJxalhSenNWM3RucHZoOE1aOXFnRUl6dVBCRTFSU1Y5bXk3VUw4RlN6aUlSQUxoTVc3bnJKNEZSWGZNLXNDZjNLWmhzVW9ZTlYzSEhYeWZyaXZhenBoT1F3eUdrQnVSdVpN?oc=5",
-    "fonte": "Agência Brasil",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "faa183f931f32e16175ec0c7d56c796807a2e9e4db0c71210302af674412b544",
+    "titulo": "O que a Folha pensa: Megarrede de satélites de Musk leva riscos ao espaço - Folha de S.Paulo",
+    "resumo": "O que a Folha pensa: Megarrede de satélites de Musk leva riscos ao espaço Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmNjWV9lVnJBblNlSlZpbjJHdDZ6NHd2cjFRNUtHUm9BY29XR25Jb01FSUF3NEtBYzdmcXFUdUJ3UFhhRnFHcFhER05Ya0lkbnZsZWNjeEhRalpfeGtVRUtJWWgzWkNjMzNDNXpoVEoyWDd5S0ZudjhZT3EtMEc1bUNfV051eDRkQ1lhMG5qX2lKajJLRFViWHM4ekR1UUxJMmt1cS11bw?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "chave": "b08a866b019e38a2df096cae97be6044f9e4c0a561a067dd1757f170ceeb0329",
     "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
+      "SPCX34"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Ativos Internacionais"
     ],
-    "score": 12,
+    "score": 9,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "tem linguagem de risco/queda/alerta"
     ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Fórum Pix projeta avanços para 2027 - Banco Central do Brasil",
-    "resumo": "Fórum Pix projeta avanços para 2027 Banco Central do Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlZEE4Rmt4RVpXRjFEVTFEVWI4SFgtZmJqdDU1U3llYzdGYm9XRWM1MTJhYWJ6Vi01Sl96eTE3MnVCaU1ZbzlnMzcwTU1sVGZmXzJ6Y0VmMTNNQW53aUV4ZA?oc=5",
-    "fonte": "Banco Central do Brasil",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "4333f5fe483889c3dd9cd7724a6a8feadc6412d9416ccee844a75b1afc8befab",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "O que muda no rotativo do cartão de crédito com as novas medidas do Banco Central? Entenda - O GLOBO",
-    "resumo": "O que muda no rotativo do cartão de crédito com as novas medidas do Banco Central? Entenda O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV0ZKM2F5ZUVzNjd1V2RzcV9NS0NIRDlKNUNFWmZ6LTE3eUM4LWVURTk1NEhvaFc1cGhGelZnR2szT0FzMEttdFdvSm95TVZCRk5Pb2t1bTRLQkd4Vk1TT0Y1WDk3Q0s2cTVUOFFiMTBzLXh4cVo4SlJTb3ZWUkcyM3E4aFRaRHNEUEt3aDdXWEJ3ZHltVFJjTV92RlRXVE01eThzd2kwTDZYZFJKVHNrYlpSejJiUUdtSDNweGR1SGNPLXk3MC12cndHVTNKYzVCZ3dEa1o5LUw4aWJYNDZ0VWlYZXFfNVF2S3IxMmJB0gH8AUFVX3lxTFBROEFDeUZ4b1JhNjNhMm9jeG5KSEhaeG5nZFpUaklzMmRvSEx4Ni1DT184Qi1IWk5BWGpDRUtrNldGZzhLcWRBb055Vno1eWNBOGpwVkJrbDh2WEdpUHVtZUtPM2NsOGJSVlVnNUxTcV85WUp0N2phV1FhMzVEZVEwXzJGRVQ0eXozYW5Pb29SRU14S0J5bWd2aTlZRGJGd09GbWtBYjhlZGFra2tLVm1UbnRydEZhMU1iSHVDUWZhMGhjNE9nSnVxSktySHI1dUtHVmdwSVdrOTRBZHRqOWNjanljUDlJc2xRNFR0Y05ndERqaWlLRXd5UVFWUw?oc=5",
-    "fonte": "O GLOBO",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "d7048d9d8a01c7ff62261d8e1057ac5b64e4740ac7cadd546c0973ca5fdeb7f0",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
+    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]

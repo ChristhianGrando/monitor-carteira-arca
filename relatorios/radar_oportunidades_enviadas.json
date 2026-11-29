@@ -1,21 +1,6 @@
 [
   {
     "data_envio": "2026-09-24 22:24:35",
-    "chave": "dfa7a5cd37dfaa544c11514ded3cfb84b73a529ac020be0dffc8a7aefec25188",
-    "titulo": "Ibovespa cai em movimento de aversão ao risco e de olho em preço do petróleo - VEJA",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlRtajlKa2NaOXh1WnB4T3UyZVB2bU1rTFlxa2RhZTVkR2FuelJHQzNMbUltdzZpQ3BsODF5VkRmV2FQSFdyQUVSVTlLTHZIX2FxOHB4bU55ajNEMmVFTm5JLXVrNlF0LU1zemdaYU1Kb3hUYjF0M0tuWktNQ3ktaWUyQ0RqQjZVa0FWTndvZF8wZFg2RXJhQ3QyWXFfV0xVNGw3SGp1RDRfZndleTc3a1NR?oc=5",
-    "fonte": "VEJA",
-    "score": 12,
-    "tipo": "Risco / Atenção",
-    "ativos": [
-      "IBOB11"
-    ],
-    "classes": [
-      "Ações Brasil"
-    ]
-  },
-  {
-    "data_envio": "2026-09-24 22:24:35",
     "chave": "b444505787d2a7ec2debbaf8aeeb8fac1aa7f7667f6e7145c109bb9422e2dd81",
     "titulo": "Ibovespa cai aos 183 mil pontos com saída de ativos de risco no exterior - Jornal do Comércio",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ2dWME5UQ2ZqcWxtLTlMdGlqZXhKQ3hadVQ0U2QwM0hUWU0xbkY2WHdkN3lrcnp0ZE9PM0RCaTRlUUJtdVlYbHF1RFJiOVJVLURUS01QUkZCRGc4YXZlVmZOeHRrTDNpdWJadmNCRnAtbmNyY1drcTMtUHRYUjJKOUtOVUM0a1kyRHB2OUtMeUF2d3J3ekV3aXJpVDZ2b01QTFU1a0NKR1EwaFlmalNzZnlvTXdmQUJvSXhSdnBZa0ZETldaQXJaOTRzSGxKbDVi?oc=5",
@@ -17172,6 +17157,21 @@
     ],
     "classes": [
       "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-11-29 08:47:23",
+    "chave": "b08a866b019e38a2df096cae97be6044f9e4c0a561a067dd1757f170ceeb0329",
+    "titulo": "O que a Folha pensa: Megarrede de satélites de Musk leva riscos ao espaço - Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmNjWV9lVnJBblNlSlZpbjJHdDZ6NHd2cjFRNUtHUm9BY29XR25Jb01FSUF3NEtBYzdmcXFUdUJ3UFhhRnFHcFhER05Ya0lkbnZsZWNjeEhRalpfeGtVRUtJWWgzWkNjMzNDNXpoVEoyWDd5S0ZudjhZT3EtMEc1bUNfV051eDRkQ1lhMG5qX2lKajJLRFViWHM4ekR1UUxJMmt1cS11bw?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "score": 9,
+    "tipo": "Risco / Atenção",
+    "ativos": [
+      "SPCX34"
+    ],
+    "classes": [
+      "Ativos Internacionais"
     ]
   }
 ]
