@@ -1,36 +1,6 @@
 [
   {
     "data_envio": "2026-09-24 22:24:35",
-    "chave": "b444505787d2a7ec2debbaf8aeeb8fac1aa7f7667f6e7145c109bb9422e2dd81",
-    "titulo": "Ibovespa cai aos 183 mil pontos com saída de ativos de risco no exterior - Jornal do Comércio",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ2dWME5UQ2ZqcWxtLTlMdGlqZXhKQ3hadVQ0U2QwM0hUWU0xbkY2WHdkN3lrcnp0ZE9PM0RCaTRlUUJtdVlYbHF1RFJiOVJVLURUS01QUkZCRGc4YXZlVmZOeHRrTDNpdWJadmNCRnAtbmNyY1drcTMtUHRYUjJKOUtOVUM0a1kyRHB2OUtMeUF2d3J3ekV3aXJpVDZ2b01QTFU1a0NKR1EwaFlmalNzZnlvTXdmQUJvSXhSdnBZa0ZETldaQXJaOTRzSGxKbDVi?oc=5",
-    "fonte": "Jornal do Comércio",
-    "score": 12,
-    "tipo": "Risco / Atenção",
-    "ativos": [
-      "IBOB11"
-    ],
-    "classes": [
-      "Ações Brasil"
-    ]
-  },
-  {
-    "data_envio": "2026-09-24 22:24:35",
-    "chave": "7098352e2424a5c469636ec067a7f5a76f00ff196e5701d6d1feb05011bd8c25",
-    "titulo": "S&P 500 encerra com queda marginal, enquanto investidores se concentram na guerra entre EUA e Irã Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXJYODByMko1c0tXemotajNxcmwwVVM3dlpzQmJTSzZvRWlQOF9vWWpSell6a01KNGJBcW9ocVVjWHZLR2xaRnU0dlVhNnczZ3JBaXgzLURxeW42amhRZGo5RDBDeURMVl9aMzVLcXV3ek9MSW4zNzVNbTl3bFNLenExU29IdVY2MTZOS3hNS0tkd29LSnVqR2FJekNvYmplVUJIWGhDSkthSGM0c1RSUVVGemxvYnpMYmtqVjR6d2h1M3J5ekhhdXRtODBESkU?oc=5",
-    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "score": 12,
-    "tipo": "Risco / Atenção",
-    "ativos": [
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais"
-    ]
-  },
-  {
-    "data_envio": "2026-09-24 22:24:35",
     "chave": "15a2d0aaecf77253827a30f434ae603138546468f322e2008a571d5d82403b38",
     "titulo": "S&P 500 encerra com queda marginal, enquanto investidores se concentram na guerra entre EUA e Irã - TradingView",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hampfd00zZW0tX1c4TXJ3N1FabU9EWDdaZ1AyYkJJWTMtbEF4eUQ5a21ocE1kSmJGNHNKdDdkdGlSdm9uWWRtN0tRVnQ2blJlaXZHYzE0bWxCcUZjeGNLVWt5U2MydzIzZUVYWVhtekpsVy1nVnJv?oc=5",
@@ -17172,6 +17142,44 @@
     ],
     "classes": [
       "Ativos Internacionais"
+    ]
+  },
+  {
+    "data_envio": "2026-11-29 17:51:33",
+    "chave": "2e424eb0f0b91995d0f4986265aa6b9fe70d2110bc8a84c6fede742bd45e5443",
+    "titulo": "Valores dos estacionamentos da Rodoferroviária terão correção pelo IPCA a partir de dezembro - Prefeitura de Curitiba",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcTJsREJwTTBCcG9GV3lFaXcwMGFzaks4MXhibjQtRm1HbFBrZXZBRXJGUDk0dmpiZ3dJSm14UUhXVUpDZlgxMENHTlR4cDIweUs0SEJOcEY5Vk5LR04wZllKWDhWUWJ1bGs4dFVRT09sSDloUzlYVkFTNF9RR25pZGczTzBiYlR1ci1GY1Z0RHdCS3d5b1BySTNxUE03N28zN3JHQ0JPSnFiNEtIVUhwdDNzRVl5djJmWGpVNWlzeGtnLWl6VzBZQ2NWdTBFd3pUeGt2X2ZLVlFUdkpSc1g2Wk5NNWtwRGJtNzIw?oc=5",
+    "fonte": "Prefeitura de Curitiba",
+    "score": 15,
+    "tipo": "Oportunidade de estudo",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-11-29 17:51:33",
+    "chave": "4b79595aed49a69717722719ff7b967b07aa3aa92b2f41b2fae58f4d0a5b0fe0",
+    "titulo": "Cortes da Selic em 2026 contrariaram tendência global - Vero Notícias",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2xFQlJERHRvUFZBNnR5XzZaRjB5TGllaXppSDhTMTdvUkZmNkhldm1hVVhjdk9QcGtMLXpPcHhFT0FTU21JQ2FRYm9GcnhHeGtYVlVMb1lHR1c0RTNMbk56WGJTa3J5bVRLbXRPQzBkamxHaDRoNEhfOUFiRENZTWRuMmRDMTJSR3B5QzJCaDRqUQ?oc=5",
+    "fonte": "Vero Notícias",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
     ]
   }
 ]
