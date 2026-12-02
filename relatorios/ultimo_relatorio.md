@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 01/12/2026 00:25
+# Relatório da Carteira ARCA — 02/12/2026 09:30
 
 ## Carteira monitorada
 
@@ -12,132 +12,132 @@
 
 ## Resumo
 
-Notícias coletadas agora: 49.
-Notícias novas, ainda não enviadas antes: 46.
+Notícias coletadas agora: 50.
+Notícias novas, ainda não enviadas antes: 43.
 
 Foram selecionadas 15 notícias relevantes para este envio: 8 de alto impacto, 7 de médio impacto e 0 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Com inclusão de nova área, IPCA e INPC atualizam suas cestas - Agência de Notícias - IBGE
+### 1. Tabela Selic Dezembro/2026 - Governo do Estado do Ceará
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
-- Fonte: Agência de Notícias - IBGE
+- Fonte: Governo do Estado do Ceará
 - Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbm5TajlHejdVbF8zelMteDdQYjlxbHQwYTRiOVdxd2ZXdlJmNUJYUW00MnZENXRMZXQtUzFVVDJSb1d6OEtQbkhUaVF6VEFWNDJNaElVWl85MVVmMjVHVE5QdkdJRlgxVnlHZ21aNGJUajBqcWlQQjdCdjVWN05IdjF6ZjFYXzlSeXJUZ0lOSzRVT3pYbm01ck8zUXk5VVdKcXd1cDJJeWVORGV6V05rRkNhYlJmbnQ4dHhmQzY2SUktOGEwVEhOX01YMTF2ZWFnMVI5bHJNVS1mUjNCLVBBVUlwcUZGcTZkcUE?oc=5
+- Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNm14U0FKTkd5QlBWTmdldGdZVjlkZ1NpcjhUQnh6dVhzMGZFUzlBYm1tSTBibUNtUktER0RISTk0bmxSMEQ1c1hORmxzR2ttT3RVVFN1cHhTaExPMmNLRUlUOVZuWVFnRmxfZDdJMElMTFlk?oc=5
 
-### 2. Dólar sobe e fecha a R$ 5,56 com dados fracos de emprego e atenção ao exterior; Ibovespa avança - G1
+### 2. Brigada Militar implanta Copom Regional Delta do Jacuí em Gravataí - Brigada Militar
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, CDB 100% CDI
+- Fonte: Brigada Militar
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxNTU1Wal8zVjhPQ2N1R1NKRWJqVmZRa3B1ak1KN2VPZl9CZTZOaHZabFVWMkVRNFpUeDE0MkdycTJpbHBESUI5ZVAxZlJxenJ6aDNPZ3dNMUplZnNKUWxlV3pEOGZDd25rQmttR0F0Y1ZoSE9rSzBwV1JVMHVYUUYtYXRIckYxeExoWVRFM0F0M083QnFYRXRNeENUekpJRXl1MmdLTUxn?oc=5
+
+### 3. Ibovespa perde 2%, com primeiras falas de Trabuco; dólar avança novamente - InfoMoney
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, WRLD11
-- Fonte: G1
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1sTHZpOUVMRzdOd2tES0RQX3pxRmVDZ3pFN1M1MF8yM1g3MUIzT3RCdEdsZXFKTHhVemtqMmRER0VGSzhsNGRKcUlmVjR0T21kOVY4bWtfRHA5WmxkcWFaMG90LVY4cVotblpieE9udy1XbUVXa2FrOdIBhwFBVV95cUxOblk0RVMyVmR1bnFSUm9Ob0h3LWYyaEQ4eC0zUjJNa1M5bzdoQ3p0akljSS1mUmJpU2F1OEw5bzNIendvQVZ5RXhsUzZaU3VTZWhHNXdDSkZZR2pVNTdTdDQ1XzllbFZTQnFiVkdZaXB1YWFMRG0tcEM0Sm5tZUwwQkU2NFkwR2c?oc=5
-
-### 3. Boletim Focus: projeção de inflação de 2026 sobe a 5,17%; Selic em 13,75% - Safra
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
-- Fonte: Safra
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMickFVX3lxTFA5SXB3VklVLU1YRzJLTEpkTmZEVi1aN1FFWmlvMkpLdFB3T294UXp6RVFhRnc3S2F0ZG9yUjVNTWdGN2YwZkhGd1Yzc3VoUmcxX1JGTC1RR3V6ZGpaN1VYOUJPa2hFWFdpOTQ4NXRkNmJkUQ?oc=5
-
-### 4. Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75% - InfoMoney
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
 - Fonte: InfoMoney
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE1BaGVPdDh5WTJydzM1LUhSUTNUN0lCb05WVjEzX1MtckdjU3JfOHpSbmY3RWtFNldldVZJdjd2OE1vaGt6RnFnYjQ2aC1wclVWWXBoM2lIMmdiREt2dFNxWDVnR2FGaTRrb3I1NnFKeFl2LUxySFYwa1o0c9IBgAFBVV95cUxNdjhvSGJQb0dyakRjNjg5aFRhRDRERlNyU044bzV1YlBtQUdnbW9ISzdkaTF5OUhZZkRHazU4SGhNSXp2Z0NuWkhmUi1uamotWDY2QVIxUGdCMUx1R1JraWNtWHpLR3l0ZWJEYWhmay1EMHBJcFJuSU5nSU51TnBBbA?oc=5
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0JFMVpXLUViRHNfRkNuOERUZGZQUzI2X2UwNjBHTjJMaE0xaTdLbHNpZE9FWUpEV2xWbmpSbE4yUjA0NHN0Q2Y0MUNIRUVFZ3k1SjBZR0w3UXU5RDRLem4xWElaNGdBc0R6c2MwU1E5VTVIU20tamFpWS0xd2ItbFh6S3pKdnFwS0wyUHNxOA?oc=5
 
-### 5. Fim da escala 6x1 pode somar 0,5 ponto ao IPCA de 2027 e reduzir PIB, calcula Daycoval - Bloomberg Línea Brasil
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
-- Fonte: Bloomberg Línea Brasil
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEZ3UmJIbWF6S21lOWc1ZHV4R3BOMFA2SXVUaUU1TWhBSW1MOFZjWkRoMTlKTjhqc2t3amlpTTVMZ2tfYWpJUlRTb01LYkg2LUx6LVE4STdCZnVGN1RtVzhWSGdnWGs4alRTLTZFUERhSzM3WTJsV2VaYnFKOERIbWdMU21vTC0weVpGWUFENzU5THZ6QkxCRnFYenpwREE0MkQ1dmVqS2t3LWpOUkk5T2ZTRXZtbFJPVnRNeWFZbmRuM0Zr0gHYAUFVX3lxTE5MaEJHSVhHZ01ibG9vNDl6S2Zsbk1PelBuT0szTG9UdXl4by1SYjhtNVJ4UGNCRUtQNXdLMDBnYm9ISmpDSFJQVEVFMWRENGVPWVY0dWkyQk8zSV9NLWF2S1owNnB3ZzRGX190Q1pvZDZHVkxBOW1MYVdyS3RjTzVWTmJCRGNqR2hHRVZMdHhNU0dfaWd2LVpESC1rbktIZVhyTUFSdUF5M0dNQm9wNWxSaWR3bnFyRU9ZMjlWYTNwZGItQkt5QzhLby1NVVlGTWd0eVB1UkpQeg?oc=5
-
-### 6. Previsão para o Índice S&P 500: Bill Ackman otimista com rali de fim de ano das ações dos EUA, preço-alvo médio de quatro bancos de investimento indica potencial de alta de 7,74% - TradingKey
+### 4. Ibovespa fecha em baixa de 2% sem sinais concretos de Trabuco; dólar vai a R$ 5,58 - Exame
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, WRLD11
-- Fonte: TradingKey
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVnpEbGdfcUJtR0xES0tOUENPTkxGbXMtOW51RTh1S2Itb05HUm03d3ZnY2pzRzVOdEdQLVBzME9scE9SQmVrSURkTlNZdHNid2I0aGo0c0dYNDFjNk05VWI0YU9Wcm1QdU5qQS12NTVaUWR5Q0tJelh2akxyRW4ydkdSVkdTZXRJLVY5QklfaU9ZSFo4UVR2dkZZdGR3c1g1NlVwTHZqSWUyNEhqTVB5QU9MWUtzbjZWYTRURXdsalFVU1pKMjd1dmZabmJXcUdKRlpzZTRMTFVCanhaS2kwVWdrenRLUQ?oc=5
-
-### 7. Fundo imobiliário segue com vacância de 100% e sem pagar dividendos - Fiis
-
-- Impacto: Alto
-- Ativos afetados: HGLG11, KNRI11
-- Fonte: Fiis
-- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
-- Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE1qR01PMUsta3dBRUlKOG9WVnNtMWVnT1BCQnM5THpKNENwOF9fZDFjVWU0cGt6clpKMWdqT2tBaEZiczUtMnlySzQyMVVNOXpqbkFVeGhUUnM0eFZTUXhKWWN6cFE4MVl2enhDRGJJZWhjR0tjMURSRUpR?oc=5
-
-### 8. Mercado eleva projeções de inflação e dólar para 2026 - Agência Brasil
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11, CDB 100% CDI
-- Fonte: Agência Brasil
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2toaktvaHNEN3VqdmtueHE4MEtES3lPMXNULTVXUWFsVDY1QmVOVWxKMnM1SkhtNENycVVSeHk1Mlp2czRVejNLcElYT2tEcVZzdm1kSkpsbkpqblJDaWZ3Vm5kNzVVNTlLelJfU0tfVmt3QTVuZTJPQ0VZcC1SZk14MXBCZDh0NzZLbGZ1djlJYThySHpjTE9BbTNfVUo1LU92bXkydzV3aVRoZ0tCdw?oc=5
-
-### 9. Maiores altas e baixas do Ibovespa no mês - TradeMap
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: TradeMap
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kenZkTVRtczlFSGVtYUItcDJYc0cxMTNCRVBuS0Q4cEpHM2l4MDVLTTF6M0FkNnFYcnZMc000X0hyUWhGeURadkE4U3NOaGJVSzVqVjRXUnc?oc=5
-
-### 10. Ibovespa tem segundo melhor mês do ano e Magalu (MGLU3) dispara mais de 120% - Suno - Investimentos Inteligentes
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: Suno - Investimentos Inteligentes
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE42c2htZ0hHZUhHaTU2LWR0QW00cGZnYU16OEYwTi1ITjVnLVBCOEwtMXRyaWN2N2RpVU9YSFBIZG1QLUN2LXdKYnIwWXZlNE5iTk9pOGpueG11NVA3cG1WMHEwUVVfd2NYYlB3UUhraWpCMlVqWFJCV3J6RmtaUdIBgwFBVV95cUxNdl9QSDU3bzl0RXRrOEpnVHZ6Y1FfemdqRlF2LWdfVEg1VzVldlRtZUhfMUc5Y3dSQVZUU3dEQ0VQQmJxRDZGWnVXOFQ3U0ZsN0pyTmlWWFhzVVZYUTVKRGxITGMyWDdGMU1Hb25ySElFVXV5OE9zYXFfUkl1amo2UElhZw?oc=5
-
-### 11. Ibovespa sobe 1%, recupera 178 mil pontos e tem 2ª maior alta mensal do ano, de 6,2% - Exame
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
 - Fonte: Exame
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScTFoZTFneXg4WThQM2Q5Q1VoNVBOVkFLZFZQMkh6MlZQeFBxYWdQSjJrTnRlc3dzOHBjWXZPT0hiM29RWGJBdFoxY1p0YTFCVU5VdWNucXVnUE55aUtqX2oyQ053VW5WekdZ?oc=5
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMia0FVX3lxTFBmQmV5dmxFeDZucGNJdnlRdElCQVNFLUh5dGFMbnI2TWtXWTNLZDZnaHJCT3M3T0FsU0VLeTVaMWpjYlcyQi1SVTBMdjJTTWJadjBNbm04VlByR3JEUjZ3UVlZeE43YzJ1VWp3?oc=5
 
-### 12. Ibovespa sobe 6% e tem melhor mês desde janeiro; Magazine Luiza dispara 127% - InvestNews
+### 5. Dólar sobe 0,33% e Ibovespa cai 2,09% em dia de falas de Trabuco - brasilagro.com.br
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: brasilagro.com.br
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlVPTWc3bExVRVlKUndEV2hqakVvRVZxX2dqZE1sLWw2cVpEUTdITk1Ba252NFpucEhOZ1diY2t2eWdXcDliZzNGQ2tqNjJ5dmNFNmdHZkdZQXBnOHd6VGdIWE1MclhQRzc0czVsSjNFZDVhdmNqdEs0bHVaSldqVVY4MFd2WEp3M0hxRUhkdmNTMXFpWjA3NUJ6Q1ZyT05sMlZHRWk5dw?oc=5
+
+### 6. ETFs do S&P 500 atraem mais investidores que os do Ibovespa, mas recebem menos dinheiro - Money Times
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: Money Times
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVlFZC1xTW93NFpuUFMtNWg1VGVQV1hqQXNpN0llOFcwWVpJaFpDa1ZmX1NncHgxaTdteG9ESVIxZVBjb0VRV21lZlNlbnJEU2ZuTFpfc29NU2tWcEpBdXdBYzk0OTlFajBZN3BhNFJ5N3BYSzJBTzhjbW13UnR6RFlEWllQY3lvM2Q4QXBXbjlfZURsWFo2QlJJbV9pZ3JiZ3ZWakZoUExRRGp0YkFfZkNzcU80TGdsa2NqQ0JB?oc=5
+
+### 7. ETFs do S&P 500 atraem mais investidores que os do Ibovespa - BPMoney
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: BPMoney
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxQbnFaY2g0WnF5cU1NRk4wVEtXM1FldzZmSWlLa1V1Mk80UlFFVDJ2S1pQQnpuU2puTHVTSWFyOEE2bmVzTWlIWGl2U1lOX3FFY2lXWUpDMnItMXRnVGxOaUNDX3RJaVFraTNFeDh2N0Fud05aMEpJcXF5M3ZkMG9vNll6R0VnWkhsSEFjdWY0Z2wtclZF?oc=5
+
+### 8. OAB MARANHÃO ACIONA BANCO CENTRAL E CONSELHO FEDERAL PARA COBRAR SEGURANÇA DOS DEPÓSITOS JUDICIAIS NO BRB - OAB-MA
+
+- Impacto: Alto
+- Ativos afetados: WRLD11, CDB 100% CDI
+- Fonte: OAB-MA
+- Explicação: pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS0dNTkRrZExIY0EyMnlRQWdPR0p1eHh4UjRaT0xNZXJfR3JpS0dvLWZjWkE1RDJ3Q2VtcFBWanJZT2p6M0E3UHByclctREVMZHRLWUg5R2RxN1B6RHItRkZiSHZsTHhjM2hhWlJSbXBHQ2hPNWhsaE4wUFhDM0xjVWhJMjUtVDVicUpneXZLMGlSRWFKMWtiZk5tNzl2ZTE5UHM3VFR6eDVJX29RZHFPWFdueG5felJKSExETU1YWXhnejhFRlB4MEpZUnVKZ0swekNCaE0xeENxVXd5SzVkUWN3?oc=5
+
+### 9. Ibovespa terá duas novas ações em 2027, indica primeira prévia da B3; veja quais - Estadão
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: InvestNews
+- Fonte: Estadão
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMie0FVX3lxTFBkbnAxbkNxRWVRXzhUYmFRV1pQamNCWm53ZGdaX3ZBdURCYVRNZ3U0VnF4M0MyVWE4TTJZOXJwU2N3eVpxSmlfSWxLdnp5SzJoZm5jQ2lWVlBNSTlCQlA2Q2pKRG9XbEhSNFI1QlRxWl9udFhjNEM4UHVkONIBgAFBVV95cUxPcVdTMENOM3ZqblFmTjZqWWRvblRtUTBXNXczMFVUQVNYZWJlbG1BMHBjVTQ0NjZuMWhzQnF0VW9jbmNLRERrc2drU1FEZVJsTTJVTWlFSlVSenRQanFVSEFVUElqcXpfeEhXcS0xY1I3UVpKYjB2eEJmZUZfN1JGag?oc=5
+- Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczRXQTFQS2lrOHBmX2F2SUhxNjZpVldoUElfMnZ4aG5sUXhTZm5semtlSExDSFFiYWFrd3pqUXRVczJ6SGpYUlpOV2VydjBKZjNwR2pEc2FyOVU0OTYwUU43LWRETzk1YU14Wkp0ZkZBYWhhQXM2cEVVMjRyUTlxQmtpYnZOT0xQZ0lBODZiX1ZiYzV5OWlfUlJpRWxvMFMyVVRFcG82elo4cXJWR09Pa0xTdGliVl9QODBJdEI3cDVubXVHZ0lPOFJYbzVWSEU4cXdCR1FEcVR5WUJKbUE?oc=5
 
-### 13. S&P 500 fechou o último dia do mês em alta, mas registrou o pior novembro desde 2008 - Bloomberg Línea Brasil
+### 10. Queda da Bolsa acelera para 2%; bancos pressionam - UOL Economia
+
+- Impacto: Médio
+- Ativos afetados: IBOB11
+- Fonte: UOL Economia
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTRIWmZrTTNLYnZ6enp6T3RUZTcxQWNSS3BaUVVBMWdtLXZBbDFMSHdKZFg4TG8wRUFONjE2NTR1QU1fenc5bFlhVUVOWEx6U3dnU0hMMDNTU3hydkJTVGpySURmSGF4VUJGOW9Ubko2WTRnbFNibUcyNnh1U0I4T3V1X1RrblVfZnhFYm5meUQ2bWJqaFFJbU5seDVJaXhQVzJKRk1n?oc=5
+
+### 11. Fechamento (01/12) | Ibovespa corrige ganhos e abre dezembro em queda firme de 2,08% - InvesTalk
+
+- Impacto: Médio
+- Ativos afetados: IBOB11
+- Fonte: InvesTalk
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE02T2ZQSzJ5dXRUblI5alhqdVJHcVNiek5xWVZqMGVORUZMZDVjc002bHJYVDMtRS1EWUhrN1haZjM3bl96MHNFVF9fbkUtT24xNS1BZllqTGp6ZTl6Y1VlSktoNHRweGhBVEJqSmFYSUxiUjdxQlE?oc=5
+
+### 12. XP vê Ibovespa aos 205 mil pontos em 2027; confira as ações favoritas - Money Times
+
+- Impacto: Médio
+- Ativos afetados: IBOB11
+- Fonte: Money Times
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzZXbnpmOFpFUW1wUEp3SmJXdXVKdXJ3d3J1cWp2bnR6bnVqcWM4R1lBaGFiM0lTa1FfbjRpUXBaaER0SXpBcUttQ0FQZ0xsSlQ3U0tRZUpmX2lJSndGMFVIZDRXLVJKYnl5UW9XeWlXMEpJakt1RVpDTEpCRl8tVmRWNVItUGppT2dPaDUyOXNIbTV0bGJ2dXd6bkZhVU9fdGVxWWNoTzZLUQ?oc=5
+
+### 13. Nasdaq e S&P 500 registram ganhos conforme setor de IA se estabiliza - TradingView
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: Bloomberg Línea Brasil
+- Fonte: TradingView
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTUJSUXBDMFR1UFFwWURlMFU4XzFNaDZ2T01DU01VSkw3RlROR2VFdW5EWFNnVlJMX0pXVXhzNjRrczVDVU8zT0hYZ2lpVkJibWhzbzN5a1lWbVVlcm8tcVBqRDBfWVBRbW81UEdxejEwLWEwLUxjRS12RkVwUHlUN25DOWM2N1BfdDRLUFRUdHEyQzdBSGcyX0V2NjdmTUo5Slk3X2ZuckdiWldqU183TUw0Qk1QME13SjJpMTllTFR0QjljSTFJdTY1YUpCM0Qyc3JPMDBqT2l1d9IB7gFBVV95cUxNQ2syVFFXVmtOVnNPVko3b0ZzUVFiMVpwQkFqa1JCWkpTa3FFRFVrUzl1dlJIcEo3b2tSaUp6dFNSbmt6bEUtUmpiQTZ1SFdTaFM1dXBuRFBJY0NQQWVWaktlQVgtQ3JXMWdZaEw0cVh2amJLQkRtSGhLUWoydEN1bDJwMWFEV1dQNHdNN2hxdnhSU2tWTk1oYTZJclhOaTBZSkxpSl95MlVIaXFxMjg1UWtOMVoxRTVZd25TNTRhR1hqYU01M093ZjlILTlWYWI3VW92eHA4LVhlOU1QVWNmQkJSWTRDZnN6YW44T2J3?oc=5
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE1VSWFLZ2VDTUVqdlcxeER1M3lyR1UwZElIOE4yM2pBdDVrNy15TmVpUGVfbHMwaTNUbG9BU1FZRmQwb2dqMVRpMnA5ZzZWY1I5VzRNMVN6SnNFeVVuUVAzTThyeDNQcFRLcHM5VnA1Qk96REg2dTJj?oc=5
 
-### 14. OPINIÃO. Nasdaq-100 a 19x lucro; consumo básico a 24x. O que a história mostra - Brazil Journal
+### 14. S&P 500 e Nasdaq abrem em alta com recuperação das ações do setor de IA - UOL Economia
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: Brazil Journal
+- Fonte: UOL Economia
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3lGZDUzeE5pRzVsdTc0dXlfeDJEYWdTU0dxRzlCMkJqXzAweUJVMmRvV200cWRIYldzN0doeFBPRUJLRlNLbW9ZOVluVmNmNXllOWxqTDZWMWt5SzItM2F4OXUyamc3WUlMWE9qbThacE5SRmtpeUdQVnJDT3ZJVWpKY2lKcndpazE1SGRadFR3TExLQWJxazJKWUVreGUxWmNJ?oc=5
+- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxQeUFiSzhNd1ZsZm84V0xYVDJwNVQ1SkY3TXlGOVBQZjZsMjQ1MjdxdHNORG5WMWRIZDFNT0J6Z29RSzRoYWxqeTl2NjdQU19HOFdscENuY05Yc255WGhBSEdoX3ByODgzOVJYWXFjenltcWQtNjV5R1JFemNuWkZ4NEtsU0hmNzR2OGsxWDdpbmxIUTAwNEVLX1VhY0pkcXExcUl1R2JrM2l2Uk56THFDNk85Q1R2TkdTc0NwX3hRS01nRzVYcEZfb1dn?oc=5
 
-### 15. S&P 500 (SPX Index): Atualizando nossas estimativas após resultados do 3º trimestre - XP Investimentos
+### 15. S&P 500 sobe, e ações de empresas ligadas à inteligência artificial começam dezembro em alta - Times Brasil | CNBC
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: XP Investimentos
+- Fonte: Times Brasil | CNBC
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQM3ZkYnJ3cGtBZUJTLUxCcGhhSFFLaEVJQlhCUS1xNFYzZEs0MEdvYy1SRFhJZXRDSWNCMzZuazJUTjJ5REFZbHN5cmhWeXlPM09Db19sNDRNdDRnU1FXQmRQVmhpMldTaV9iWTFRTlJocUdjVUVZREpmajlWSUFwQm9kR3paQXpxTEZQMVB2SG1YZ01CQ1RqLTJVc0pJOXhsdVJ6cGdVbUh3WkNiSHRoZDFkSGdITmg1dzJTek9PRmZXbGlXWF9iYV9wX28tOVE?oc=5
+- Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd3FUVG1idTByaElSZGYxcVZ6b0JqRGdKWDgwS09PN3RHMTcxZlpWdjU0MklSUmNFbFJGdGM3QkRaWFhEUHlLZzVKZFBYM3ZELXUzcGpCN0QyOEx2dFEwbnBEb05vZmlESUowb0o3VlI1LXpwVHc4WGhkWmdpbXJXTEpmVVNhOW1iVHlZaXFjLUZkZGhNLUtlenlQWkFvQkgyazM4SVNGaWdsOXkyVHNqY2M0VWdlOFlDMUZSVVJzdGhHTXJlN0xCTjRSOUloQktCNUVFUw?oc=5
 
 ## Conclusão para o próximo aporte
 
