@@ -1,18 +1,22 @@
 [
   {
-    "titulo": "BC divulga Estatísticas Fiscais à imprensa - Banco Central do Brasil",
-    "resumo": "BC divulga Estatísticas Fiscais à imprensa Banco Central do Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VamVQUXU0SEZWcDZkTERkUHFSOWVWbG9JTi1xTmJPVkFBRktQZmpQTFhNYTNwT1FTYWxUOFRIYjJYQWVhdExlRzR1eEJ0YzRHZXA1Nmh1WVo3NERR?oc=5",
-    "fonte": "Banco Central do Brasil",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "2c4d57ee4a783ec2f0fa05c0df0b2715a21d106f2acbe0ddae4b3cc06eeabecf",
+    "titulo": "Artigo: Selic rende mais que os dividendos de 86% das empresas - Sindipetro - SJC",
+    "resumo": "Artigo: Selic rende mais que os dividendos de 86% das empresas Sindipetro - SJC",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZhenN2cUJLZG81ME5WWjlIRUJyMjBGLW04OGFqMnlrSzY4VHJVcXlhLXk5R3dsNmlGU1BzZTdjUlowa0hhVWJNcjdfVzFXR21qTlhpZDZwcjUyM0k0RFV3bnp2V0JiNmJrLWl3MzZ0YkhjMEUtZU1maFo3djJuTUJMWmx1LXJuamY2c0F2eDRFNF80UWhpVmRXSUIteG54akE?oc=5",
+    "fonte": "Sindipetro - SJC",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "0ed360a2238e5b46c00ec8026062b7a57c72f8e54dda7750591ed5b0ca9576ad",
     "ativos": [
+      "IBOB11",
+      "KNCR11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Caixa / Reserva"
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
     ],
-    "score": 13,
+    "score": 15,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "tem linguagem de oportunidade/compra/desconto",
@@ -23,12 +27,12 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Tabela Selic Dezembro/2026 - Governo do Estado do Ceará",
-    "resumo": "Tabela Selic Dezembro/2026 Governo do Estado do Ceará",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNm14U0FKTkd5QlBWTmdldGdZVjlkZ1NpcjhUQnh6dVhzMGZFUzlBYm1tSTBibUNtUktER0RISTk0bmxSMEQ1c1hORmxzR2ttT3RVVFN1cHhTaExPMmNLRUlUOVZuWVFnRmxfZDdJMElMTFlk?oc=5",
-    "fonte": "Governo do Estado do Ceará",
+    "titulo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos - Valor Investe",
+    "resumo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos Valor Investe",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaE9hNGxxRW1CZndNdnFrRjBPdVRVaXdqTUNyTG5ZZXUzWlY1NWhaZTNsRk84NjlOUUI2ZDZuQlZHbUtMSXlScDdGYXdpb1AybW52bWZ2ZzlTVTMxeXZxeWxKMHdRcm1HeURXZ1ctV1VtdVVDSXNPMTdjNV9tSjlTbXBQM1psc19hZzVlUUJ0YU9SMEpYblFjU2tDTENpZ3BVVXpxekNJdWUxd012RDlzUHk4dlVLTDJKcFlfVmswU3JuZjR3bnk3aXJtZEJrVlU0N0IzaU50WVJqdDdEMFZmNC0tUmJId3Y5dERqcGhRSEjSAf8BQVVfeXFMTzlkTmxuYXFxTUpGWWFzWXpUcW9ucXNpQ0ZSUGJDMUQ4TGxhWE0ySlBoRkcweHBGNUh5cVVKd3c1emp6UFVjSkhOY1MxWnZwUXA5VjhjZ2tLTUdrM3pld2hjR3ZmdlQ0XzFGS2ZyS1g0ZzB1c1Y2cUh3Z1lnQ0cyVk1oZkpUNURQeGtnWjNqRjZxM2s4UktHcUxOdnNGUl8xanUwOFdfeFRsRXU0T01vWXM2ZExhSldpbWVpVFlVQzgxcEU1dTNxR3BfaHhxalZ2WGF2Y0xMaW1rdEg2N2ZhR1BJejNkbzY0dnZHRFZuTjNBU1ZXYmV4ZjZDcEVLLVNN?oc=5",
+    "fonte": "Valor Investe",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "66bcb6253a383645ef6d433f3b265654c67d6af2edee6fcb7d56c18f55bd40db",
+    "chave": "c76e25ab4bf093f1bedcf8d08e5c12c11a6d8dd4d7340177a395f00fc0aaba8f",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -49,12 +53,38 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Brigada Militar implanta Copom Regional Delta do Jacuí em Gravataí - Brigada Militar",
-    "resumo": "Brigada Militar implanta Copom Regional Delta do Jacuí em Gravataí Brigada Militar",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWtlUHF1MXNZSFBrZkFveEt0UUdqOFdvemxzOEVNVFNJc1ZZOERQVjdtNTZUaVJ0NXN4V3BYaE5HMS1jVFB4UnZMSkM1ZEtteXdmejh4SGlWMmxlRWY4Zkd4eXVqOXVQbklsYXFHT0VScFBER2NxX2Q0Rnk5ck1PMGZYSHg3N3JyS2l5NzRIM0lrcGtKbXlsZDFWeVB3QmM3?oc=5",
-    "fonte": "Brigada Militar",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "f1e61924f430ef261df50216a9da013ece8a6bc5c8c2babeb99be3463f621a49",
+    "titulo": "Economia perde força: Chegou a hora de o Banco Central cortar a Selic? - VEJA",
+    "resumo": "Economia perde força: Chegou a hora de o Banco Central cortar a Selic? VEJA",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVYteVR1NFJHc2tSUHpYS3ZmTkY2U0F4Q2U2ZWxXVW1Bby14VVhDbnplVWlDY3M1VkNJVmQ0bUZtRTVkRXJMV2toVEkxM2czTUwxVjZpRXdKeVAtbnhlM3R5U2RDRm9wT1pTRFVaTTE3RHJQcmJYV3ctZHVtbmRqVnVqTV9HY1lwUG1xbEhWR2JfNUpDVE1NZDlkWWpDdERXYnhnMFh2WHc4UzM2WUZQU1E0eUpzbkZyRXdpcDFn?oc=5",
+    "fonte": "VEJA",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "8c4f65699f0a586f17b85a72ffcf041defd65d757ae5fc6aae950e0a885863df",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central vai apurar por que bancos negaram prazo extra a produtores - Campo Grande News",
+    "resumo": "Banco Central vai apurar por que bancos negaram prazo extra a produtores Campo Grande News",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTRBRUVCSThVaFJDSmlVc0dma2hDSjVheGNqb0l1THZtZlV5cUNxNWVMM3VVSzFJcXlUZTJlNU51Uk9Lb05zNUJYMEQyLXdONmNkTjNCejBZMVBlU3NpNno4dWdKcENzalo0M3hDZlVTNVA0eDUxV2hTTFF5NnBBMDJhcVZTLU9tMzJiT21obzEzTmZvZDFaVjFSRnBKalRVbGhxdW9Cb3RqQ2ZyRnZzMmZ2Z1VwRVU?oc=5",
+    "fonte": "Campo Grande News",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "3a0779380d18d31f5e9f27eb877798304c5ab06a2874511ebad6f6193425b0a7",
     "ativos": [
       "IBOB11",
       "CDB 100% CDI"
@@ -73,51 +103,25 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Dólar sobe 0,33% e Ibovespa cai 2,09% em dia de falas de Trabuco - brasilagro.com.br",
-    "resumo": "Dólar sobe 0,33% e Ibovespa cai 2,09% em dia de falas de Trabuco brasilagro.com.br",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlVPTWc3bExVRVlKUndEV2hqakVvRVZxX2dqZE1sLWw2cVpEUTdITk1Ba252NFpucEhOZ1diY2t2eWdXcDliZzNGQ2tqNjJ5dmNFNmdHZkdZQXBnOHd6VGdIWE1MclhQRzc0czVsSjNFZDVhdmNqdEs0bHVaSldqVVY4MFd2WEp3M0hxRUhkdmNTMXFpWjA3NUJ6Q1ZyT05sMlZHRWk5dw?oc=5",
-    "fonte": "brasilagro.com.br",
+    "titulo": "Ibovespa Fecha em Queda e Amplia Ajuste em Dezembro com Respaldo de PIB Fraco - Forbes Brasil",
+    "resumo": "Ibovespa Fecha em Queda e Amplia Ajuste em Dezembro com Respaldo de PIB Fraco Forbes Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVkyYkZsQ0JrMzJkNG1KZWtVMEJhazE4UTg1eGJnYXZqbDVZc0NkV2x2SUhTOTZZZjBZOVFhSDN6ZjNDb3lTMTlzR2xCblowWVcybGtkN3FyM2tqSWNBd2U2RDZjNmRKS0ZyZ3U4Qk4yVUJjMk95bWxfR0UxUTZzQm9QaUJHeWNIVEJvbFI3Zi1yd2NBSjNXUkxiQXVMQzJnQlF0ckVWczFMMHhUSGtGeEt5Y0w?oc=5",
+    "fonte": "Forbes Brasil",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "758981219b198bc2d51f73bd5cfaa17fd8cb291371fb1996fdad86c2ea8a0fcc",
+    "chave": "638ec2419380ecb20860385cf28dc433071e763d56741d32953ee65f4aca7bb7",
     "ativos": [
-      "IBOB11",
-      "WRLD11"
+      "IBOB11"
     ],
     "classes": [
-      "Ativos Internacionais",
       "Ações Brasil"
     ],
-    "score": 11,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "tem linguagem de oportunidade/compra/desconto",
       "envolve macroeconomia/juros/dólar"
     ],
     "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "OAB MARANHÃO ACIONA BANCO CENTRAL E CONSELHO FEDERAL PARA COBRAR SEGURANÇA DOS DEPÓSITOS JUDICIAIS NO BRB - OAB-MA",
-    "resumo": "OAB MARANHÃO ACIONA BANCO CENTRAL E CONSELHO FEDERAL PARA COBRAR SEGURANÇA DOS DEPÓSITOS JUDICIAIS NO BRB OAB-MA",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNGkxRVFBSjR2WjB0OGtIckFRNDA1Mml1U2hfcmRiZnJCT0ZVN3hwODhnQURIbDd3WEh6RXJ0VVJYMjRjTmh0Y0l1SElid0RBY18xT28wVmZzd2wzYkx2TWVReDJvMGdHc183dVlnT3kxQ0RmallyTjFwSEhHT1NPa3lKMnpWTDZXWnc2VmpoMWN5SkpaMWpxMHRvbVhWTzBSck9KMmRCaENOVExRNkVXNmR4NnpEbXMtMnhWTGRobGVnajJ4TS11a0lHeEdzOFlmWUcwUkdqVFlwbzFMNVZsMkl5OA?oc=5",
-    "fonte": "OAB-MA",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "beb65d3dd79e849708eb1733468c320ce054b227542366c31415aad8f3905b5c",
-    "ativos": [
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Caixa / Reserva"
-    ],
-    "score": 11,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
