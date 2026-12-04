@@ -1,11 +1,35 @@
 [
   {
-    "titulo": "Artigo: Selic rende mais que os dividendos de 86% das empresas - Sindipetro - SJC",
-    "resumo": "Artigo: Selic rende mais que os dividendos de 86% das empresas Sindipetro - SJC",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZhenN2cUJLZG81ME5WWjlIRUJyMjBGLW04OGFqMnlrSzY4VHJVcXlhLXk5R3dsNmlGU1BzZTdjUlowa0hhVWJNcjdfVzFXR21qTlhpZDZwcjUyM0k0RFV3bnp2V0JiNmJrLWl3MzZ0YkhjMEUtZU1maFo3djJuTUJMWmx1LXJuamY2c0F2eDRFNF80UWhpVmRXSUIteG54akE?oc=5",
-    "fonte": "Sindipetro - SJC",
+    "titulo": "Ibovespa hoje: risco fiscal no governo Lula e dados de emprego nos EUA pressionam juros - Estadão",
+    "resumo": "Ibovespa hoje: risco fiscal no governo Lula e dados de emprego nos EUA pressionam juros Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ0NOa0tYcXZsay1LeHN0OXJSVzBNZERncko0SHl3OUtLZnlucjFmMGtsdGdWd2RjNTRHUDBBUWtMNUk4REU2ZlNUTVFDaDVSZi1LeTRiQW5zeDFtSHlSQmxYaXkwOVlaNlVhMU9NOUpJZTh1ZW1JSU55VzNfelpRS1RTNHFJdXJpaGNDTy1xYUdCSHJONHdzSVVONFRIcktMMjc1TVdncXdfQW4xM1BDMFpZa21BS2RiZklZMWRRdHhFQzN6NzFvbHhSRmVWbVgtMW1SSHFNYmt4UndqeV8weGJqZE8zQlRQ?oc=5",
+    "fonte": "Estadão",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "0ed360a2238e5b46c00ec8026062b7a57c72f8e54dda7750591ed5b0ca9576ad",
+    "chave": "d31501c2f56a4a84d236ede78b317925c7523f5acdbd4d724606b2ced5ca8af2",
+    "ativos": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de risco/queda/alerta",
+      "envolve macroeconomia/juros/dólar"
+    ],
+    "tipo": "Risco / Atenção",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central mantém Selic em 6,5% diante das incertezas econômicas, avalia FecomercioSP - FecomercioSP",
+    "resumo": "Banco Central mantém Selic em 6,5% diante das incertezas econômicas, avalia FecomercioSP FecomercioSP",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjJhcUZjaHlnSDBxWE5WWFI1Y1JnNnpkRk04NElTeXYwaTFRMVlQcHRBRnVxaXNDX0V3Xzd4YmRxV2xzcUFUazdLQVRVTVRoYVZGbDNxbHF4YXJJV1R0VUNyWk5FTUN4Y2RELU1ONTFlS1E3eDRMblJyeTZZOEJCX0p5NV8zRVFwYjhOUjBCa3VQdl9uRnZocWdfQTRHcW1MakduZGVjM3pjek9fcTZraExiVTNxSlpCUFRYc0hwUGFnb3AwUi1sa2RVckVXNllyam5Wag?oc=5",
+    "fonte": "FecomercioSP",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "d4cc86f451bf52bf308fc1f68b3f34f7a6b241a480baa2b14da7d5fbac1233a2",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -16,81 +40,76 @@
       "Caixa / Reserva",
       "Real Estate / FIIs"
     ],
-    "score": 15,
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Dólar tem 4ª alta seguida e fecha a R$ 5,68; Ibovespa cai 1,11% - brasilagro.com.br",
+    "resumo": "Dólar tem 4ª alta seguida e fecha a R$ 5,68; Ibovespa cai 1,11% brasilagro.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWNyUWE1Wlg4VXlYMi1SMkV5QUZMRk1wa243bXpMSDBrY1B6S0F6U3lZZzVoSlYwSWh0ZldkaDZRNHV1N3ptYVJYMld5ejh4M0dkR1NHY2hSc1VlTXM0RVY4V1cwams2dFktLVFoelRULU4zUmFFU0p5UXgtb0dvTloxejlXZFlxaDh3UzhKd1VaTkhvQmhnN2JYd0VUc2VxMHFn?oc=5",
+    "fonte": "brasilagro.com.br",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "5f7755cc3954deb27de01d4a40386877a475f61c4941c753986f0d3870e722c2",
+    "ativos": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil"
+    ],
+    "score": 11,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "envolve macroeconomia/juros/dólar"
     ],
     "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos - Valor Investe",
-    "resumo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos Valor Investe",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaE9hNGxxRW1CZndNdnFrRjBPdVRVaXdqTUNyTG5ZZXUzWlY1NWhaZTNsRk84NjlOUUI2ZDZuQlZHbUtMSXlScDdGYXdpb1AybW52bWZ2ZzlTVTMxeXZxeWxKMHdRcm1HeURXZ1ctV1VtdVVDSXNPMTdjNV9tSjlTbXBQM1psc19hZzVlUUJ0YU9SMEpYblFjU2tDTENpZ3BVVXpxekNJdWUxd012RDlzUHk4dlVLTDJKcFlfVmswU3JuZjR3bnk3aXJtZEJrVlU0N0IzaU50WVJqdDdEMFZmNC0tUmJId3Y5dERqcGhRSEjSAf8BQVVfeXFMTzlkTmxuYXFxTUpGWWFzWXpUcW9ucXNpQ0ZSUGJDMUQ4TGxhWE0ySlBoRkcweHBGNUh5cVVKd3c1emp6UFVjSkhOY1MxWnZwUXA5VjhjZ2tLTUdrM3pld2hjR3ZmdlQ0XzFGS2ZyS1g0ZzB1c1Y2cUh3Z1lnQ0cyVk1oZkpUNURQeGtnWjNqRjZxM2s4UktHcUxOdnNGUl8xanUwOFdfeFRsRXU0T01vWXM2ZExhSldpbWVpVFlVQzgxcEU1dTNxR3BfaHhxalZ2WGF2Y0xMaW1rdEg2N2ZhR1BJejNkbzY0dnZHRFZuTjNBU1ZXYmV4ZjZDcEVLLVNN?oc=5",
-    "fonte": "Valor Investe",
+    "titulo": "Fechamento (03/12) | Ibovespa recua 1,11%, na terceira queda consecutiva; dólar sobe a R$ 5,6864 - InvesTalk",
+    "resumo": "Fechamento (03/12) | Ibovespa recua 1,11%, na terceira queda consecutiva; dólar sobe a R$ 5,6864 InvesTalk",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WZ1VvYTE3b2JyWm5hNDRKbVl1WkpUb1NXWkZmblVzV21ZeVdyVDBNNHkyS0Y1NlRuLXk4SWphTnVIOG1ITVQ2aWpzUTBKeE9BcFlzUHRaWjcxVTFTUFVWc1NOX0RmX3R1eG52a0xkTUlSQXd6dWc?oc=5",
+    "fonte": "InvesTalk",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "c76e25ab4bf093f1bedcf8d08e5c12c11a6d8dd4d7340177a395f00fc0aaba8f",
+    "chave": "cbdb1fd30f50e8ee33a6e6d9a4576c58b8fb727fe9077f0baf0ab74f67907556",
     "ativos": [
       "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
+      "WRLD11"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Ativos Internacionais",
+      "Ações Brasil"
     ],
-    "score": 12,
+    "score": 11,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Economia perde força: Chegou a hora de o Banco Central cortar a Selic? - VEJA",
-    "resumo": "Economia perde força: Chegou a hora de o Banco Central cortar a Selic? VEJA",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVYteVR1NFJHc2tSUHpYS3ZmTkY2U0F4Q2U2ZWxXVW1Bby14VVhDbnplVWlDY3M1VkNJVmQ0bUZtRTVkRXJMV2toVEkxM2czTUwxVjZpRXdKeVAtbnhlM3R5U2RDRm9wT1pTRFVaTTE3RHJQcmJYV3ctZHVtbmRqVnVqTV9HY1lwUG1xbEhWR2JfNUpDVE1NZDlkWWpDdERXYnhnMFh2WHc4UzM2WUZQU1E0eUpzbkZyRXdpcDFn?oc=5",
-    "fonte": "VEJA",
+    "titulo": "Banco Central Europeu (BCE) avança na preparação do euro digital e mantém meta de lançamento para 2029 - ADVFN",
+    "resumo": "Banco Central Europeu (BCE) avança na preparação do euro digital e mantém meta de lançamento para 2029 ADVFN",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUt2bHNSOFY3b3YwaVdPWGt3SVZjQnJZMUVtSkp4cThoejYtZ3dBMWFWNmdxTVhULWUxWTFQODJMQnJVSWg0OGpiVnlRNVphZkw1S0hSWEVZdmw4S2txVEd6TzVPelRLck84LWZXSkxGQ2RaYjU3ZFQ1QWtkQkVYRjM3Um5vdjkwR1NTLXJOT0RmclYyM2w0R3pIcU5KS0hkMmNxVjlieTF4QWxqSFIwTHhaeEZURzdRSzBqSERWZXVuaVIxWlhJT2U1WGduVmdwN0E?oc=5",
+    "fonte": "ADVFN",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "8c4f65699f0a586f17b85a72ffcf041defd65d757ae5fc6aae950e0a885863df",
+    "chave": "4987b568820de0fe85b72219dda8ceb9aaa8df35cf8960e238a7eaa283dd03ee",
     "ativos": [
-      "IBOB11",
-      "KNCR11",
+      "SPCX34",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Banco Central vai apurar por que bancos negaram prazo extra a produtores - Campo Grande News",
-    "resumo": "Banco Central vai apurar por que bancos negaram prazo extra a produtores Campo Grande News",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTRBRUVCSThVaFJDSmlVc0dma2hDSjVheGNqb0l1THZtZlV5cUNxNWVMM3VVSzFJcXlUZTJlNU51Uk9Lb05zNUJYMEQyLXdONmNkTjNCejBZMVBlU3NpNno4dWdKcENzalo0M3hDZlVTNVA0eDUxV2hTTFF5NnBBMDJhcVZTLU9tMzJiT21obzEzTmZvZDFaVjFSRnBKalRVbGhxdW9Cb3RqQ2ZyRnZzMmZ2Z1VwRVU?oc=5",
-    "fonte": "Campo Grande News",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "3a0779380d18d31f5e9f27eb877798304c5ab06a2874511ebad6f6193425b0a7",
-    "ativos": [
-      "IBOB11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
+      "Ativos Internacionais",
       "Caixa / Reserva"
     ],
     "score": 11,
@@ -100,28 +119,6 @@
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
     "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Ibovespa Fecha em Queda e Amplia Ajuste em Dezembro com Respaldo de PIB Fraco - Forbes Brasil",
-    "resumo": "Ibovespa Fecha em Queda e Amplia Ajuste em Dezembro com Respaldo de PIB Fraco Forbes Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVkyYkZsQ0JrMzJkNG1KZWtVMEJhazE4UTg1eGJnYXZqbDVZc0NkV2x2SUhTOTZZZjBZOVFhSDN6ZjNDb3lTMTlzR2xCblowWVcybGtkN3FyM2tqSWNBd2U2RDZjNmRKS0ZyZ3U4Qk4yVUJjMk95bWxfR0UxUTZzQm9QaUJHeWNIVEJvbFI3Zi1yd2NBSjNXUkxiQXVMQzJnQlF0ckVWczFMMHhUSGtGeEt5Y0w?oc=5",
-    "fonte": "Forbes Brasil",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "638ec2419380ecb20860385cf28dc433071e763d56741d32953ee65f4aca7bb7",
-    "ativos": [
-      "IBOB11"
-    ],
-    "classes": [
-      "Ações Brasil"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
-    ],
-    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
