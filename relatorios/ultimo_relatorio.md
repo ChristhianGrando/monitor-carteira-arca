@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 04/12/2026 10:26
+# Relatório da Carteira ARCA — 04/12/2026 19:55
 
 ## Carteira monitorada
 
@@ -13,131 +13,131 @@
 ## Resumo
 
 Notícias coletadas agora: 50.
-Notícias novas, ainda não enviadas antes: 43.
+Notícias novas, ainda não enviadas antes: 42.
 
-Foram selecionadas 15 notícias relevantes para este envio: 6 de alto impacto, 9 de médio impacto e 0 de baixo impacto.
+Foram selecionadas 15 notícias relevantes para este envio: 5 de alto impacto, 7 de médio impacto e 3 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Dólar tem 4ª alta seguida e fecha a R$ 5,68; Ibovespa cai 1,11% - brasilagro.com.br
+### 1. Expectativa para a próxima reunião do Copom - Monitor Mercantil
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, CDB 100% CDI
+- Fonte: Monitor Mercantil
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPX0ZUckhrRHAtTkU5UGFZTG1LR0ozRG9XY0VFS09HSDg5RGhBdUZ2QWlzeFVnMHJRVWRkVHNHQnF2eG45WC1uem5EcFZQWFJnb2l2S3AzNkszbFJieWlNSkY1cFd6NGVHNXRMNUZDVC1wQzZDSnBpS1NGSmFTZV9Cd1NiV1RCZw?oc=5
+
+### 2. Ibovespa ensaia recuperação com dado de emprego nos EUA; dólar recua a R$ 5,68 - Exame
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, WRLD11
-- Fonte: brasilagro.com.br
+- Fonte: Exame
 - Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWNyUWE1Wlg4VXlYMi1SMkV5QUZMRk1wa243bXpMSDBrY1B6S0F6U3lZZzVoSlYwSWh0ZldkaDZRNHV1N3ptYVJYMld5ejh4M0dkR1NHY2hSc1VlTXM0RVY4V1cwams2dFktLVFoelRULU4zUmFFU0p5UXgtb0dvTloxejlXZFlxaDh3UzhKd1VaTkhvQmhnN2JYd0VUc2VxMHFn?oc=5
+- Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE56cC1SSmhKM0Y5eGFZdDRzRmkxam1oOXc4Q0ZnYkItN0h4MTZzdWlTYmVKb3NUZ1JDdC1SZ1dLa051dlQ5Mkt2X21lTkRvVjh0ME1HOXp1cXZ0eXczOVk1cnFrWFNKMXB6UTc4?oc=5
 
-### 2. Fechamento (03/12) | Ibovespa recua 1,11%, na terceira queda consecutiva; dólar sobe a R$ 5,6864 - InvesTalk
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: InvesTalk
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE9WZ1VvYTE3b2JyWm5hNDRKbVl1WkpUb1NXWkZmblVzV21ZeVdyVDBNNHkyS0Y1NlRuLXk4SWphTnVIOG1ITVQ2aWpzUTBKeE9BcFlzUHRaWjcxVTFTUFVWc1NOX0RmX3R1eG52a0xkTUlSQXd6dWc?oc=5
-
-### 3. Ibovespa hoje: risco fiscal no governo Lula e dados de emprego nos EUA pressionam juros - Estadão
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: Estadão
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ0NOa0tYcXZsay1LeHN0OXJSVzBNZERncko0SHl3OUtLZnlucjFmMGtsdGdWd2RjNTRHUDBBUWtMNUk4REU2ZlNUTVFDaDVSZi1LeTRiQW5zeDFtSHlSQmxYaXkwOVlaNlVhMU9NOUpJZTh1ZW1JSU55VzNfelpRS1RTNHFJdXJpaGNDTy1xYUdCSHJONHdzSVVONFRIcktMMjc1TVdncXdfQW4xM1BDMFpZa21BS2RiZklZMWRRdHhFQzN6NzFvbHhSRmVWbVgtMW1SSHFNYmt4UndqeV8weGJqZE8zQlRQ?oc=5
-
-### 4. Ibovespa desvaloriza mais de 1% e dólar atinge R$ 5,68 nesta quinta-feira - VEJA
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: VEJA
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQTk2b0RTLWU0YWNqRUNCNVNlQlFDQUJFX0FJbVJvR283NzMwRG9lRXNwbjZHdnlVVU5jMXpWeGM4UEllU2lMUjl3cEJ0Qmt5YkI0MlVZT3JtR1RKWVdsalVGV3VfcHAxTmZ3LWxpcEM3M2xZeF95Z0F2WXZYRnFtak9xRmpqZFAxSEdYSXVweDZQTUVoNE9LY2NYM00zdjVYV04tRmZCb0tXdw?oc=5
-
-### 5. Dólar sobe e Ibovespa cai em dia de dados fortes de emprego nos EUA e falas de Trabuco - G1
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: G1
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBSV2xtNnVJTVA4WGF2NVNhd0tHNTYxMUlQYU9Wb0h5UWxDT2pWM3ZJVmJpN3hEX0ZHQXZ2ZjUxMUFkb2JfVVlIMDFLLURaai1QMHlRMDh1LURMdG5Pc2FMQzVaYTZVV0hsSmFYM2ZxT2RJU2pmZzllStIBhwFBVV95cUxORmhNLTBmLXJfcllMYjhqdE1kbkE1YmdSYWdlNzhfYVB2a2Z1YWdsdmRKVU9SZ1UtTDBxUnEtdHNvbTBYRlZ2UzFheGxkbWVVemtQWmVGUkF6NTZvem5TOVEtSzFhdHRYTjU0WXpoLXBnVGlDX01QN2RWM0dIWVpBb2tCcXpkbFE?oc=5
-
-### 6. S&P 500 e Nasdaq abrem em queda com cautela sobre juros do Fed - CNN Brasil
+### 3. Nasdaq e S&P 500 abrem em baixa com queda da Nvidia após notícia de atraso de relatório trimestral - UOL Economia
 
 - Impacto: Alto
 - Ativos afetados: WRLD11
-- Fonte: CNN Brasil
+- Fonte: UOL Economia
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3NPWkVQWllsd1NOOWM1bXlBcW9tNVhkN3BydHJLZy1rQ3ZfYjZuWHVPM0pXYUFBcDlZdW1kWk01eWh5UU5JZ2U2WW5VTS1Gb2p3SmpOMFNISHNUckFQWjEwa1k5bmVyUEs2ZW1WbzFua3c1b0FCUVZScE9xMEJSVmlzTW1NNFJqWnhVS2J3RF9nLWFuTzVpMkdFU3pOQWVhYUdvZ281MkpYM2hsRVIyUW50YUM?oc=5
+- Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxPblItanY3cUVac3AxbnpYOVhTRGNxWENVNHJneDIyMmRmb0plX3AwcFNSd1BDWHJua2JmQjEybWVQa1pCTlhmMHZkTDN5WnNMWUlMTEJPZHZqT3VNeEtLcXF3QW04ckZ6WU1pOWNQRllsVjBJMWxvTU1HOWhSSDREUDZ0MlVjVVhNTjRZc1VFcmxTRk5JUjcxRjdicFpsOTVLcXBNLTFFS2RjUTRiVnhLTGJRYmVVU3F2c2V2X2hqN2thb2k2SzBxcWZhelRackNWRzZjN2xnVXZrZ0xCbUJQSF9IRG9hb3ZFQUliQWdB?oc=5
 
-### 7. PIB fraco deveria “animar” a Bolsa, mas o Ibovespa caiu. Por quê? - InfoMoney
+### 4. Nasdaq e S&P 500 abrem em baixa com queda da Nvidia após notícia de atraso de relatório trimestral Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos
+
+- Impacto: Alto
+- Ativos afetados: WRLD11
+- Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd2lkaGxVOWRSZmhHNTgzX3M0cGt5SVRGSDMwUlZ2MEczOEtBX3FLV1BXc2dEV1NuaGV1cFhWSHZkaWtPVHppVEtCdEhsaDlMTTItQzlJeXZ5cENuU3lDNjNnNWdJSF9ERHhXano2NXFDb2MtOTZpRGlyTU5GTUZfZUc3MW5KYlY2cnJfVy00by1VQ1VLWUpldk1PMGtmZDNHRTYzUXpIQ3UwdTdBcUduRnhiS3JIZ0Ffc1hnUDd1aGtjUi1fQXZ2eEZRUGFoM3U0QjkzVVMtOUU5YkFVcjFiZG45a3NvU3BD?oc=5
+
+### 5. Nasdaq e S&P 500 abrem em baixa com queda da Nvidia após notícia de atraso de relatório trimestral - TradingView
+
+- Impacto: Alto
+- Ativos afetados: WRLD11
+- Fonte: TradingView
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTFBCcXlZcF82aVlsOXNiLTdTdjBMTmx5SVhCVGJjTFg5RC1EY2dlQkY0Q1laRTJQU0tQTkxmRVZ3T0l1Y1lEWlJYekFRWHdibnc0aVJRYlB1SVduOUpsR0dhXy1KcWRtWEl5eDNLdmJPcURjQmw4Um1J?oc=5
+
+### 6. Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA - InfoMoney
+
+- Impacto: Médio
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: InfoMoney
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEoxQXBnSEtRS3QzSkhGYTRvTGp2cVAyWFNXNWszYndVUmRuSnRhckhTQXplQU1pRlQtaW9zai1Sb1BWZjM2eVZCWlFiSzZ1aFJwZVlHYm1nQjRORGZ5dW9kSC1JYjdVVG5xeTk5d0VTZmpjUS1CSy1BZWRZS0FuOFNPOFBDeHJROW1weTg0RQ?oc=5
+
+### 7. Mercado agora | Bolsas europeias fecham mistas; Ibovespa segue no azul - InvesTalk
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: InfoMoney
+- Fonte: InvesTalk
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjhCcmdjNS1mZHNlU1g0Z2kxMnhwMHIweXEtbHpmdmYxS0lUVlNSZ0ROTDlIak9DVXZaNzdOb3FSWm9nY1d4NnhWSUJraWdiaVNEb21Ybk5GUGJpZ0pKcS1FUi12T05PUVNxS2FmWUdCRml5bUR0WmlxRElwS1FXandCX1ROME5feFFteWRYWWlfYXY3ZmxiWHYxMVQxUkxlMzNmNFFWTUtab3RaRjlsRmFMNFppbXdPZlHSAb8BQVVfeXFMT2VCeG9OZTFOZTVKRnVTbmhVam83TmRxdjVuVVE4WDR5Um8xQ2VzU0hSRU5lM0hKS211emFIVUIxbmxrSmNYQmZFYzNVencxMlJjUVdfQlRNOEUyTkRMVW1Pb1dvZTFvemlVUWZkYnd6blVub2JOMFhsZUFWbElIdFpJTFZZaG1vcFZSLWpJWjVaTDVUbHB6alBQSEdvQ2RSc3FzRVVwNDlhZDRmenBQRFp4Ym9lTVN3ZEdpR080QXM?oc=5
+- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTFBxakFBalRNX2JsMTNQRFU4UmNFWl9mVWFvNy10SzJhaFlVbF9WQVhxZUpQZm5TOFhCVjEzRjRXY3JXM1pEemVLM2YyaklTbmFScURGQlZXQzZhQ1hmdmgzeUw2anp6Z2RhSENnV1gyUnJRYjdLMnc?oc=5
 
-### 8. Dólar vai a R$ 5,68 com dúvidas sobre ajuste fiscal; Bolsa recua 1,1% - UOL Economia
-
-- Impacto: Médio
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: UOL Economia
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU3hNR2tnbFN3bHNTM3hUbmQ4RkI0cFRRWU5jVE9nU0VsNTJ3TDBOUzVnZWROeldZWENmaGRLQzhUSTlhX3BvcGNhWXA4b21iLUZ0UWpzeFJqUjByOVd5ZFB0SU11NWRyWXl2bmY1WncxRUVNNTlyRzJCa1Vzd0o3aWVpVWQ0al9JQjI1VGhBajh0WV80Vmd4TGRKQ3dZUFMwcXk1T3l5WXAtS1VaZ2dUSE9XLUZ6N1NR?oc=5
-
-### 9. S&P 500 recupera perdas e Nasdaq 100 sobe após executivo da Nvidia concluir depoimento - Bloomberg Línea Brasil
+### 8. Ibovespa tem alta limitada por receio fiscal e piora em NY, enquanto payroll fica em segundo plano - Estadão
 
 - Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: Bloomberg Línea Brasil
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0dySjZXZUxpU1ZoUU1Pc253YlRkT1ZPWGxBU0tTbnhUYkFIcEliM2pweVc2dTFEcnk0RE5PX0x2eFpDdWVZVjFWVGNqMzVBdHZaWDZwQXpyd2g1SV9lOXM5cTFqNDdhM1RPcERTMUQ3QUM3ZWQwdHVGQW9nWnFfN1VYamJtR04xZmp6eTE5Mk45QTNkMHZONHlGeENkTDBaLTZQWTBJTVVKeVhEMjVIZ1huVHgzaHE4Z1phSzdzODRWQnRZNTBVNtIB3AFBVV95cUxOME1ZZDBGM3QwSjZrQ3pqRUFRTGxzVWdIT1h1NG54ZnVlSS01VG92a1NwdUZVYWhQWkgxQnJ6R2picktGR05UUlpMeE91WDExcUlzLVFsY3pZMjB0cTNMdFpjdENBVTBBY1pud0pHbDM2TnJwQXY1T3A3VW1FaF9HMEVidXVjaGZ3dHZ6MDVKTGJ5YjVJWjd2Ym05S2VMZTc3VmlnMWRxVHVEVXJOX0pUcmZLdEl4WG1venZscDc4LWJicU54YVFmMzdXNi1TLXpLbnkxUXZ0UUtjTnc4?oc=5
+- Ativos afetados: IBOB11
+- Fonte: Estadão
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5
 
-### 10. S&P 500 pode subir quase 18% até o fim de 2027, projeta XP - VEJA
+### 9. Ibovespa busca recuperação após sequência negativa, enquanto payroll fraco e pressão das techs dominam os mercados americanos - ADVFN
 
 - Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: VEJA
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWdDNUVtSUpfOF91Z2prbXZhdUU3MkpXLUV5Q1lSTkQzeXBOUzRmZWF2bjh4NzlwU2F2eTNRYXFPZW81YnFTOUxCT2xhMWRiVnRwWUgzZVdVQkp0enFxSzlYLXJKMTdOcS03WUx2SmEtSnN5dVNsbG51WUIzMURGdlNhMjJxMHFDLVRnWGVwY3lYSGtQdS0xaGx5MU5hUzlSS0xTd1g3LXBYdjVY?oc=5
+- Ativos afetados: IBOB11
+- Fonte: ADVFN
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZVJOVEo0QzlUMTJvcFA1aDBUSVI2Snk4ak93TlVjeVB4YjVvZk43QTE4a2NZS3JFSEFYYnhCbUJDdDd6MnFzbWxxSzhFak0wM1Z2NXB3UzJHUEJXandmZzB2SXFSMnpTSTl6bXhUWi16N2JUV1dTbGMwZ0M1Yy14cF8zRF9saVNFLWhFdG5pWXdKUkFGSUlWaVJmRUk5cUYtN09nUzJ4MnRmSmdMcFZTUE1MM3pXT1pPNUYwUUdQZURWWTFiemVfa2NrSm5PcUxIalhYU1dHV3ltUTNKVlVOMFNhU2hvV205bmFVd3AzRDhyZw?oc=5
 
-### 11. Citigroup revela meta do S&P 500 para 2027 ao prever que aposta em IA 'evoluirá' - TradingView
+### 10. Os futuros do S&P 500 reduzem as perdas após a divulgação dos dados de emprego de novembro - TradingView
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
 - Fonte: TradingView
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1MllYT2Fzb2dUWHMtT1k5c2tCMHRBTmExeHM4NWMtRjl1bEJXTTZIeTJtb3o4bUFfNHpOSTJnS1pWQnlKYW5jVTFwemxkRDFXV2NiamZGSWhHQW1CajRHb2lVenhKUQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE1NUkw0dHlXclRFWTRWcndJOW85d3FJZ2FKd2xFcTN0NG16dDU0bkpucllseW9wSU1aVjJKQ3pXblRpNkRlSGxmMnBkMjRzeXN5OV9Jb2xwVVZTZXc3ZUdIX0I1SGNyZkNQcFBwc2FlZXBUNTd1Yjgw?oc=5
 
-### 12. Inclusão no S&P 500 pode forçar entrada de US$ 11,7 bilhões nas ações da Cheniere - BeInCrypto
+### 11. S&P 500 recua com queda da Nvidia e preocupações sobre receitas da OpenAI - Times Brasil | CNBC
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: BeInCrypto
+- Fonte: Times Brasil | CNBC
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMidEFVX3lxTFBld1BqOHBLV1FuUW9qYW5KTGsxSVlFWTRxSFRJbEJrVEZrYzdVWnpncGtMU2JpZUtIR2szR003ZTBrRFN4ODExQ2k4YjRfVExtWkFQRWlDZmRWdjU5TWdROUJzTnRoalZJYUhNT013OFFsVmxs?oc=5
+- Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE9nOFNoMW1vaEkxVkpTa19uOTlpTDZUV2ozS2pxampEeC11aXU4bEdCSF9TUkZxRUx0eU51aE85QXZOLVFtV3Jremp4b3JrME9qaDA3YUxJTlVyUWV0bU16LUNFUHhWX1JCQnl6MWNYdU1hOGhK?oc=5
 
-### 13. Btg S&P 500 (SPXB11) - trademap.com.br
+### 12. Nvidia despenca e puxa Nasdaq após notícia sobre atraso de balanço - InfoMoney
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: trademap.com.br
+- Fonte: InfoMoney
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiTkFVX3lxTE16NnpLM29reEVJRG5tNlNjd0tBY0ZsSnUxMFVPQV8wQnFXaG83Tnc3OVY1STlDZlVqVzdZWUdpelhWeFl4UjRfWlNKQU9qZw?oc=5
+- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaDV0NHA4UTZoNU9CT0hNbkdQRE9xMjdZOU9JRDJ4ekhrR3FTSU8yQk5Nb0VSRERub3NDX3F6Y2N3RE9zN25VcjUzNWgyeWViNEJpdTJtWkdGbUFfOXI1VWxBaG9nNE5Id3BoWW1BTVJlaHQ0OVVmeE5tbmE0aXZXYmdudi0wcnlQWEN4dzJpVjVTTEVqdWN3NW8ybVhubkJlQ2p5M3JmWWEwaE13SHZteXBpaGdBeDNE0gG-AUFVX3lxTE50WFN0emd0YnRia1V1cFdUZWh1d25oamxzeWlYSld2SEpQSEVjNUdkRHhpZGdhRXV2ZFc4allNNGVPYzZ6U19uRlMxYk1kODRFYmpEWVBTSk5RR2ZaS3lkU0d3emtZeVB3Mmt1SUtPcWV4RFVncEN6bTYtX2hzQ1FsMjNlakJqbjRVeG5xV21fTDlUWHRFZ0Jrc1NmOEhxa3NDNUhKQmdfdERRVUFkY0EtWFlndGE1dFVHWGZSdEE?oc=5
 
-### 14. O BofA prevê que o S&P 500 chegue a 7.800 até o final de 2027, com um crescimento dos lucros de 14% no próximo ano - TradingView
+### 13. “O futuro do Bitcoin no longo prazo é positivo”, diz Elon Musk - Livecoins
 
-- Impacto: Médio
-- Ativos afetados: WRLD11
+- Impacto: Baixo
+- Ativos afetados: SPCX34
+- Fonte: Livecoins
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnB5RTRoU2t2WVdBalNBRDZJY2pFQ21qUjZUb28wOEswcERRSGt6TG1ZZ01iQzgtbkhBMF9TZy1xbHlfQWZwc2lBYndXajFES3RIaVdBX3I5ZVVDT3NESkhJeWRlT1ZPRHlKTi1mZjU0NVRKVl85dDVYOC1pUnZmeHFweWJjSGYyeFUxNU130gGTAUFVX3lxTE1BdGltLUpQQ3Z5UFAwUkoySGdVOWRldm50MW9XWDRUYkdyREhQLUZVR0s3a0hsWWxFelBHMFNtSUZfc2dHeHdoVzltaXkwOWZ6SmJObk41Rmg3ZGtwbnpWSVd2WHdlcnEzQ2lnQ1o2Z2FCLWFtWjZVc0ZsdnJoelpWVzRVR05TdGFPWmt1TXBGZzNINA?oc=5
+
+### 14. Tesla e SpaceX, de Elon Musk, ainda não chegaram a acordo sobre fusão - CNN Brasil
+
+- Impacto: Baixo
+- Ativos afetados: SPCX34
+- Fonte: CNN Brasil
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlEza1lXWGN1LTlFcURKcjQ3a1hhZ2swcW04VFFYMVZuSFZEUGx0YUoyT1pCMjdaRG5lSHRzQUp4ZjhCbEtpeE15aWotbkp5LThEMGxXV1pYVHNSNHhRQzVOc3dxU1pYcHB0OEtHRk81aXRkaElIcHVzYy1xZ1l0czJsZWhIc3hJQUJic1lfdTQ1M2Z2WV9zcjJfdDZRMGlCZ3FCc3lQU2JUcG1mZEF0WXZYeTZtNGdYSmlTRjR3?oc=5
+
+### 15. Por que as ações da Tesla caem hoje? O silêncio de Elon Musk pode ser um motivo - TradingView
+
+- Impacto: Baixo
+- Ativos afetados: SPCX34
 - Fonte: TradingView
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE4xUEZ2Z1BNd2JCNEhFeFdsRDk5a3VTYVpxaUFVSEsxVG54Wl90N0x5emZEM2J6YVZjWllYRUJvVGpWTjhXby0tV184enhIcTEzYzdTUUZKdnJvaVdwdG9kb0VUX0FTTGw4a0c2V0c4QW95TGpfT1N3?oc=5
-
-### 15. Elon Musk sugere que IA e robôs podem resolver dívida pública dos EUA - Tribuna do Agreste
-
-- Impacto: Médio
-- Ativos afetados: WRLD11, SPCX34
-- Fonte: Tribuna do Agreste
-- Explicação: pode afetar exposição global e dólar; pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNYTNOU2dmbS1tZ3I3TlM5MnpFZ3JsbUFCOUotaHRCZmZHNVcybFVXUEJqMHBmRFdubGlNSmdHVk5LajRpTlA1Uno4UUlyRTdLdjNqSVJpRUFSZl83X2JYRGdtcEdaV2VsUG1HZ2RvQjNLaVJWOHk0MzVYWlpVdGJ4YWVWNkt5TXBvRjRtRnVfdzhIVTBiNExodzZyaGpnc1gxT2tpRHpfTnBRWEd5bENFUUZEXzFNM1pJS01qYlRRQkJFZ2x3NzZWdlZB?oc=5
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NSkI5NE9oUVlxODI0eHNUcThqYUNtN29Oeks0S2R4aGxFZFR6YnlKWFVjSVVHcWttZVVCbTNYRUtFZTVyVm8tdEt5QTVJUGZnREdYbDRpSThTcGlxWDlFVDh2Zmswdw?oc=5
 
 ## Conclusão para o próximo aporte
 
