@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "titulo": "Anthropic estreia-se em bolsa com a maior oferta pública inicial de sempre - RTP",
+    "resumo": "Anthropic estreia-se em bolsa com a maior oferta pública inicial de sempre RTP",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdW93bktlVjBuY0VqZUgtbm16anRtV1Q1MUloTkozc0VCQXd4M3BsT1hUNm1iOHpBVktmMl9DNkxmZ3lkYnJjWjJqSUpxdkdOYnFEd1pKWjdNU1lOc21TTFYxQmtaQzRfTkZzZEpldjJOSDFGSVB0QjJaZXhmcm9hZEFHOC0tSkExcTNOM1JQZkh5eTlsMmdHRHpiaVZock9lUWJ1MjRXRjE5bTJlTmw3RGdBc2daajB0alpnWQ?oc=5",
+    "fonte": "RTP",
+    "consulta": "IPO OR oferta pública inicial OR abertura de capital OR estreia na bolsa",
+    "chave": "96a93af6eeaf7cb55bf491a406e291545c4bf82fb048d7671c32e84a9793be56",
+    "score": 12,
+    "motivos": [
+      "cita IPO, abertura de capital, prospecto ou estreia",
+      "cita oferta pública, follow-on ou emissão de ações",
+      "tem relação direta com mercado financeiro/bolsa"
+    ],
+    "tipo": "IPO em fase avançada",
+    "estagio": "Oferta subsequente / follow-on",
+    "acao": "Ver se a oferta pode diluir acionistas ou melhorar caixa da empresa. Não entrar sem analisar preço e objetivo da captação."
+  },
+  {
+    "titulo": "Kora conclui IPO na B3 - b3.com.br",
+    "resumo": "Kora conclui IPO na B3 b3.com.br",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0VW9RRmNPeFBGSkNqdGNkZ01ueFpteEptSUI2S3BrWnZ1SFQzMU1ibXM3WFhuVnhuSWFfV0ZnaDExdjFqSk81Tk5aUE9YUVVjQ3NrSHZ5dnpVNnVscXJDMVZ0U3BOTTNvRmtDQkRaQ3g?oc=5",
+    "fonte": "b3.com.br",
+    "consulta": "IPO B3 OR oferta pública inicial B3 OR estreia na B3 OR prospecto IPO",
+    "chave": "27e69f5bd7a65940e181c6a346435da39c2e7e993d2d632584a2a4608a89a557",
+    "score": 10,
+    "motivos": [
+      "cita IPO, abertura de capital, prospecto ou estreia",
+      "tem relação direta com mercado financeiro/bolsa",
+      "envolve bolsa, regulador ou mercado externo"
+    ],
+    "tipo": "Radar de IPO",
+    "estagio": "IPO / abertura de capital",
+    "acao": "Acompanhar. Não é recomendação de compra, apenas radar para estudo."
+  },
+  {
+    "titulo": "Modalmais conclui IPO no Nível 2 da B3 - b3.com.br",
+    "resumo": "Modalmais conclui IPO no Nível 2 da B3 b3.com.br",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM2hLR1o5Wk5ZWThDVS1RMmVabHFPLXA5ckI2RU1GOUhvRm1neElTX2hkWTVocUNDcEZ1SjJRWmlvRl9iVHlnRkh4VWNOLVBzeUNQSUZfMFFOOXRaa1FQRWVsMk1ieXhOSXF4WjNiWkVtWWE4a3NZZW9YMzVJTnFkLVhUcEk2UQ?oc=5",
+    "fonte": "b3.com.br",
+    "consulta": "IPO B3 OR oferta pública inicial B3 OR estreia na B3 OR prospecto IPO",
+    "chave": "491ced7268595910b668b5688719f2f8fb22681e55303c200bf1254a13e66dbc",
+    "score": 10,
+    "motivos": [
+      "cita IPO, abertura de capital, prospecto ou estreia",
+      "tem relação direta com mercado financeiro/bolsa",
+      "envolve bolsa, regulador ou mercado externo"
+    ],
+    "tipo": "Radar de IPO",
+    "estagio": "IPO / abertura de capital",
+    "acao": "Acompanhar. Não é recomendação de compra, apenas radar para estudo."
+  },
+  {
+    "titulo": "IPO da Anthropic em 2026: listagem da ANT na Nasdaq, preço por ação de US$ 83 e guia de negociação - WEEX",
+    "resumo": "IPO da Anthropic em 2026: listagem da ANT na Nasdaq, preço por ação de US$ 83 e guia de negociação WEEX",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObXItRUg2UktZTHB2VnlySGg5MjF0TDB5WjJWZnp3d3NZVzFrbW02TGRDa1lRa1BLemNTcUllSTllcGNTcjgwVjBPVUQtS05ub093REhSNlJCNlJWTV9aOEFMczZhbE1Bb1VQUjFta1FQRDJqTGF0ZHA0R2lNM2JJUUpFVlNHT1pjMlE?oc=5",
+    "fonte": "WEEX",
+    "consulta": "Nasdaq IPO OR NYSE IPO OR IPO market OR upcoming IPO",
+    "chave": "e9bf788afc8a4912845bccf66edc1cfa92780b2c3a38ba7a344d6ed7930eb55a",
+    "score": 10,
+    "motivos": [
+      "cita IPO, abertura de capital, prospecto ou estreia",
+      "tem relação direta com mercado financeiro/bolsa",
+      "envolve bolsa, regulador ou mercado externo"
+    ],
+    "tipo": "Radar de IPO",
+    "estagio": "IPO / abertura de capital",
+    "acao": "Acompanhar. Não é recomendação de compra, apenas radar para estudo."
+  },
+  {
+    "titulo": "Ações da refinaria Dangote, na Nigéria, disparam 30% em seu IPO - CNN Brasil",
+    "resumo": "Ações da refinaria Dangote, na Nigéria, disparam 30% em seu IPO CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWF1R3h3cFRFdHhyb0x1cHhYdDQtV09zM1RHZFpJOFpXbmtDejQ4ZkdDOUdxRmIxaFRmXzRCNUk1YjBEZWMzdjhOZFFwdHkxaVZkanlheEZqX3FlRHRBR1ZzS1RoVFpuUVNJb2VMZ2lObUlfOVVpUW5lWUhVU3JBUmpDWjdBM0xwZ1lxX3Y4MDJiTERuc19zdVZWV2UtY2hSZUlucUJvVXFhQXNNdGZIbDhTRQ?oc=5",
+    "fonte": "CNN Brasil",
+    "consulta": "follow-on OR oferta subsequente OR oferta de ações OR oferta pública ações",
+    "chave": "8189bff6a9859fc6484ebf7d4c8e91cb84084427f9e999f6d7022503b01264e5",
+    "score": 8,
+    "motivos": [
+      "cita IPO, abertura de capital, prospecto ou estreia",
+      "tem relação direta com mercado financeiro/bolsa"
+    ],
+    "tipo": "Radar de IPO",
+    "estagio": "IPO / abertura de capital",
+    "acao": "Acompanhar. Não é recomendação de compra, apenas radar para estudo."
+  }
+]
