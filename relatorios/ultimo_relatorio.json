@@ -1,49 +1,8 @@
 [
   {
-    "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta - InfoMoney",
-    "resumo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGhMLTY2emdZRWxaemdPcGNOdW9ZS1dVNEo4bGRFUnA4UVN6a3hVMERfVG5MQzdXWFFhbE5tdERkNjBvczJzeGFXdEwyX3FVVUpsZFBJWEh5aGp3a3N1eHdyenJnM0VKbUpJdVFybFdxODRHeFItR215VEVJcG9zMENLSEFaVHBCQk1IWVJ3SQ?oc=5",
-    "fonte": "InfoMoney",
-    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
-    "afetados": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "impacto": "Alto",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
-  },
-  {
-    "titulo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos - Valor Investe",
-    "resumo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos Valor Investe",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaE9hNGxxRW1CZndNdnFrRjBPdVRVaXdqTUNyTG5ZZXUzWlY1NWhaZTNsRk84NjlOUUI2ZDZuQlZHbUtMSXlScDdGYXdpb1AybW52bWZ2ZzlTVTMxeXZxeWxKMHdRcm1HeURXZ1ctV1VtdVVDSXNPMTdjNV9tSjlTbXBQM1psc19hZzVlUUJ0YU9SMEpYblFjU2tDTENpZ3BVVXpxekNJdWUxd012RDlzUHk4dlVLTDJKcFlfVmswU3JuZjR3bnk3aXJtZEJrVlU0N0IzaU50WVJqdDdEMFZmNC0tUmJId3Y5dERqcGhRSEjSAf8BQVVfeXFMTzlkTmxuYXFxTUpGWWFzWXpUcW9ucXNpQ0ZSUGJDMUQ4TGxhWE0ySlBoRkcweHBGNUh5cVVKd3c1emp6UFVjSkhOY1MxWnZwUXA5VjhjZ2tLTUdrM3pld2hjR3ZmdlQ0XzFGS2ZyS1g0ZzB1c1Y2cUh3Z1lnQ0cyVk1oZkpUNURQeGtnWjNqRjZxM2s4UktHcUxOdnNGUl8xanUwOFdfeFRsRXU0T01vWXM2ZExhSldpbWVpVFlVQzgxcEU1dTNxR3BfaHhxalZ2WGF2Y0xMaW1rdEg2N2ZhR1BJejNkbzY0dnZHRFZuTjNBU1ZXYmV4ZjZDcEVLLVNN?oc=5",
-    "fonte": "Valor Investe",
-    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
-    "afetados": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "impacto": "Alto",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
-  },
-  {
-    "titulo": "Artigo: Selic rende mais que os dividendos de 86% das empresas - Sindipetro - SJC",
-    "resumo": "Artigo: Selic rende mais que os dividendos de 86% das empresas Sindipetro - SJC",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZhenN2cUJLZG81ME5WWjlIRUJyMjBGLW04OGFqMnlrSzY4VHJVcXlhLXk5R3dsNmlGU1BzZTdjUlowa0hhVWJNcjdfVzFXR21qTlhpZDZwcjUyM0k0RFV3bnp2V0JiNmJrLWl3MzZ0YkhjMEUtZU1maFo3djJuTUJMWmx1LXJuamY2c0F2eDRFNF80UWhpVmRXSUIteG54akE?oc=5",
-    "fonte": "Sindipetro - SJC",
-    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
-    "afetados": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "impacto": "Alto",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
-  },
-  {
-    "titulo": "Dólar tem leve alta e fecha a R$ 5,58; Ibovespa recua 1,15% - brasilagro.com.br",
-    "resumo": "Dólar tem leve alta e fecha a R$ 5,58; Ibovespa recua 1,15% brasilagro.com.br",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpUVE2QkMyMjRYT0VkS28weC1uQjJYN3QxQ0JvMHB2cDM0Wkk5SEVaVllIN0dtT1c2eTFpVkVXMVNYdUJfX0xNSkJ4X3pHYWlmX1g4b0diOW9tVE1Ca2Nvb3ZvaTFiRVNBbTdmdXlzM0hNZlcyMC16MzZpRUQ1eGwzd3RaUE4zR3JpVnhWSlA5dmxIeHd3SFhGT2pjMEE?oc=5",
+    "titulo": "Dólar tem 4ª alta seguida e fecha a R$ 5,68; Ibovespa cai 1,11% - brasilagro.com.br",
+    "resumo": "Dólar tem 4ª alta seguida e fecha a R$ 5,68; Ibovespa cai 1,11% brasilagro.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWNyUWE1Wlg4VXlYMi1SMkV5QUZMRk1wa243bXpMSDBrY1B6S0F6U3lZZzVoSlYwSWh0ZldkaDZRNHV1N3ptYVJYMld5ejh4M0dkR1NHY2hSc1VlTXM0RVY4V1cwams2dFktLVFoelRULU4zUmFFU0p5UXgtb0dvTloxejlXZFlxaDh3UzhKd1VaTkhvQmhnN2JYd0VUc2VxMHFn?oc=5",
     "fonte": "brasilagro.com.br",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
@@ -54,61 +13,74 @@
     "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
   },
   {
-    "titulo": "S&P 500 e Nasdaq abrem em baixa com enfraquecimento de recuperação de IA e foco no Fed - UOL Economia",
-    "resumo": "S&P 500 e Nasdaq abrem em baixa com enfraquecimento de recuperação de IA e foco no Fed UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcFdQS1d4MG9FcTBhalowdDZHQzhUeUF3XzBZQjNFVlRRV0Q3X1NONlRLVGxxN3hCdE5EclJNLXF0NW1faW5nbERIYmxjVURPdU5GaG9pY2VycjR0SWxTRkhEdE1SYXhsNTBkdVZwZHZaRHc0QTlQOGcxY3duejIya1BkNnhqeVByR2JpTVREMk1HZXdHcVgzekkySTR5ZllGNHRHQ0Q3eEM5empsNTZMX1hLUnJRbjhIbVFTZjZ0TVZZazFyVjhxWjBRaldlNV9fNFJKZ253TzdaeTREOXc?oc=5",
-    "fonte": "UOL Economia",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "afetados": [
-      "WRLD11"
-    ],
-    "impacto": "Alto",
-    "explicacao": "pode afetar exposição global e dólar"
-  },
-  {
-    "titulo": "S&P 500 e Nasdaq abrem em baixa com enfraquecimento de recuperação de IA e foco no Fed - Notícias Agrícolas",
-    "resumo": "S&P 500 e Nasdaq abrem em baixa com enfraquecimento de recuperação de IA e foco no Fed Notícias Agrícolas",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMkZRTGxkRzR6WTZlVzE5SFp6MEctbWFJMTRaUVpDMWJEWVZvcUxVRi1LWU9pTnNuNXh2c1ZwX29RNTVycGNmQVJiSm50LW9JTW1fNXlxVmF6ejNDeHc0Z19odWRtWTNNMmdiLU9WRng1ZWh4THZBZGpwZDdIZmpJRmVOVnVVOWk5SkktZGdxNlRTbDlsSmNxRkxYcWxqbkJRRHZvTUVYMFN1Szl3c1JfV2xYTGFuMFgzdGtVYWhEUzU2cWtVSS1wM2x0eXBLMXc0dDQ0NjlCUEpkNmZ6bWlsYzJPdVZVck1ldlAteG1ETlVrcE3SAfgBQVVfeXFMTXFBZ2ZCZGNzZDhpNjlzUXJpZWJHV2NzUlJyOGlKdWsyaWZBUHpNMXpnWGFqdGxXYUttaDRWYWtKdXVGVFJyQXN0ZXBveTJraFZWMG1HOXlGNkhUSzlaZ05lZko3OXUyUmtwWlhMbU1YYzlqMWY3QzB0QzN2Z2lrV2x3YU1HQy1QVEVoRVhYeFpLTkRVcGJUaXJuMkJIWW1YWnhmUGhFaVZJTmV4bTRxTUh4a0hnSkJGSHlYSDJpZXpZSGFSQWxpVU4zdkV2ZXpFbWVYdXY1YXJibXdPcFlwajMzUkRieUJEd3d0bmpNVDRabGU4SWh6RHo?oc=5",
-    "fonte": "Notícias Agrícolas",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "afetados": [
-      "WRLD11"
-    ],
-    "impacto": "Alto",
-    "explicacao": "pode afetar exposição global e dólar"
-  },
-  {
-    "titulo": "KNRI11 lucra R$ 26,5 milhões e reduz vacância; veja quanto - Fiis",
-    "resumo": "KNRI11 lucra R$ 26,5 milhões e reduz vacância; veja quanto Fiis",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oakVVNHZ0aG9FWWxGNDVLSVlCQklia3ZZWDl6NkQ0eDZjTUZScjFNNC1lOUV5OWNQcGdVdEMxWmNDNldyYWxldkh2YTUzMi1UdmRtdWw1ZFd1QjhnclZDTWYzS3dTUF9TSHhQMjZDZWEtY3lQRjlWZA?oc=5",
-    "fonte": "Fiis",
-    "consulta": "HGLG11 OR KNRI11 OR KNCR11 OR fundos imobiliários OR FIIs OR CRI",
-    "afetados": [
-      "HGLG11",
-      "KNRI11"
-    ],
-    "impacto": "Alto",
-    "explicacao": "pode afetar FIIs de tijolo, vacância ou aluguéis"
-  },
-  {
-    "titulo": "Banco Central mantém Selic em 6,5% diante das incertezas econômicas, avalia FecomercioSP - FecomercioSP",
-    "resumo": "Banco Central mantém Selic em 6,5% diante das incertezas econômicas, avalia FecomercioSP FecomercioSP",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjJhcUZjaHlnSDBxWE5WWFI1Y1JnNnpkRk04NElTeXYwaTFRMVlQcHRBRnVxaXNDX0V3Xzd4YmRxV2xzcUFUazdLQVRVTVRoYVZGbDNxbHF4YXJJV1R0VUNyWk5FTUN4Y2RELU1ONTFlS1E3eDRMblJyeTZZOEJCX0p5NV8zRVFwYjhOUjBCa3VQdl9uRnZocWdfQTRHcW1MakduZGVjM3pjek9fcTZraExiVTNxSlpCUFRYc0hwUGFnb3AwUi1sa2RVckVXNllyam5Wag?oc=5",
-    "fonte": "FecomercioSP",
-    "consulta": "CDI OR Selic OR IPCA OR Banco Central OR Copom",
+    "titulo": "Fechamento (03/12) | Ibovespa recua 1,11%, na terceira queda consecutiva; dólar sobe a R$ 5,6864 - InvesTalk",
+    "resumo": "Fechamento (03/12) | Ibovespa recua 1,11%, na terceira queda consecutiva; dólar sobe a R$ 5,6864 InvesTalk",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WZ1VvYTE3b2JyWm5hNDRKbVl1WkpUb1NXWkZmblVzV21ZeVdyVDBNNHkyS0Y1NlRuLXk4SWphTnVIOG1ITVQ2aWpzUTBKeE9BcFlzUHRaWjcxVTFTUFVWc1NOX0RmX3R1eG52a0xkTUlSQXd6dWc?oc=5",
+    "fonte": "InvesTalk",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
+      "WRLD11"
     ],
     "impacto": "Alto",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
   },
   {
-    "titulo": "Ibovespa Fecha em Queda e Amplia Ajuste em Dezembro com Respaldo de PIB Fraco - Forbes Brasil",
-    "resumo": "Ibovespa Fecha em Queda e Amplia Ajuste em Dezembro com Respaldo de PIB Fraco Forbes Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVkyYkZsQ0JrMzJkNG1KZWtVMEJhazE4UTg1eGJnYXZqbDVZc0NkV2x2SUhTOTZZZjBZOVFhSDN6ZjNDb3lTMTlzR2xCblowWVcybGtkN3FyM2tqSWNBd2U2RDZjNmRKS0ZyZ3U4Qk4yVUJjMk95bWxfR0UxUTZzQm9QaUJHeWNIVEJvbFI3Zi1yd2NBSjNXUkxiQXVMQzJnQlF0ckVWczFMMHhUSGtGeEt5Y0w?oc=5",
-    "fonte": "Forbes Brasil",
+    "titulo": "Ibovespa hoje: risco fiscal no governo Lula e dados de emprego nos EUA pressionam juros - Estadão",
+    "resumo": "Ibovespa hoje: risco fiscal no governo Lula e dados de emprego nos EUA pressionam juros Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ0NOa0tYcXZsay1LeHN0OXJSVzBNZERncko0SHl3OUtLZnlucjFmMGtsdGdWd2RjNTRHUDBBUWtMNUk4REU2ZlNUTVFDaDVSZi1LeTRiQW5zeDFtSHlSQmxYaXkwOVlaNlVhMU9NOUpJZTh1ZW1JSU55VzNfelpRS1RTNHFJdXJpaGNDTy1xYUdCSHJONHdzSVVONFRIcktMMjc1TVdncXdfQW4xM1BDMFpZa21BS2RiZklZMWRRdHhFQzN6NzFvbHhSRmVWbVgtMW1SSHFNYmt4UndqeV8weGJqZE8zQlRQ?oc=5",
+    "fonte": "Estadão",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
+  },
+  {
+    "titulo": "Ibovespa desvaloriza mais de 1% e dólar atinge R$ 5,68 nesta quinta-feira - VEJA",
+    "resumo": "Ibovespa desvaloriza mais de 1% e dólar atinge R$ 5,68 nesta quinta-feira VEJA",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQTk2b0RTLWU0YWNqRUNCNVNlQlFDQUJFX0FJbVJvR283NzMwRG9lRXNwbjZHdnlVVU5jMXpWeGM4UEllU2lMUjl3cEJ0Qmt5YkI0MlVZT3JtR1RKWVdsalVGV3VfcHAxTmZ3LWxpcEM3M2xZeF95Z0F2WXZYRnFtak9xRmpqZFAxSEdYSXVweDZQTUVoNE9LY2NYM00zdjVYV04tRmZCb0tXdw?oc=5",
+    "fonte": "VEJA",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
+  },
+  {
+    "titulo": "Dólar sobe e Ibovespa cai em dia de dados fortes de emprego nos EUA e falas de Trabuco - G1",
+    "resumo": "Dólar sobe e Ibovespa cai em dia de dados fortes de emprego nos EUA e falas de Trabuco G1",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSV2xtNnVJTVA4WGF2NVNhd0tHNTYxMUlQYU9Wb0h5UWxDT2pWM3ZJVmJpN3hEX0ZHQXZ2ZjUxMUFkb2JfVVlIMDFLLURaai1QMHlRMDh1LURMdG5Pc2FMQzVaYTZVV0hsSmFYM2ZxT2RJU2pmZzllStIBhwFBVV95cUxORmhNLTBmLXJfcllMYjhqdE1kbkE1YmdSYWdlNzhfYVB2a2Z1YWdsdmRKVU9SZ1UtTDBxUnEtdHNvbTBYRlZ2UzFheGxkbWVVemtQWmVGUkF6NTZvem5TOVEtSzFhdHRYTjU0WXpoLXBnVGlDX01QN2RWM0dIWVpBb2tCcXpkbFE?oc=5",
+    "fonte": "G1",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
+  },
+  {
+    "titulo": "S&P 500 e Nasdaq abrem em queda com cautela sobre juros do Fed - CNN Brasil",
+    "resumo": "S&P 500 e Nasdaq abrem em queda com cautela sobre juros do Fed CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3NPWkVQWllsd1NOOWM1bXlBcW9tNVhkN3BydHJLZy1rQ3ZfYjZuWHVPM0pXYUFBcDlZdW1kWk01eWh5UU5JZ2U2WW5VTS1Gb2p3SmpOMFNISHNUckFQWjEwa1k5bmVyUEs2ZW1WbzFua3c1b0FCUVZScE9xMEJSVmlzTW1NNFJqWnhVS2J3RF9nLWFuTzVpMkdFU3pOQWVhYUdvZ281MkpYM2hsRVIyUW50YUM?oc=5",
+    "fonte": "CNN Brasil",
+    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "afetados": [
+      "WRLD11"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode afetar exposição global e dólar"
+  },
+  {
+    "titulo": "PIB fraco deveria “animar” a Bolsa, mas o Ibovespa caiu. Por quê? - InfoMoney",
+    "resumo": "PIB fraco deveria “animar” a Bolsa, mas o Ibovespa caiu. Por quê? InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjhCcmdjNS1mZHNlU1g0Z2kxMnhwMHIweXEtbHpmdmYxS0lUVlNSZ0ROTDlIak9DVXZaNzdOb3FSWm9nY1d4NnhWSUJraWdiaVNEb21Ybk5GUGJpZ0pKcS1FUi12T05PUVNxS2FmWUdCRml5bUR0WmlxRElwS1FXandCX1ROME5feFFteWRYWWlfYXY3ZmxiWHYxMVQxUkxlMzNmNFFWTUtab3RaRjlsRmFMNFppbXdPZlHSAb8BQVVfeXFMT2VCeG9OZTFOZTVKRnVTbmhVam83TmRxdjVuVVE4WDR5Um8xQ2VzU0hSRU5lM0hKS211emFIVUIxbmxrSmNYQmZFYzNVencxMlJjUVdfQlRNOEUyTkRMVW1Pb1dvZTFvemlVUWZkYnd6blVub2JOMFhsZUFWbElIdFpJTFZZaG1vcFZSLWpJWjVaTDVUbHB6alBQSEdvQ2RSc3FzRVVwNDlhZDRmenBQRFp4Ym9lTVN3ZEdpR080QXM?oc=5",
+    "fonte": "InfoMoney",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11"
@@ -117,21 +89,22 @@
     "explicacao": "pode mexer com bolsa brasileira/IBOV"
   },
   {
-    "titulo": "Ibovespa Futuro hoje cai 1,09% com exterior e fiscal - ISTOÉ DINHEIRO",
-    "resumo": "Ibovespa Futuro hoje cai 1,09% com exterior e fiscal ISTOÉ DINHEIRO",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkdyV1ZGd1dhNl9TQWdFYVdjMnBxTGxmMHZveEdZYUc1TGZDeFJwLTlrbUF2bG85TkZnb2FFeXFRaVREVUtkaXNyOVo1X3E2QTIwQ3V3a1J0aU9LV3VMMVJFRmhQcWxsa3pNd25VOVQwSTFqcFczVzlYNUk3Sldsajd1ZXlMMEk?oc=5",
-    "fonte": "ISTOÉ DINHEIRO",
+    "titulo": "Dólar vai a R$ 5,68 com dúvidas sobre ajuste fiscal; Bolsa recua 1,1% - UOL Economia",
+    "resumo": "Dólar vai a R$ 5,68 com dúvidas sobre ajuste fiscal; Bolsa recua 1,1% UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU3hNR2tnbFN3bHNTM3hUbmQ4RkI0cFRRWU5jVE9nU0VsNTJ3TDBOUzVnZWROeldZWENmaGRLQzhUSTlhX3BvcGNhWXA4b21iLUZ0UWpzeFJqUjByOVd5ZFB0SU11NWRyWXl2bmY1WncxRUVNNTlyRzJCa1Vzd0o3aWVpVWQ0al9JQjI1VGhBajh0WV80Vmd4TGRKQ3dZUFMwcXk1T3l5WXAtS1VaZ2dUSE9XLUZ6N1NR?oc=5",
+    "fonte": "UOL Economia",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
-      "IBOB11"
+      "IBOB11",
+      "WRLD11"
     ],
     "impacto": "Médio",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV"
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
   },
   {
-    "titulo": "S&P 500 fica estável, enquanto papéis de tecnologia como a Nvidia derrubam o Nasdaq 100 - Bloomberg Línea Brasil",
-    "resumo": "S&P 500 fica estável, enquanto papéis de tecnologia como a Nvidia derrubam o Nasdaq 100 Bloomberg Línea Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQS1BazVTVlRFaGtBUWdkdFQyNXE2QnBqWWozejZsMkV5bWw1ajJPVktlQWdqeEpQQWJpMVZYXzR4b2dEQURmaDdJWUwxOHJmSTE0dG1oelJqSEdPal9oWmE0bkViYW1UVmZSN2NxRjJDZGZnX2JZTlkwZU54QVlncHBnYWpEY2hSMlVjaTJRWFhKSU5rVmlJNC1OdngzbTQ1M3o1T1ZyTW5xTDU1LTR1YWc0R3lHUlRwNnZOWnN1RktSWDRJa2I3RNIB3AFBVV95cUxPZTl4UE5VNUh4Y2xvNW9qZVBzQVd3eWZlVGhENzZ2VHN1Rmc4Y2ZUajE2MVFOY0NDTGRPLTBqYTdyeEVNQXF6Yjg1ZEd0LWRXTzBnc0YybDZXY3pnbGRVaWJ6dWtyZHBKcHppNWRQU2p1OVByLXZuVEJNX1NkNDNscGZRdERtRTZuNzg0TEVhT2JINENQSGtnZDBHQmJhOXA5d2JXVnBHZTFVR3I2Um85YnYwVHU4ck01YjA2dVlla0toLXhubXhpSHd0WE5za1B3LUI3Nng5Ny1XZ3Fr?oc=5",
+    "titulo": "S&P 500 recupera perdas e Nasdaq 100 sobe após executivo da Nvidia concluir depoimento - Bloomberg Línea Brasil",
+    "resumo": "S&P 500 recupera perdas e Nasdaq 100 sobe após executivo da Nvidia concluir depoimento Bloomberg Línea Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0dySjZXZUxpU1ZoUU1Pc253YlRkT1ZPWGxBU0tTbnhUYkFIcEliM2pweVc2dTFEcnk0RE5PX0x2eFpDdWVZVjFWVGNqMzVBdHZaWDZwQXpyd2g1SV9lOXM5cTFqNDdhM1RPcERTMUQ3QUM3ZWQwdHVGQW9nWnFfN1VYamJtR04xZmp6eTE5Mk45QTNkMHZONHlGeENkTDBaLTZQWTBJTVVKeVhEMjVIZ1huVHgzaHE4Z1phSzdzODRWQnRZNTBVNtIB3AFBVV95cUxOME1ZZDBGM3QwSjZrQ3pqRUFRTGxzVWdIT1h1NG54ZnVlSS01VG92a1NwdUZVYWhQWkgxQnJ6R2picktGR05UUlpMeE91WDExcUlzLVFsY3pZMjB0cTNMdFpjdENBVTBBY1pud0pHbDM2TnJwQXY1T3A3VW1FaF9HMEVidXVjaGZ3dHZ6MDVKTGJ5YjVJWjd2Ym05S2VMZTc3VmlnMWRxVHVEVXJOX0pUcmZLdEl4WG1venZscDc4LWJicU54YVFmMzdXNi1TLXpLbnkxUXZ0UUtjTnc4?oc=5",
     "fonte": "Bloomberg Línea Brasil",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
@@ -141,9 +114,21 @@
     "explicacao": "pode afetar exposição global e dólar"
   },
   {
-    "titulo": "O Citigroup prevê que o índice S&P 500 alcance 8.300 até o final de 2027 - TradingView",
-    "resumo": "O Citigroup prevê que o índice S&P 500 alcance 8.300 até o final de 2027 TradingView",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVSWpCVkdyOGtLNkxuWkZscGRKZHZqdkhyaHZYbXlHSnVIS2h1T1pMVTNpeFZpS21Wc0s4YWpTY1NoaG5sUlktRl9rd3QyeWI3UHNvS0VGZGtHbWZ2Wk4tN3RySmVsb1JINmNtbENDemZ6LTZnTHJJ?oc=5",
+    "titulo": "S&P 500 pode subir quase 18% até o fim de 2027, projeta XP - VEJA",
+    "resumo": "S&P 500 pode subir quase 18% até o fim de 2027, projeta XP VEJA",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWdDNUVtSUpfOF91Z2prbXZhdUU3MkpXLUV5Q1lSTkQzeXBOUzRmZWF2bjh4NzlwU2F2eTNRYXFPZW81YnFTOUxCT2xhMWRiVnRwWUgzZVdVQkp0enFxSzlYLXJKMTdOcS03WUx2SmEtSnN5dVNsbG51WUIzMURGdlNhMjJxMHFDLVRnWGVwY3lYSGtQdS0xaGx5MU5hUzlSS0xTd1g3LXBYdjVY?oc=5",
+    "fonte": "VEJA",
+    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "afetados": [
+      "WRLD11"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode afetar exposição global e dólar"
+  },
+  {
+    "titulo": "Citigroup revela meta do S&P 500 para 2027 ao prever que aposta em IA 'evoluirá' - TradingView",
+    "resumo": "Citigroup revela meta do S&P 500 para 2027 ao prever que aposta em IA 'evoluirá' TradingView",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1MllYT2Fzb2dUWHMtT1k5c2tCMHRBTmExeHM4NWMtRjl1bEJXTTZIeTJtb3o4bUFfNHpOSTJnS1pWQnlKYW5jVTFwemxkRDFXV2NiamZGSWhHQW1CajRHb2lVenhKUQ?oc=5",
     "fonte": "TradingView",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
@@ -153,10 +138,10 @@
     "explicacao": "pode afetar exposição global e dólar"
   },
   {
-    "titulo": "XP reduz preço-alvo do S&P 500 após balanços do 3º tri, mas vê alta de quase 18% - InfoMoney",
-    "resumo": "XP reduz preço-alvo do S&P 500 após balanços do 3º tri, mas vê alta de quase 18% InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHpzTWdZTzU0cWN1MWtPdThvY09sb21nTVNTcXhQSjZUMXc4WDFRQWtUNnVGQkM1MmhOU2lCQ3BYeFFIZWZfa21kRm5Ubkc2WjhEbF9PTFY5RUlKWmNFMlkzeHlXdnotNDg0SDV4TnAxQXk2NXFlMjV5X3E3Y0IwUjE5cHFzUmtYNGlQd1htQ0hxeGdscWkyS0J6M2J0cWt1R1I2OG5WUm9BcXVINTcxNFBERUjSAboBQVVfeXFMUHBHb3hfU0hSXzM2amg5YXB3TnZTeGFPUnpLS1NZUDNpaVBZU1VIRUhPTUMyNV9mTVBKOXByM0ZkNWxicEJlRUhNZTVQU3dIMXFoYzZfZ3RERXZhY2YtTVY0aEs4eERiRDNvM19nRlpPMG1hWTAzSnFfTmUzclRnR1U0cVFfY2lTN1F0Yy1qQkZRUEJUMXpsNXYyTHZjOFVPYTRvNHNDRFJpelNlMmtNVUYwREZ4Vkk2VWpB?oc=5",
-    "fonte": "InfoMoney",
+    "titulo": "Inclusão no S&P 500 pode forçar entrada de US$ 11,7 bilhões nas ações da Cheniere - BeInCrypto",
+    "resumo": "Inclusão no S&P 500 pode forçar entrada de US$ 11,7 bilhões nas ações da Cheniere BeInCrypto",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBld1BqOHBLV1FuUW9qYW5KTGsxSVlFWTRxSFRJbEJrVEZrYzdVWnpncGtMU2JpZUtIR2szR003ZTBrRFN4ODExQ2k4YjRfVExtWkFQRWlDZmRWdjU5TWdROUJzTnRoalZJYUhNT013OFFsVmxs?oc=5",
+    "fonte": "BeInCrypto",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
       "WRLD11"
@@ -165,10 +150,10 @@
     "explicacao": "pode afetar exposição global e dólar"
   },
   {
-    "titulo": "Citi alerta para um caminho \"complicado\" para o S&P 500 em 2027 - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "resumo": "Citi alerta para um caminho \"complicado\" para o S&P 500 em 2027 Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNlFCRHlDaFBveXNQazZmbFc3U1AxcUN4RHBJTkZJd1pzUWZpSlBHU1RUYXUxdFdCbTVOV0Z3cnlOYU1UM2hWX2lDRkp3V3I3YjUzdTRocFNaQnUtN0VHQXZCcmI2Q0JaSFd0bXdsQlo4UHlBUmp4QndxNkQ0VVN5QXRhSkw3bWNlREpoNURhVGNYYTlKMEl6TE1kRmxVSXA3a3dTajA2Vko2eENRRng3aXo2MGtQa3c?oc=5",
-    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "titulo": "Btg S&P 500 (SPXB11) - trademap.com.br",
+    "resumo": "Btg S&P 500 (SPXB11) trademap.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16NnpLM29reEVJRG5tNlNjd0tBY0ZsSnUxMFVPQV8wQnFXaG83Tnc3OVY1STlDZlVqVzdZWUdpelhWeFl4UjRfWlNKQU9qZw?oc=5",
+    "fonte": "trademap.com.br",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
       "WRLD11"
@@ -177,15 +162,28 @@
     "explicacao": "pode afetar exposição global e dólar"
   },
   {
-    "titulo": "Equities: S&P 500 dips despite broader gains - Deutsche Bank - tmgm.com",
-    "resumo": "Equities: S&P 500 dips despite broader gains - Deutsche Bank tmgm.com",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNGpfWlRMQXIyVHlVMzBGT1JjbGRkOWNoT2dGb0N3SnllVjRSRG9aSl83MVNkQUU1NVpYVGVEazVqcmFBTmJGbjNCd1FVcmthNWZQaUNNQ2U3RTJ6VV8zNjhTNkplbkRocU5CZGtYRU5ZMXZORXlkV2tmZG92dnVKakV5NEFTYmhJbDJUcmFQdlpfcmVQU2Y5VmhMOVlnSm5OR1hZMDE1Q1VYQmhnZXh4Nm9vd3RSTWZDZTdqMTBnNA?oc=5",
-    "fonte": "tmgm.com",
+    "titulo": "O BofA prevê que o S&P 500 chegue a 7.800 até o final de 2027, com um crescimento dos lucros de 14% no próximo ano - TradingView",
+    "resumo": "O BofA prevê que o S&P 500 chegue a 7.800 até o final de 2027, com um crescimento dos lucros de 14% no próximo ano TradingView",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xUEZ2Z1BNd2JCNEhFeFdsRDk5a3VTYVpxaUFVSEsxVG54Wl90N0x5emZEM2J6YVZjWllYRUJvVGpWTjhXby0tV184enhIcTEzYzdTUUZKdnJvaVdwdG9kb0VUX0FTTGw4a0c2V0c4QW95TGpfT1N3?oc=5",
+    "fonte": "TradingView",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
       "WRLD11"
     ],
     "impacto": "Médio",
     "explicacao": "pode afetar exposição global e dólar"
+  },
+  {
+    "titulo": "Elon Musk sugere que IA e robôs podem resolver dívida pública dos EUA - Tribuna do Agreste",
+    "resumo": "Elon Musk sugere que IA e robôs podem resolver dívida pública dos EUA Tribuna do Agreste",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYTNOU2dmbS1tZ3I3TlM5MnpFZ3JsbUFCOUotaHRCZmZHNVcybFVXUEJqMHBmRFdubGlNSmdHVk5LajRpTlA1Uno4UUlyRTdLdjNqSVJpRUFSZl83X2JYRGdtcEdaV2VsUG1HZ2RvQjNLaVJWOHk0MzVYWlpVdGJ4YWVWNkt5TXBvRjRtRnVfdzhIVTBiNExodzZyaGpnc1gxT2tpRHpfTnBRWEd5bENFUUZEXzFNM1pJS01qYlRRQkJFZ2x3NzZWdlZB?oc=5",
+    "fonte": "Tribuna do Agreste",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "afetados": [
+      "WRLD11",
+      "SPCX34"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode afetar exposição global e dólar; pode afetar SpaceX/BDR e tecnologia internacional"
   }
 ]
