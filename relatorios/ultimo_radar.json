@@ -1,63 +1,11 @@
 [
   {
-    "titulo": "Juros de 1% a.m. mais inflação ou Selic? - JOTA Info",
-    "resumo": "Juros de 1% a.m. mais inflação ou Selic? JOTA Info",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjVzQ0JiaUI3VEJkRUZzLVFvU01ZXzhhRmpKTVk5VWw0RC1lVXpRQnd4NW9TaVpndXZ3RzFwMlkzMEdPNkZqM3RzYms2RWpLanVqMk1DNGNHV0FoTWNZUWJwMVB4LTY5RXR2MzJsYWRqeng2T3B0UG9mbWdfb3NLNWhWZEg3U0FITlNXYkR3?oc=5",
-    "fonte": "JOTA Info",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "7a09952dba8c302a62688e3812883d522fc16e6eb7fde8c183ed65bee1cde58c",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "IPCA-15 de maio fica em 0,46%, segundo IBGE - CDL/BH",
-    "resumo": "IPCA-15 de maio fica em 0,46%, segundo IBGE CDL/BH",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMaU9tMkQ2SnVad21HWFFwNHVqS0lCMFZ0X0FYdlpPV0x0S0dMeUpFeEUyRndDSTBMc29BdzRHSXNLOTJ3cUlpZmQwTktfdVc0SHpfTXJzTVFqU2NYY3JPSHd3WTMwWDJ6dDZYN0tuYW1zb002Zk4wS3JxbkROQQ?oc=5",
-    "fonte": "CDL/BH",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "8097b61793feb27b5e5f2a5e0b9635e7e07f37d185148eac26c6c10906589f7e",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Ibovespa tem leve queda, entre alívio com juros nos EUA e cautela fiscal - UOL Economia",
-    "resumo": "Ibovespa tem leve queda, entre alívio com juros nos EUA e cautela fiscal UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeS1EUjljWmVxcjF2aUVQUmdtdVU0T1A5VC1ZT3lkbkw1V09WdDdXTUU5b2I3d1hSd1ExXzA2a1o0YzBMSC1iSnN0NlZmZTItNk1CRVdnRGxOaFFiQ09IOTBKRVBHUVV3dW4tR2RvU2ZaMms5bmlBYUR5UEh2X01xNzJqQlk3RUd2b1lPZWM5YXhyb2pGMFpPdC1rM0lSWHBBUzNHRW9aX2dmMml0Z0premkwZlVGSGpGLTFTYnhSbTdsTXhRNTg0U2ZwaHIwdXVQdHM2Z3BqRQ?oc=5",
-    "fonte": "UOL Economia",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "dd919705b867a3b79220d5aaa4d197ac12672a32d82d1009bad18db1214e60ea",
+    "titulo": "Ibovespa cai 6% em dólar e amarga pior desempenho entre pares globais na semana; Natura tomba 17% e lidera perdas - Seu Dinheiro",
+    "resumo": "Ibovespa cai 6% em dólar e amarga pior desempenho entre pares globais na semana; Natura tomba 17% e lidera perdas Seu Dinheiro",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVpBLUVFcjAyRjRIS1M2OEhvenBOVFRLd25qTmU4MElvSTRmeEpDWFA5cWM5TnBjQ3E2VWdUNnQ5UTllNkYtVGZXOExRUjRvZzE0WDRoaUpGTXptc2xnaFlIWld6OU5WcEZ2cFRXTGZ3QXhmZGFWRnRsMTh4eUtTZXhwdFk3QmxockNORDNTU05UVUJSTk4wRTZzaXVjd2E1QVJ6ZktnRkgzRlJjVnY1dU1LMXBvOFk?oc=5",
+    "fonte": "Seu Dinheiro",
+    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "chave": "a23f078cc6d885ee5712674e4573bb130d00cc5a5d9e5aec22ef6a1930a15a08",
     "ativos": [
       "IBOB11",
       "WRLD11"
@@ -76,34 +24,58 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "S&P 500 e Nasdaq abrem em queda com cautela sobre juros do Fed - CNN Brasil",
-    "resumo": "S&P 500 e Nasdaq abrem em queda com cautela sobre juros do Fed CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3NPWkVQWllsd1NOOWM1bXlBcW9tNVhkN3BydHJLZy1rQ3ZfYjZuWHVPM0pXYUFBcDlZdW1kWk01eWh5UU5JZ2U2WW5VTS1Gb2p3SmpOMFNISHNUckFQWjEwa1k5bmVyUEs2ZW1WbzFua3c1b0FCUVZScE9xMEJSVmlzTW1NNFJqWnhVS2J3RF9nLWFuTzVpMkdFU3pOQWVhYUdvZ281MkpYM2hsRVIyUW50YUM?oc=5",
-    "fonte": "CNN Brasil",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "6da4d0d75c0820127aa98f775ee827c5e0e0304423b52f1235c69459860f67fb",
+    "titulo": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado - Livecoins",
+    "resumo": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado Livecoins",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVU8tOXUzMlBFc19TNk9aemtPdHFVQUNOUW8zSnA2X19odlNydThSTG5VVTNEVHVrbktNSERrem1jZmtyS0xaVjdIY0ZEQXRNTkNPQTgteUk5a256ZWpickZMQ1NEODROYUJHSjVobHgzSVAtWDVCU2d5dTVoM1lkeDNYc1JpNUstcmw4YzJWODFVYW1QaHRSYnpMNnc5aUx5d0dPbkRDS0tJQXUyUXZ4ZEFxbGxGa2hWQTcxdHhMSkJsQmZfeVVqa0l1UURDYjI2d1Vzay0tVndETWlEOVhIYnV1NlpNSTFGa1V3M2JtMlZMTUtzUGfSAfsBQVVfeXFMTXhmY0FqRkNoMnczMjVHQUhrbU5PdV9YNTZvcDFKRWRZSkx4aFpsY3RVZHNtUjg0a1RWalYzek1tXzc1Q1E0bTVERGhYNHdmSE5aaWxHa3ZudEhBNzdqZ2ZOZTk4MW13TEd6cWFuMGdjbURpcDNPMmt2TS1oUXNselFqR2M1cmdrcU9vc3RxSC1jdnpDdFFJbkZsY2V2RGd2S1hTTEpoTU0wYWFTQzQxQ2dqVFpNQ1NTNldrYUU2YnYySDdhd0ZVQVlhQWhBWmtYaXowN1k0em5QWjZNalY1NHFpVWZ3QzdIVlRmeGk2dk4tVkpacnZEUHB1eVE?oc=5",
+    "fonte": "Livecoins",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "c5093eb726a4fc953fcd90dcd1b0f5355b855aa9676e586f7091a135de8f9954",
     "ativos": [
-      "WRLD11"
+      "KNCR11",
+      "CDB 100% CDI"
     ],
     "classes": [
-      "Ativos Internacionais"
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 11,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central decreta liquidação extrajudicial de duas empresas de crédito do grupo BMP e da Conta Pronta - G1",
+    "resumo": "Banco Central decreta liquidação extrajudicial de duas empresas de crédito do grupo BMP e da Conta Pronta G1",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTFoQ3BWMjg4TnpaYVAyNEotWjk3ME5IcnkyZFFkYWtYQ3RxZW9ZTGpvVW1ZZ094WjJTenZKV3pXbzJ3eTFXTkVHUS10RlNGdDRSaXBwbFVhenB1NXFKdUh4cXI0Y0RiR1pFLVpmcDdadTc3VnZnQ3ItSDFXTWswSXdHYTlGd1XSAZYBQVVfeXFMTXVSaVFmS0daWVFXMC1rZElvUEplTGhOaWV1VXVHVW50S1I0TkhmMXBuMnhZa0JMYzFyc3ZTYllvaTRzS2ZBdVQ0VjhNUWJrdGMwMVhkLUpORi1XVnRrY1dGSWFqaERiTnZUbGwzNnZDaHFRRk1OUVV0X3RUcHNrUHFSMzFhQVpxemttamt3SHNCQmZKbEtR?oc=5",
+    "fonte": "G1",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "250ee10752e4c09ec0aff857040ea136399c1092734f3eea56fe0bba87bbe9ae",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
     ],
     "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Oportunidade de estudo",
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Guilherme Solino | Novas nomeações põem à prova a autonomia do Banco Central - Poder360",
-    "resumo": "Guilherme Solino | Novas nomeações põem à prova a autonomia do Banco Central Poder360",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb1JKUjVJNHV3ZEZ2WEF5RTdYNEFmTVo0YjM0QjZfOEpjTFFtYlp1TzlfY2s2N09sdzZzUkIzQ1FTTi04NV9ObVNlb2VGRTdJenZoenViRHRtbXVKN2RsbVpBOWlFR1pUSXhIamZmWjlWa2cybVd1bTh1Yk5fSnV6c2w0SWJlcExtSHFMM016V2NVeWRzeUdiajhn?oc=5",
-    "fonte": "Poder360",
+    "titulo": "BC publica Pesquisa de Estabilidade Financeira (PEF) - Banco Central do Brasil",
+    "resumo": "BC publica Pesquisa de Estabilidade Financeira (PEF) Banco Central do Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNV3BFeGlZVTQzTW5EWkpIWmpRSTRwZHFPZlFtbDBMbHM2ZWM3YTZPLW83dVJKRHY3UGxQMEtveXFma3Zrb2FyOHZmMGMwNk5sakxORU9FS1lpaExI?oc=5",
+    "fonte": "Banco Central do Brasil",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "74199fe28fe9902cd6345a37199064ab346cb027ef56d0bbafbab00cd56d08a8",
+    "chave": "2ee6dd1008df2b3ce91183ec1e080f33f6e8f321794a1f2ff0ddb094196f7c46",
     "ativos": [
       "CDB 100% CDI"
     ],
