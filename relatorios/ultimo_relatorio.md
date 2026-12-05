@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 05/12/2026 02:42
+# Relatório da Carteira ARCA — 05/12/2026 19:34
 
 ## Carteira monitorada
 
@@ -13,131 +13,131 @@
 ## Resumo
 
 Notícias coletadas agora: 50.
-Notícias novas, ainda não enviadas antes: 36.
+Notícias novas, ainda não enviadas antes: 29.
 
-Foram selecionadas 15 notícias relevantes para este envio: 3 de alto impacto, 6 de médio impacto e 6 de baixo impacto.
+Foram selecionadas 15 notícias relevantes para este envio: 4 de alto impacto, 5 de médio impacto e 6 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Ibovespa tem 4º dia seguido de perdas com pressão de NY; dólar sobe a R$ 5,70 - Money Times
+### 1. Juros de 1% a.m. mais inflação ou Selic? - JOTA Info
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: JOTA Info
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjVzQ0JiaUI3VEJkRUZzLVFvU01ZXzhhRmpKTVk5VWw0RC1lVXpRQnd4NW9TaVpndXZ3RzFwMlkzMEdPNkZqM3RzYms2RWpLanVqMk1DNGNHV0FoTWNZUWJwMVB4LTY5RXR2MzJsYWRqeng2T3B0UG9mbWdfb3NLNWhWZEg3U0FITlNXYkR3?oc=5
+
+### 2. IPCA-15 de maio fica em 0,46%, segundo IBGE - CDL/BH
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: CDL/BH
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMifkFVX3lxTFBMaU9tMkQ2SnVad21HWFFwNHVqS0lCMFZ0X0FYdlpPV0x0S0dMeUpFeEUyRndDSTBMc29BdzRHSXNLOTJ3cUlpZmQwTktfdVc0SHpfTXJzTVFqU2NYY3JPSHd3WTMwWDJ6dDZYN0tuYW1zb002Zk4wS3JxbkROQQ?oc=5
+
+### 3. Ibovespa B3 recua e fecha semana com -3,56%, à espera do pacote fiscal; dólar vai a R$ 5,70 - Bora Investir
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, WRLD11
-- Fonte: Money Times
+- Fonte: Bora Investir
 - Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LSXN3ZUtLV3dKMXp3aHlwbzdCOFpLeXJwRUtxRGUwcUpJNldGRFVsTjNZN1MyT1U1eUJURVg5WjlJaTlOQXJLTTk5SlFZbEQ5NEhFOHlTQVZrX1VrQTVkSzZn?oc=5
+- Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxPa1hVXzdJWm5KREVDRjBUa25nYUdZSmVhYy1MLWphcTF2NkJlVVBrRWJ5RlNMLWNyTERoQ0R3VFd6MHhhYUtweVJKSHBpT21RSDBJY2Z6eF9oZ21Bc3VKNl80blUzcVRxeGNsSGYxaTRuUjFhUnNjdWhHZW5SLW54SGlMZlB5ckxyVkRxZjFfWUJvU3RjUnpBZE5DR1FCM1piZ2VJTFI2Qk13OXN5N2J6Y25pWlNURGpiRnhaVHRWM0VXbmpNcmRfcVFveGIwUQ?oc=5
 
-### 2. Mapa do Trabalho Industrial, ICEI, Bate-papo com Elas, Copom e mais - Agência de Notícias da Indústria
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, CDB 100% CDI
-- Fonte: Agência de Notícias da Indústria
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPenlaYU51SG9vdDZQZ0R1YW43QWc4aFhqckI1bElhbk1RQkM0QUlXcktWOVRTVVpGZUpkdXpOZjlZSUxCbzlmRW1BLUMzUUF1MzVUR0ZrWDRGbnpaRElQcmhCME9tUWhPYlE0c04zcHd3OEx4ZkVuZEhCdDV3bms0eS1tNmRpVWNuVXdZQzE5bUM3QzY3VlVBUjlPVm44N0RJX2x1RlBZV1BYOWpXVUc0RTFURl9uQ1VFSkFzZmNDaWkyR1JneEFYSjNR?oc=5
-
-### 3. Ibovespa tem leve queda, entre alívio com juros nos EUA e cautela fiscal - UOL Economia
+### 4. Ibovespa cai 6% em dólar e amarga pior desempenho entre pares globais na semana; Natura tomba 17% e lidera perdas - Seu Dinheiro
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, WRLD11
-- Fonte: UOL Economia
+- Fonte: Seu Dinheiro
 - Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeS1EUjljWmVxcjF2aUVQUmdtdVU0T1A5VC1ZT3lkbkw1V09WdDdXTUU5b2I3d1hSd1ExXzA2a1o0YzBMSC1iSnN0NlZmZTItNk1CRVdnRGxOaFFiQ09IOTBKRVBHUVV3dW4tR2RvU2ZaMms5bmlBYUR5UEh2X01xNzJqQlk3RUd2b1lPZWM5YXhyb2pGMFpPdC1rM0lSWHBBUzNHRW9aX2dmMml0Z0premkwZlVGSGpGLTFTYnhSbTdsTXhRNTg0U2ZwaHIwdXVQdHM2Z3BqRQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVpBLUVFcjAyRjRIS1M2OEhvenBOVFRLd25qTmU4MElvSTRmeEpDWFA5cWM5TnBjQ3E2VWdUNnQ5UTllNkYtVGZXOExRUjRvZzE0WDRoaUpGTXptc2xnaFlIWld6OU5WcEZ2cFRXTGZ3QXhmZGFWRnRsMTh4eUtTZXhwdFk3QmxockNORDNTU05UVUJSTk4wRTZzaXVjd2E1QVJ6ZktnRkgzRlJjVnY1dU1LMXBvOFk?oc=5
 
-### 4. Ibovespa fecha em queda com investidor à espera de anúncio fiscal - Notícias Agrícolas
+### 5. Resumo semanal da Bolsa | Ibovespa recua com incerteza sobre o ajuste fiscal - XP Investimentos
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: Notícias Agrícolas
+- Fonte: XP Investimentos
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkgxZEVzU3BnbDZKaFEzZzRYZzVUd215blpES3h0VjM4NlNneTk5cXdqeXJxaXQzcks4NFJvM1N4XzZaa1hLREFQdXVQT0ZyV3NyOHZNYkkxVFpEQmFSSlcwQmtBRS1GY3RTWFJ3X1BzNUFWNVVmTWgtc01BS3l2RzdpVXYwTmhKOUZ6OVUteTU5eW1jQUg0Y1VJSWFTbC13RVJ0RkhQbmJHbUg1MXdtRVI1ZldLR0lyU0QxRUJNLWpvb1lDTmRsV0MxT3NrNUxtbGlCSWxoQU7SAd4BQVVfeXFMUGV5SUpnZUI3V2Nyd3NKdlpSc0pUbklaVTVGTngybG5VRm5sX3BVMmw4Q0RJT0RtNzBaWlo5SXE3Z1FWbDBvalFFZS1hRUNWYkZXQTFiLUlPa2pxVk51UzcyaUVNcEg3akU0YmYtUjNJeUJMOHg2RkhuWG9XOExSc2pQOUZtaXY5WG04blVWY0xDaUFKcUZoNzkwWnJqWkRuNUNiR1R5UDBSazVSMVZWdGM3SVF3WDZNRlZwVGRjcHUxMjVRclJkU25YcjRHT2JKdEt5dlJVem9jZGhqR0RB?oc=5
+- Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxONjJueE1rZnhvcjBWM2FlV0hVcklobmFuVTU0NnVqMmk0ZndMUVQ2SkRRb01GYXhGYkFrYllOYjRGcWttTzRjV2RkSEMyVXRqTG9pNmJwVER0anVwdF90ZGtacGRweXFVTnI0NFl3VUJOQmJadHFnQXF6cnpnbFBrNU5oZ21rUGFUZ3JodFE0aHNVQkc1NHdZUXB6czNmT3NKVXNfWnZzdXNTREdtVThfZmppMlJhZnF3ZWp5QlZR?oc=5
 
-### 5. Ibovespa na semana tomba mais de 3,5%; veja as ações que se destacaram - Estadão
+### 6. F1: Elon Musk rebate críticas de Lewis Hamilton sobre fortunas e chama piloto de ‘hipócrita’ - Estadão
 
 - Impacto: Médio
-- Ativos afetados: IBOB11
+- Ativos afetados: SPCX34, KNCR11
 - Fonte: Estadão
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXRlbXoyNnBOaEI5bS1OMllOMUxYYnhVYlpIS3ZwWm1waW5xTlZwcFY0aXJsd1k5VVJCWm16ZXJLa0ZYR0lZcERKeFh2MWhqZmNlZGdEZF8wbGtxOVdrRTNNbHpTYUN6U2NtVVlncmxPMjJlVG1xSmxOR1h5ODBVc2dSdDhNbkxNUDdTN0djaVFITlBSMTdQM3dUclFvMk5RcTFSdnpEajg3cWdLa0VFakdmVWtBZmMteno5TlJMM19wNHd6blZ1RFRTV011WFU?oc=5
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional; pode afetar FII de papel, CDI, CRIs ou inadimplência
+- Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXpwMUdKbFdNWGhqdmpJUHRZWHNDR0hNVWpuTG5MU1Q5MTJnUjhPclBxWGk5Yjc0T1gzbUxMMlM2dEJ6ckxRY0VEa1RHVkdjYlVENFJtWWFzdFoxTXhkQnhUQjhfSXpaZHJuLWdFaUM0SExmSGxrcDk3M3Q3SWlQYXdYUkJaYTUwRF9HUU1VZTlwLVNmczhSdjZ4RmgxWHZXdE5qeHktdmZlSVRJSmd6ZDVhWGlNTW9YSW5DZFBndFlPYjFnWjY5UDVPRFVGR1dPUmVOWU5DWHIwQWl0Tmc?oc=5
 
-### 6. Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar - InfoMoney
+### 7. F1: Elon Musk rebate críticas de Lewis Hamilton sobre fortunas e chama piloto de 'hipócrita' - Terra
+
+- Impacto: Médio
+- Ativos afetados: SPCX34, KNCR11
+- Fonte: Terra
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional; pode afetar FII de papel, CDI, CRIs ou inadimplência
+- Link: https://news.google.com/rss/articles/CBMikAJBVV95cUxNZTNHOEszN3BNYzQ2OVd1bmNERTZRWnFHbGQ1V3B5T3YwcEw0OGFVOTNYR1A5eXJlYmJmMmtqNmVPZVNOYXZHOXk3bXJtSUUxY2tVLVF1XzU2Y2tuTUgwbi1WSFFlOVZaSVVRdE56Z3I2M1prTnVnbU1vdTNkWXlSVUdOcmpPWlYxSVNYRS1RTUxIZTRNZHBtQWlYZ3I3bUFRQ2l5WV9DdW1PTXFBTVVjNGxlMEJDQ3JnbW9UaUFwYkhxOHBoRV9oLU1jRDA4QUZudkxGSXFkaTFoYU1qbWV5Z05uZGJTYXBwd1ZxUkR2SkYzU3B2VGdySlNxZ2lKaWZVQ1JCQ3V1ZmlKMlp2TzFxcg?oc=5
+
+### 8. FII divulga avaliações de imóvel que pode valer R$ 510 mi - Fiis
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: InfoMoney
+- Fonte: Fiis
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPMEZ1R1g5UGdYaW9Rc3Rycm13bnl4Z05BbUVPNlYyUlNHdFROYTd5S2FFUWpSTDBRVDhGb1VUVVVneGVGMmdwYk1peTRhcDRhLUVVM3JWblJnOElqSDUyeHdEam0yY080Yi1NeVlHUk42dWVkOXJSdHU0NDVnY2JMWjg4SmpIYUFBbl9iZDdDVVREclpBVjN2eGxCTmxVTEdod2dNdkxaUkxCVFptMWg1WVR6WTZPVlhzVFHSAb8BQVVfeXFMTWVpUHoyc0ptUjZVelFZMEpXLWpGU05tU044YzVBQjFRNDRsZ0FSSERtUmh6MllMRjZBWk54akh3MkJyQzFvNjdXSFlLT1JjdGk0encza2JSUDhJV0dCSTZqUjhtSnVsS3lKdmRLY1F3M29WR2FrR1ZBZGp0c3JCVUh4QUlJZWNHZVVNeG0wazVEN2RrTUFLMVhhZTNWNjF6TmZmY2swUk96QUNWdXEyTUYxWGhWSGtMMUFlUjM1NUU?oc=5
+- Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE1qV1duSW9SNHRyd2JiTldPaXpCNmliTjRwOG5fT3Nnd0NJSG5Edm1PR1FXZmw5MlRfN2tWY3pEb2IxaWd1OFZpVkdSWWhXUTVocFI4WTVaSUZQdERzazZocDcwbEZTeGxnVWxCZ1AwdkJPWTdEWW9yb0tvNGI?oc=5
 
-### 7. Cheniere Energy e Roivant Sciences devem entrar no S&P 500 - TradingView
+### 9. Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado - Livecoins
 
 - Impacto: Médio
-- Ativos afetados: WRLD11
+- Ativos afetados: KNCR11, CDB 100% CDI
+- Fonte: Livecoins
+- Explicação: pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVU8tOXUzMlBFc19TNk9aemtPdHFVQUNOUW8zSnA2X19odlNydThSTG5VVTNEVHVrbktNSERrem1jZmtyS0xaVjdIY0ZEQXRNTkNPQTgteUk5a256ZWpickZMQ1NEODROYUJHSjVobHgzSVAtWDVCU2d5dTVoM1lkeDNYc1JpNUstcmw4YzJWODFVYW1QaHRSYnpMNnc5aUx5d0dPbkRDS0tJQXUyUXZ4ZEFxbGxGa2hWQTcxdHhMSkJsQmZfeVVqa0l1UURDYjI2d1Vzay0tVndETWlEOVhIYnV1NlpNSTFGa1V3M2JtMlZMTUtzUGfSAfsBQVVfeXFMTXhmY0FqRkNoMnczMjVHQUhrbU5PdV9YNTZvcDFKRWRZSkx4aFpsY3RVZHNtUjg0a1RWalYzek1tXzc1Q1E0bTVERGhYNHdmSE5aaWxHa3ZudEhBNzdqZ2ZOZTk4MW13TEd6cWFuMGdjbURpcDNPMmt2TS1oUXNselFqR2M1cmdrcU9vc3RxSC1jdnpDdFFJbkZsY2V2RGd2S1hTTEpoTU0wYWFTQzQxQ2dqVFpNQ1NTNldrYUU2YnYySDdhd0ZVQVlhQWhBWmtYaXowN1k0em5QWjZNalY1NHFpVWZ3QzdIVlRmeGk2dk4tVkpacnZEUHB1eVE?oc=5
+
+### 10. Pai de Elon Musk é internado em hospital na Itália com suspeita de AVC - CNN Brasil
+
+- Impacto: Baixo
+- Ativos afetados: SPCX34
+- Fonte: CNN Brasil
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3EtbEpmejdkVmxtQ3VONU5kcDNGNmFmZHJXRnRzN1FnSGtiY05lSjNQZ0txUFRFdk12QlhuWDg3U1VYUlVzbnpISEs4bXNuNnNyQ3ZZZjlxTmdoTnZIRjJOS1E3MVdpcHp6YXluUDd5ZzdXMTJMWDdWUHdkXzVPZjBKN0F5RHNBdXRPWmlfNjZNTFhqNnB5R1Q4QmYtTXdSZTVVT25zTGhxMUVY?oc=5
+
+### 11. Errol, pai de Elon Musk, foi hospitalizado em Roma após suspeita de mini-AVC - TradingView
+
+- Impacto: Baixo
+- Ativos afetados: SPCX34
 - Fonte: TradingView
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE1wR3hrbEJnc1pMWUUyMkJoS012bV9vVW1UalFtdV9OSmNWYUp6VzRZek45WEM4bGYwX0pkbHZjaXhUa0thQnhwMXhFRWtPY3hzYmFoREdMMzd5ckJsVFBLZXRFVVo2ckl5dmlGcGVVVlNrdDBvV2E0?oc=5
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE5VVzhIaDVFSjZ1UERYNFR0OGVybVpacVRKZmxoWUZTZTM3WVVza1lsN0c3YW1sTmFWa2wzeDZkaXQyWXVGa0VocTBuYWlPZ1NkbGdzLS1YT3lBcTlhNkc3eGlUcllQOEE5a0VJN0lZU2gwTHdkVGtZ?oc=5
 
-### 8. Cheniere Energy e Roivant Sciences entram para o S&P 500 no rebalanceamento trimestral - Investing.com Brasil - Finanças, Câmbio e Investimentos
-
-- Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRE5FaTJjNWxUcHJBakx6YnM4SDBlcDNjTHBrMDJoUS14d19iNHNYU19wb2QtSlJmOGJyMmN3c2xLQXFwYndUajRCU1BqZ2VFWWMtVmk1MlhiNlBKVHZQbWJ0N2xsZUxkYm9aNC15N2lJNXVVN3d3cG5HeTUxS2t1RkJLbUE5Q1dtVnZ4Z1d5NEptOTdYLWo2enJCampRejBLWUxIZEZWeDBUaDZiM2t6aGdWNW5zSWlHcWI0UVdSSUNyUHQ5NlVhOFRPbDUyWUd2VzRERlFXVTY?oc=5
-
-### 9. Nvidia (NVDA) puxa queda das bolsas de Nova York e Nasdaq recua 2% - Money Times
-
-- Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: Money Times
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GT1VOMWJ3OGtEWVo4bV9OTU5nNzc5UExFRS1rRkhReUI4ZkFYcENvT3dQWXpVR01yT2R3SnFtV1MzS3hCWGVCRExlMDF4X0ZpZ2xqQmEwVDFLNjJvRzd5YU5sWEdnUQ?oc=5
-
-### 10. Tesla Cybercab: Elon Musk revela situações inusitadas em viagens - Vrum
+### 12. Conheça o sistema de IA da Nvidia que será usado em satélites de Elon Musk - Times Brasil | CNBC
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
-- Fonte: Vrum
+- Fonte: Times Brasil | CNBC
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSzBIcEduVW9RbEhRY3NvWmxxOXlTakZHVUV0aG1yYWRUTTJnNENncXViV3R1OE05RHFiY2x6S0VoZTMyZUxabUNtaTBzWnI5dHJEcnF3X2NSdENuU2FrN1hoSDkwQ2xxclVZaWZ2RVEzeWlqNDd1T0U5ZGtFOHFjVjFqWC1COURMQVpFODRwalVrVEtRUFRRdXhnbWhKTjRYb25BaUQtME1nZVhydGRfUVE5akJpaHk2dktB?oc=5
+- Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOEI1d3k3YndzYW1vbHhxY0JHM1hvbGlDMWExMHRSUXo1ZlppVEtZM1FvcGZ2eTdiVE5KSl8wSERuVVVUem5seWRoX2xzd3YtYW45QVJpOUhPemFMbEJMajZ2SUw2OWUyRDA4MW5aWjlHQTNNVnEwYVIxaHJtM0lySnM1aVpVdzlsLXBKZ1Vpd3RjWnNRYkNzM1NlQnplekpWR3BiS0lIdVItVDE3ZGo3Uks4SDZtS1ZWbF8xcDFTZm5oOGtDRk1iSlRaZi1iQ3BSRm9Xc0tKWERZVWo1?oc=5
 
-### 11. Quando o dono está dos dois lados da mesa: a lição de governança da fusão Tesla-SpaceX - StartSe
+### 13. O que é o mini-AVC que internou o pai de Elon Musk em Roma - TV Sim Brasil
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
-- Fonte: StartSe
+- Fonte: TV Sim Brasil
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVVwbkIxRTVoNGdWeGZidkFVQUxUaEl6aVVqajc0OS13T2JEQnRkM0o5Rnl2dFAyZWpRN0ktNW0teTdmZzFtNXZQYi13RDFGUDVSODBNakprSjBueGhpVU1DZ3gyUWhvTGkta2lUV01vbjhQN2lyNHdFckt3eGd4aDM2azJkX21ZWHRDd1BNRjNNd1h5eUlCcmN1NGFUTVV0ODZJYnprLV9uNWUxcHJYN3R3aVpuNEVKWnc?oc=5
+- Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQOEdaQl9VZHA0SFZteXRpQzUweHAwSFp4U2dEeTZVeVJYbENHZEI0TzFjeGY0bE9ZczhZbGNsMklsZFlsTnhvUVBNcmptZmVscTRiMDNfZ2cxbkdNazlISzNqc2lqeWZpSkkzZVg1ZmxYLXpxMXpXeFB4TmJfZ3BJekxVbkF2VGtUOXd1SHNCS3BoSGQzU3FCM0hacWwyNkk?oc=5
 
-### 12. Tesla (TSLA): acionistas reelegem Elon Musk e aprovam remuneração de executivos - ADVFN
+### 14. FII tem yield de 12,63% e reforça FIIs de CRI; veja - Fiis
 
 - Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: ADVFN
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNZW1CeHY5bU5MRHRUekZoZUIzTWRhVG9XYUxWYzdiTnZCY29nTlR6a1EySjBUZGJXUmFlbTY0dWxRajcyWTUzZDc0TDY2emdVVUNlVUpiTTBSdFJETXdRS194SmNOaWdCVFRJT2x0QWFHUkl2d0RVdDVGV3RqTHRnR3BUUFEyYzZEQmpzYzh3Ukk4dFg4d1VCc0dBU1FaeWJV?oc=5
+- Ativos afetados: KNCR11
+- Fonte: Fiis
+- Explicação: pode afetar FII de papel, CDI, CRIs ou inadimplência
+- Link: https://news.google.com/rss/articles/CBMickFVX3lxTE9JeHZaRnFKV2pJa0F6S2FSV01obDR0QUt1SjBpX0JOcG12Uk11ZTljckw1NXI2eGhBb1BaLV9ySzdSWnFGcXZuTExxZEV3bDlhUm02dXZzTGdQakx3RzFnZ3pIdWppZUZhdS1Ya0UwWUZ2QQ?oc=5
 
-### 13. Tesla e SpaceX avaliam fusão de empresas de Musk - Jornal de Brasília
-
-- Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: Jornal de Brasília
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXlrTm9xeVFFS1MzTTBncTJHX2ZPYjU0Y1pjcHJEZ2tTM3hoYzI5SnA1a2EtRE40ZWZkR3ZmajN0eTB5SGduVHREU1lNcURQbmxUeU44WFNQNHRWRlJRWmN2TFlTQ3k1a1VSRUVFWkJmQmIxandBTEJRNldYR3RFVWVkbGtXZXB1VU1RUkMybEgycjh0OEpRYmhBaHp0dDdCc3hzZG9Ra2wxSW1qaVc3WjZR?oc=5
-
-### 14. Tesla e SpaceX avançam em conversas, mas seguem sem acordo de fusão; entenda o impasse - TudoCelular.com
+### 15. KNRI11, RBVA11, CCME11 e AZPL11 são destaques do Bom Dia FIIs (4/12) - Fiis
 
 - Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: TudoCelular.com
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakdQdWhSSWVZX0lXTTVMbG4wRU9yZ1k2SjNtMGRrSGRJMjNqR1daZFlENXc2alNYN3dkcEVFcjdPazA1ZDhIenN2Q1V1ZU9meXhTTEc0UHB0RnRudlpweU8zdmQ1dV93R2owUkVlU1lUcFZkdHhNYzNIZFlaZ1pJRXNqSnA1NGJYUE1sVE0wUHgxVFY5RXpTYlU4LTBJOEg0d1EwdjRqNVVkQQ?oc=5
-
-### 15. De conflitos de interesse à resistência da China: o que pode barrar a fusão entre Tesla e SpaceX - G1
-
-- Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: G1
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUmFzb3hONG9NZ1E4U0w5aGs5QU1TVWNzS29sRHRVcl9fN3JWTFFBZmJ3cWEzWm1yOXRKR2F3NnU4TUF0MUQtNEhUVExGQ2JVTGNDa0xLZ0xXU3RCVC1OU1pqNTZWWC1kUDZoRW1pcDdHOGpENUtXQU84YXVKWnNsQ05senZxd0hRLXVPTzd2SGRhcFpmWl9CdnJ0bl9TM1JpUjVjOHBPelFxOFFzTExxUDl3U0hJNXhSZDcxZGFCQ2thYTAtYWdTbWtYcExPRnpKWFpvTEsteTFvNFY0QUVlTVh3NEPSAfMBQVVfeXFMT0lsOVNrVXFibUppcjZENzNCWklnQnFSTGFfa0RUUU13YkUtd3BqVWVKeU5RY1YteUpRa1NSVXE5ZlptSDFLUkdjWHJmUC1EbUQ1VUJzb0taam1tMGc4eTdWTXQ0bnRXWHNhUTdMdzJGWi1kT0JDaF9handfWTF0UmhobmN5VC02TlpGeE12X1FnRWhVcjdLVGNQdk9uLU5MV3VXNTVEZWhzbmJ4SGczTGV4dmhSSmxUVEJveDRfaEJWT2E5MHZUV3lGOWRHNE41ZDREMGg1TXBBVXJ3MklsYmlYOXNucEs1QUhLR0t3clJmRGNV?oc=5
+- Ativos afetados: KNRI11
+- Fonte: Fiis
+- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
+- Link: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sYzdQTnUzUnZhdnR3cHZSRzBJdTNORGFlNUs5RG5hSF9HQTBmMzJ1cXkyUWhOcmNVbVEzS1hUSDVLUFFKaWY2YjRfbV9xU2NRaXpDWGlaamVpZTFtcEE?oc=5
 
 ## Conclusão para o próximo aporte
 
