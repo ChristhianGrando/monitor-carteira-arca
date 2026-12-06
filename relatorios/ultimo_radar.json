@@ -1,11 +1,115 @@
 [
   {
-    "titulo": "Banco Central decreta liquidação extrajudicial de duas instituições do grupo BMP - Estadão",
-    "resumo": "Banco Central decreta liquidação extrajudicial de duas instituições do grupo BMP Estadão",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0kzOUh2ZWRSWnh5TlBuTmxzTXZGcXhzOERqcy1WaVMzYnFPWm4wSnNiU1Z6UnppVEVja1VCSEVIbl9ZWXRVMlpncjhLbDRRVVluOXpwanNHRDNuQU5QVXBuNnM4bEVIQ21XNk54MmJybDJHcXlsY0lWNU1POWFtMDhTOUgyVHRXZXFHSEg5U0dNYU01SU1veF81X1hZUUVWeFJ0OERBbi01QlpXNUpibDR1aWpoemlJREQ2UTZ30gHDAUFVX3lxTE56YXdDbXJpVlJmc0V1bzAyOWNxcDdoS3E3WUdLTEVLemswMFYxMTZLMDVxc3ZtTnl5SlA3MjhfeUIxR3AxcVlYdjAwXzV1QkphcGlBYndfUkQ1ZTBVckZ2emZ2RHVkNWEwX25ZRlBRMmpmSk5aZFBpc0JzSkh3UUd4TjdJQ0dZajdLVUNqamdkQWx6Mml5bWY1bFd6eFpiclc1aTJIMW1TaXZmVXQxNEYzaXhyZkdRY0FOZVQ3X0lMSFhXdw?oc=5",
+    "titulo": "Crédito direcionado sobe 46% sob Lula e é mais um entrave à queda da Selic - UOL Economia",
+    "resumo": "Crédito direcionado sobe 46% sob Lula e é mais um entrave à queda da Selic UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVdkTm92b283Wk1lQm1VY1Y0bjlFRUtrVzdLQ0lCcGhzTWphR0xPQ01TZGpkanJLcXBsMjZpRUE0SGJIUlBicHhva1loVnAxb0x6OVU3bmNrNC00Wk0yU2RfdTZhbXFhRW1wcU9FaXdHSlp5cWN3MEphVWViajE5aUNvaXBIOGh2WW9EMXhlMUxWWHdtS2tiYURFYXFqMzRHYU0xUXN6REtJdVZhVDR4Mm1TNTZUZw?oc=5",
+    "fonte": "UOL Economia",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "d277f8d05a11f11b6ecae90165bf7e565682f4f5c3bdc45c2f31b1f49da45b2b",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 15,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Oportunidade de estudo",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana - Money Times",
+    "resumo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana Money Times",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWtfSUhkTWtLZzRXYTBKcGdxQW5RclBtOWtxVDNtQ3JjTURGWkc0S3pwUk9YUEstcWFreWNGdXk0NnRuX2ZoT1JvbkRmc1o4ajVLckFNdUVhcFhuSmprY0hxSEtNZzFRbWIza2tUSWNrdVlVVU8yVEFTY2dZVWFfbU1qZEJDX0lqSHVzRW1vWkJNQVNHaDlvU2FnRVZ2MWIwc1Q2enBITE52U1VrLVowTmhfOHo?oc=5",
+    "fonte": "Money Times",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "a81aef5991d23fe575bb32c6dc6241c06fc293c0b4731117e475e614c6288f75",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 13,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026 - Estadão",
+    "resumo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026 Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzdERGowY3hjT1JaT203SkNrcFI2azFfMzUzTldTS2paUmEtbWZLbmpOM1RXNGg0SjN1VWFhc3JPMG5rN1NXNjFyVThzOE5wNlJoYTBJanJhSE5GbWhBM0d2czNhSU1DZ2xWLW5WU2o4VnRDdkJqV1gzNzhKVUQ5Z1hiOWhrYWFRMEUtZWRkVk9Ncjl1emhoUE9BRklyVHJaV1hsYkh1MlBrS1hCc2RtX0VLTms2bWh5TVdVazZNZUNhTzVySUtnM0ZnRVUxajRZRWRoQ09UYl9UNk1kc0lFMlFySlJ0Y3dDb2xOS09jN1phcEZyWldFNQ?oc=5",
     "fonte": "Estadão",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "0b01dc59c3e30bbcf3aaf3e99d917372fd8ee33035ea5ad725c3e6d8ccc2a7bd",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Elon Musk concorda que o Bitcoin é “extremamente seguro” contra riscos de criptografia quântica e de IA - BeInCrypto",
+    "resumo": "Elon Musk concorda que o Bitcoin é “extremamente seguro” contra riscos de criptografia quântica e de IA BeInCrypto",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNazQyQnFzY25uQm9LMEtQS1Jhb1JnOUstX1haQ0Jrak5vZVlTLW5LbHAwOFA1MkZKcVY1NEFibjdQV3ZrRU1zeDRUN1UxMHJUS2JaUVl0VmJEX0lwUGplMDZpVUdMV1Q4TDcwbl9QOHZYbjdmeUpJUk5PSGtpNU1qeg?oc=5",
+    "fonte": "BeInCrypto",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "chave": "3295afb75640c82974b897c025b578f8da81ff8bd081d75940dba11d4fa00f5c",
+    "ativos": [
+      "SPCX34",
+      "KNCR11"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Real Estate / FIIs"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de risco/queda/alerta"
+    ],
+    "tipo": "Risco / Atenção",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "PIB fraco e inflação resistente: o dilema do Banco Central para 2027 - InfoMoney",
+    "resumo": "PIB fraco e inflação resistente: o dilema do Banco Central para 2027 InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2I0cV9vUkxsR3JBSGI5dnFUTlljSjZZakFVTmYwRk01YkpuY2h0WVpRNHJDYUtlRjFLVGxQRm43UUlxOXQ3VW1qX0YtVFhndDVVTTEzcWk4VER4bmVXa2t6TVBuTU81eVBCVF9SOUR4UWJTTU5fVnBwczFIYkFKcEk0Y19QQUHSAYwBQVVfeXFMTmZEZGlONTBGZnJwSFU2Y3haMEVqSE9MdWg4QTRJelNDM1JvRHZ0S2Q2SDdta05RMVBOSjhabDhhc0hxTkoxOWVKS0tIR2NJVHlFNVI2QkN5dlNPZUF6ZjJYSUtjUkttdHFnTTJYLThOLVZlU1IyVHVCWmxvUm4ycl9Wb0RjbENrTXJaS3Q?oc=5",
+    "fonte": "InfoMoney",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "aaf4376ed47bc3f4fbdec4617671e60ec4804fe4372c1726ebf45404d40ed799",
+    "chave": "82b5864fda6463d7f65215ca09afecc877a36a61eb1268bb102e6787bcf19373",
     "ativos": [
       "CDB 100% CDI"
     ],
