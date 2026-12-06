@@ -1,20 +1,5 @@
 [
   {
-    "data_envio": "2026-09-26 19:52:39",
-    "chave": "9827b93048713bdeb43bf1e5c18b76c53ad8c814d03b12a9ad54d9d83e5cb18c",
-    "titulo": "Banco Central reduz projeção de crescimento do PIB para 1,8% em 2026 - CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1FlNy1YVy1yWVhqenB5U3lOVEppMkdzU3V3MnNHSWdkbGhYSXR4M3dEUTNKQW5XZTdsc1c0cFpoVXdSWmRmX2NQQWRCRmJ3UlNqai1BdFc0bzRqR0NyRzc3N0N1eUptZGZLZVRFbUhFa1Y1cm16Ty1qNHNoWElzUkNLQXczbS1IRml3aHo4d2FQa3hnUGpVd3JFWGw3eFViVjBBVDBHYzk?oc=5",
-    "fonte": "CNN Brasil",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
     "data_envio": "2026-09-26 22:51:36",
     "chave": "e77ed73401e3de8d560e6a04b7d5ab2b2d26cc299d20dfe2cf8be96a8c721d6f",
     "titulo": "IPCA-15: preços sobem 0,70% em setembro, puxados pela energia elétrica - g1.globo.com",
@@ -17148,6 +17133,21 @@
     ],
     "classes": [
       "Ações Brasil"
+    ]
+  },
+  {
+    "data_envio": "2026-12-06 07:32:49",
+    "chave": "aaf4376ed47bc3f4fbdec4617671e60ec4804fe4372c1726ebf45404d40ed799",
+    "titulo": "Banco Central decreta liquidação extrajudicial de duas instituições do grupo BMP - Estadão",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0kzOUh2ZWRSWnh5TlBuTmxzTXZGcXhzOERqcy1WaVMzYnFPWm4wSnNiU1Z6UnppVEVja1VCSEVIbl9ZWXRVMlpncjhLbDRRVVluOXpwanNHRDNuQU5QVXBuNnM4bEVIQ21XNk54MmJybDJHcXlsY0lWNU1POWFtMDhTOUgyVHRXZXFHSEg5U0dNYU01SU1veF81X1hZUUVWeFJ0OERBbi01QlpXNUpibDR1aWpoemlJREQ2UTZ30gHDAUFVX3lxTE56YXdDbXJpVlJmc0V1bzAyOWNxcDdoS3E3WUdLTEVLemswMFYxMTZLMDVxc3ZtTnl5SlA3MjhfeUIxR3AxcVlYdjAwXzV1QkphcGlBYndfUkQ1ZTBVckZ2emZ2RHVkNWEwX25ZRlBRMmpmSk5aZFBpc0JzSkh3UUd4TjdJQ0dZajdLVUNqamdkQWx6Mml5bWY1bFd6eFpiclc1aTJIMW1TaXZmVXQxNEYzaXhyZkdRY0FOZVQ3X0lMSFhXdw?oc=5",
+    "fonte": "Estadão",
+    "score": 10,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
     ]
   }
 ]
