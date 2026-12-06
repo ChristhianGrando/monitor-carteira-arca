@@ -1,94 +1,24 @@
 [
   {
-    "titulo": "Ibovespa cai 6% em dólar e amarga pior desempenho entre pares globais na semana; Natura tomba 17% e lidera perdas - Seu Dinheiro",
-    "resumo": "Ibovespa cai 6% em dólar e amarga pior desempenho entre pares globais na semana; Natura tomba 17% e lidera perdas Seu Dinheiro",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVpBLUVFcjAyRjRIS1M2OEhvenBOVFRLd25qTmU4MElvSTRmeEpDWFA5cWM5TnBjQ3E2VWdUNnQ5UTllNkYtVGZXOExRUjRvZzE0WDRoaUpGTXptc2xnaFlIWld6OU5WcEZ2cFRXTGZ3QXhmZGFWRnRsMTh4eUtTZXhwdFk3QmxockNORDNTU05UVUJSTk4wRTZzaXVjd2E1QVJ6ZktnRkgzRlJjVnY1dU1LMXBvOFk?oc=5",
-    "fonte": "Seu Dinheiro",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "a23f078cc6d885ee5712674e4573bb130d00cc5a5d9e5aec22ef6a1930a15a08",
+    "titulo": "Ibovespa hoje recua após frustração com Trabuco e queda do PIB do País no 3º trimestre - Estadão",
+    "resumo": "Ibovespa hoje recua após frustração com Trabuco e queda do PIB do País no 3º trimestre Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaEY3dWI2ekEza0pMOG9PVFNaTVhydFl5cVNvMlQ3bVlmWkNveVBObEZOUE93VDc3OXVDLWxWUEpYRXNLNFRuYTBpeGpjdlc2U3NaV2hoSExMQ3diZzcxUnJ0ZE5lQ0FyT05ZVFNiV011MWtHcU9zZHZJT3EyNF82N3BMWU9YcklfVDEtRFd6Y3FXM2pOZmN1ZjdfSWtjZ3VlOFJYZjV6NWMzOTRqbGpzNGF6WHJmazRWM3c1T3NDTGxHZkJxa0RXbm5LNVdKWkZzekN0elNla3FvV3dQQjN4U01IUXhrVkQwajNuM1lCUW1QcWsw?oc=5",
+    "fonte": "Estadão",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "8aace4806cb2b060f00dfe5a3669c254ab9aba3a539820e3cb5449d210da509c",
     "ativos": [
-      "IBOB11",
-      "WRLD11"
+      "IBOB11"
     ],
     "classes": [
-      "Ativos Internacionais",
       "Ações Brasil"
     ],
-    "score": 11,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "tem linguagem de oportunidade/compra/desconto",
       "envolve macroeconomia/juros/dólar"
     ],
     "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado - Livecoins",
-    "resumo": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado Livecoins",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVU8tOXUzMlBFc19TNk9aemtPdHFVQUNOUW8zSnA2X19odlNydThSTG5VVTNEVHVrbktNSERrem1jZmtyS0xaVjdIY0ZEQXRNTkNPQTgteUk5a256ZWpickZMQ1NEODROYUJHSjVobHgzSVAtWDVCU2d5dTVoM1lkeDNYc1JpNUstcmw4YzJWODFVYW1QaHRSYnpMNnc5aUx5d0dPbkRDS0tJQXUyUXZ4ZEFxbGxGa2hWQTcxdHhMSkJsQmZfeVVqa0l1UURDYjI2d1Vzay0tVndETWlEOVhIYnV1NlpNSTFGa1V3M2JtMlZMTUtzUGfSAfsBQVVfeXFMTXhmY0FqRkNoMnczMjVHQUhrbU5PdV9YNTZvcDFKRWRZSkx4aFpsY3RVZHNtUjg0a1RWalYzek1tXzc1Q1E0bTVERGhYNHdmSE5aaWxHa3ZudEhBNzdqZ2ZOZTk4MW13TEd6cWFuMGdjbURpcDNPMmt2TS1oUXNselFqR2M1cmdrcU9vc3RxSC1jdnpDdFFJbkZsY2V2RGd2S1hTTEpoTU0wYWFTQzQxQ2dqVFpNQ1NTNldrYUU2YnYySDdhd0ZVQVlhQWhBWmtYaXowN1k0em5QWjZNalY1NHFpVWZ3QzdIVlRmeGk2dk4tVkpacnZEUHB1eVE?oc=5",
-    "fonte": "Livecoins",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "c5093eb726a4fc953fcd90dcd1b0f5355b855aa9676e586f7091a135de8f9954",
-    "ativos": [
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 11,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Banco Central decreta liquidação extrajudicial de duas empresas de crédito do grupo BMP e da Conta Pronta - G1",
-    "resumo": "Banco Central decreta liquidação extrajudicial de duas empresas de crédito do grupo BMP e da Conta Pronta G1",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTFoQ3BWMjg4TnpaYVAyNEotWjk3ME5IcnkyZFFkYWtYQ3RxZW9ZTGpvVW1ZZ094WjJTenZKV3pXbzJ3eTFXTkVHUS10RlNGdDRSaXBwbFVhenB1NXFKdUh4cXI0Y0RiR1pFLVpmcDdadTc3VnZnQ3ItSDFXTWswSXdHYTlGd1XSAZYBQVVfeXFMTXVSaVFmS0daWVFXMC1rZElvUEplTGhOaWV1VXVHVW50S1I0TkhmMXBuMnhZa0JMYzFyc3ZTYllvaTRzS2ZBdVQ0VjhNUWJrdGMwMVhkLUpORi1XVnRrY1dGSWFqaERiTnZUbGwzNnZDaHFRRk1OUVV0X3RUcHNrUHFSMzFhQVpxemttamt3SHNCQmZKbEtR?oc=5",
-    "fonte": "G1",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "250ee10752e4c09ec0aff857040ea136399c1092734f3eea56fe0bba87bbe9ae",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "BC publica Pesquisa de Estabilidade Financeira (PEF) - Banco Central do Brasil",
-    "resumo": "BC publica Pesquisa de Estabilidade Financeira (PEF) Banco Central do Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNV3BFeGlZVTQzTW5EWkpIWmpRSTRwZHFPZlFtbDBMbHM2ZWM3YTZPLW83dVJKRHY3UGxQMEtveXFma3Zrb2FyOHZmMGMwNk5sakxORU9FS1lpaExI?oc=5",
-    "fonte": "Banco Central do Brasil",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "2ee6dd1008df2b3ce91183ec1e080f33f6e8f321794a1f2ff0ddb094196f7c46",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
