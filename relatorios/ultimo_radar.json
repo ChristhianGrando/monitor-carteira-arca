@@ -1,11 +1,40 @@
 [
   {
-    "titulo": "Selic caiu para 14%: o que muda para os fundos de papel? - Fiis",
-    "resumo": "Selic caiu para 14%: o que muda para os fundos de papel? Fiis",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc1VtU2h5SEMyeDIyeDJ4Z1RNeHNlU3FPLUNPRnBCcWQ2RXdKbWJPQnprcjZqZjR6SzZFNk9KSjVQckVVaGxoZ0ZVREJNa2lYRFRJRWRlS2FiT0Y0QjczTmd1WGwtX3ZFaFFXX3BOQUpjRVJOZGwzeWxhMFpCeHgxd1hpUXRBR0dVTVNN?oc=5",
-    "fonte": "Fiis",
-    "consulta": "FIIs oportunidade compra desconto vacância dividendos Selic",
-    "chave": "a7088b2b6b7c081de2e44d9957c054c09f18d460416d5b8a7a4b98a44094742e",
+    "titulo": "'Superquarta' separa Fed e Copom: o que impede a Selic de cair? - InvestNews",
+    "resumo": "'Superquarta' separa Fed e Copom: o que impede a Selic de cair? InvestNews",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXpBNGdUeno4NURIZFlQdGY3dE5XSHVhbG9MYnVsMldxSTc4bG55eV91SktUOUxTMHIyWkNmSUw3ZFl6eEZ4Nk5vbzV0RHRIWF9LRFF2VHpxQXhCMFpzQkJEWFFuRXRyMG55cmx0MTNwd0F6MmlDQVk4SEZHZF82dG1DX1lfTEhRZU9YM0lvQ3BxeFFNQkhQbFN0Nm9CM0c5clHSAacBQVVfeXFMUHNXWlBMOUVhTGtYXzk1dkZyaGtpMjVXMnV1dm5EWUpVNUNncTVrU3dLTWZZMWkyTWlBVnprQkk2YzhXVDJlOEQzZHIydWd5bkU2LXozNnJmaC1yRHpORGk4azBPMjNPeXViZnNXQ203bld4N1Q1UzlmQzlobjB4Zko4Tjg4b282eU1kdmdrdXByeTlMTkRNRFJ2SXlwOXFtaGRHZHJLbEk?oc=5",
+    "fonte": "InvestNews",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "3138590debe808f1a582ff9867ea76345b919cb92532e39f9dce82d85559c334",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 16,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Oportunidade de estudo",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Centrais sindicais cobram redução da Selic na última reunião do Copom de 2026 - Contec Brasil",
+    "resumo": "Centrais sindicais cobram redução da Selic na última reunião do Copom de 2026 Contec Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2ZZTk1VUmR5cFVVNFRpN0xYX3h6SXhlVmpLZHA1WERROEJoWDR6dU9aMTVhaTV1bDVISFh4MTRkQTlsdlItWWdGNXQ0YkZRSkx1aTZ4QndlMGJSMVdCTFdBWGtza3p2Q2Rsc0otN0tzRjV5TG1Nb1gxQnJaWDJzQ25aMjNRMWNOYTJNR3l0dHpSS0J6dG92VDBJeHlqbVVaRFE?oc=5",
+    "fonte": "Contec Brasil",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "61680730868c901f140004ba0a3b15d4dcea17afdbfe7b9982c7e9c1523bf6b3",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -27,12 +56,12 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Mesmo com novo pacote fiscal, BC deve manter hoje Selic em 13,75% - O GLOBO",
-    "resumo": "Mesmo com novo pacote fiscal, BC deve manter hoje Selic em 13,75% O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWHozakRMb3R1YUJwaDdCbUhFTzBQTTNBdGxBcm0wTFlLN0tGbC1WWFRnWElfcnRJbUZzdzBqYkxoU2dRY1FtZXR0bFRXUlVObGNIbEljT1k0NlI0NFppMzFQMzNOVHpXbmxfZTBFcmRsQW5yN3dlaFQ0dEd5LUhBQjVTVHBxUjI5MFVtNWZib3JybXp2ejM1S0dnb2pIcFBIcy1YRF9LOWNrWnFIWlg0bXpKS1YzZHhDMjRKdFJvbnlnU2pVX29iSDVVYmg5WFhFY3VR0gHiAUFVX3lxTE5tRVpRZlk1YVdkSE1vak9xb0pmZjBka0lkVVJNaDgtX3BhWTVhdE5aVXJVcWJSOGxlSnVhZ2Itd1Q3X2ZvNTVPa0FBOVNLd1pHQnU5UFB1bmdQUlNid0FxWTdwRTZnWEx2XzRyb0VlTVg5dTlKaHdiSU1wZklwaDBKY1ZVNHd0U29NTmY3UEdhdVhSNnR3TncyTG1SSjd5Ni1mcTkwNVBMODFKTXo3cHYzbGRFeTIzY2VYWU53N1VWYUxXT0VxakpucThFVlNPRm5TN2oxUVgyYmZtSF9iNnVfY0E?oc=5",
-    "fonte": "O GLOBO",
+    "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano - Agência Brasil",
+    "resumo": "Copom deve manter Selic em 13,75% na última reunião do ano Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzM4cUltel9BdTZJLWlkRWo1RGFrRDhZVUxTdmo1b2dRRkVlaVVrT0NWT0NUU18zdE43LU1vMjl0VmRKand5ZnplTlNxQ19oVF9KYmNmUm43Vk1UOWtiLUZ6dVoyaFFpQkd5VVZndTE5MXgyVFMxX0pqenRIOVBKOFg2bzRJazdRQ1FVM0t4VUZ4YmtjVDhrQ1E3UlNuRmZ1aHZiVzRfMnBrZnh5M25wSDBsWkc?oc=5",
+    "fonte": "Agência Brasil",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "cc27ecb1997fef3f2565820f53affdf44da3c741e7936ef6d6c9af489b7cd369",
+    "chave": "0f810eb86cc175fe49cd492b8315ec4a06657b6eed2c157666f8789a5ab9cbb0",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -53,79 +82,55 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Sindicato e CUT cobram redução da Selic em ato em São Paulo - Sindicato dos Bancários",
-    "resumo": "Sindicato e CUT cobram redução da Selic em ato em São Paulo Sindicato dos Bancários",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzZNNmsyMkZhRk1aM3NnT01KQ2FLY3dqMGhFbXVnbHA1NUxzUTdvSHFwU013OS1vdVd0dDg1Y2JlRzExMEFTQldkTVRTaVpPSGFSWlR4N1h0RmZsbHBieHcwVFNkNkZNWVJiT0N2eDhUb2tBWFpTOUpuTlJuVnJNdEwzd1JBblhv?oc=5",
-    "fonte": "Sindicato dos Bancários",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "3409b3166cecdfb0a460bbd2891a834481b7640d7efb0657e5845958851ba4ba",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "De olho em inflação, câmbio e ajuste fiscal, Copom faz última reunião do ano com expectativa por manutenção da Selic - GZH",
-    "resumo": "De olho em inflação, câmbio e ajuste fiscal, Copom faz última reunião do ano com expectativa por manutenção da Selic GZH",
-    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQWnRzWVRyWWtpZElaSlBDMTRGUGJjR1c2anR6bDFHLU1td0ZGbWFzWndUQmMtX3c2cHdoYnQzZkU4eVZpRTBYR2w5d0JxUTBCM0lSSHZWdlNPTlhCR2t0cFM1eElrZlIwaVFYaUpEMlJBQW9nWHJQNjl5a3VWdk0tb2VNZXhXYnZJNVhKMWEzOEIxNk9nMzFiaWhteEtzYkZIcDhMUjY1eU1NVHlDZDRkbnNRRTdTV2Vyb0hLTmNXc2hzZHRIckhMT3h2ZXZfQUVkeFVuR0JRWW9WN1daeW5KOUtZaEhlZFZ0TkNnaHJhVTJTN2Y5RWtaN19oUFItVURMQmJFSFhoRERzeEFWbFRPN3lYNTFVVnBqMXNJYk1DN2QwbTl1VVdrZmRB?oc=5",
-    "fonte": "GZH",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "82119602d0ed97cd24f6dbd0e4fa7cf26293c03cd4e62a61a68ac7e431793a26",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Ibovespa cai pelo 6º pregão seguido e perde quase 6%; dólar fecha a R$ 5,72 - Exame",
-    "resumo": "Ibovespa cai pelo 6º pregão seguido e perde quase 6%; dólar fecha a R$ 5,72 Exame",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
-    "fonte": "Exame",
+    "titulo": "Inflação em 2027: o que esperar do IPCA no próximo ano - Suno - Investimentos Inteligentes",
+    "resumo": "Inflação em 2027: o que esperar do IPCA no próximo ano Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5laFpVWjBvaE9iSkU4anhCLXNCNG5OVng3VG9RQ3Atd0diSDJPTzJNVmViNUkyQ253cGdqNjRVQUhIVGVfLXBVSGpQRm9sRW9FTVV3Z045enY1ZzZLVjVHM2U3TUtGQ19vQmFVdVMzeEvSAXZBVV95cUxON1ZUb05JTDBOTjlMRzk3OFFIeGJjdUkzWTA2WEVpTkRmTHdPbzNTb29kMFZJNzMwY00tV1ZwZms3TFE5am9PT3Q2TXNJQzZabm1JcjRSUGtoNmFTZWlkSjE4UnZOamZaRUZDZnhXUmVMa3VOUFRB?oc=5",
+    "fonte": "Suno - Investimentos Inteligentes",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "e7b8e29f39567f0036240bdb1fccec00f68852741371c19371d5274e29fb6e33",
+    "chave": "cdd63be55e4f7e4b1e464983735155028387c3062f4f2fd65f8b26aba9b63a77",
     "ativos": [
       "IBOB11",
-      "WRLD11"
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Juros futuros recuam após decisão do Fed e antes do Copom - CNN Brasil",
+    "resumo": "Juros futuros recuam após decisão do Fed e antes do Copom CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0dWQnRvOGR5b1ZVRzJ2TTdkUkVtWjVwUlU4ZzZKcm4yMUZXdGRXMkJ1NDFzZ1NVbjdCTDU1ajJELUZrV1E1d1dacVFTdkw4UDVHajQ3eGlMd09LOEt5bzZFbS1kdV9taHlNTjhtOUFNNTNHY2NTRDY2Mkd4RlV4THRqV1RRa1BMVmc?oc=5",
+    "fonte": "CNN Brasil",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "a56e862268f9eadec8cfd1438fc410522a204824415488370f9f9e27bdd5204e",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
     ],
     "classes": [
       "Ativos Internacionais",
-      "Ações Brasil"
+      "Ações Brasil",
+      "Caixa / Reserva"
     ],
-    "score": 11,
+    "score": 12,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Oportunidade de estudo",
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]

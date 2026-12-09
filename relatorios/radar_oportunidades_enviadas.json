@@ -1,94 +1,5 @@
 [
   {
-    "data_envio": "2026-09-28 22:00:53",
-    "chave": "364320f237c88cddc7a4aa39408450ed714163fa50a89e8bf6dea66579384a4f",
-    "titulo": "Banco Central: Pesquisa Firmus eleva projeção do IPCA de 2027 para 4,50% e reduz expectativa de PIB - ADVFN",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXhweVFWY2JmbU94c0d2clY5WEJZdlVoMkExeDQzVmpWSEFwam1nbW1YaDhzRkdmU3MtU1lpNDhNRjBvUy15WnpqRElWX1VmZGQ0MU5MQV9uLTU5anVLeEQ1ZXlkSnJhQlpSanFUN3BRSTMwT1JHQmI2RGVMYUlTOFFBX0ZuT2pXTXNaaDhuQWp4WS1FaTVyQ1RqbURRc0hCVklDM1hGY1kzWWM3M2pTLVVya3NIMjF1QmtEN3c3M214ZE93Q19WRUZKblZBUQ?oc=5",
-    "fonte": "ADVFN",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-09-29 01:57:34",
-    "chave": "441311cc2e9c2b7471d4b7446c3b039a83d4cb029f0b986728faaa2651cbd755",
-    "titulo": "Mercado eleva projeções do IPCA de 2026 para 4,99% e de 2027 para 4,31%, aponta Focus - valor.globo.com",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNTZDZWZfMEQyWXgyZlBXQ29UYVluMDdGeHpRWHBFTk1EVHRLMXl1enM4dEtKeUNHOFFGOHNHdVg3VnFnU3VlN1JwVmpKQlBSS2VNU0l2VS1nOTZZaE1PaERIa3gzY3BpeFBCWm5XRGR4Sk1vcG9KUlVycnJ1a0I4c0VVSEQwNUFDcGZVNjduMG0wcGFESDlOeXMwbmNyaHF2Ny1OUy1uQ05ZcHhUci03al9uZk5pNjl6Nl9TRHZpbGlUUUFpbmlCd3RmRkFGeGFBdkkxdnpTQjBnUFZ5cXBqSnNPRE7SAfMBQVVfeXFMUDRjRWVsUDZGS2huaWF4TkM3aXA4S29GcHpDcWViZ2VjUXN3aWlXTWtpUFdvZFNhMU81QkYzWVhmVmc5X2VMd2J3S3VLdVgxWTJZMFpNZE0tZURlMXc0MFhGb1dWVTVIYzk0R05oaGM5bk9JYWI5bTZDMnZRY19jZVcwQ00tQzlSdUc2dFlTUHRoMzYzWlVTTVRZMU4zemRRMzJOamV3a1dvTklYM2JaTk9lSXZjMWJxS3JBSW94NVVDSHRPSUdRRTVqY2NSNU1CTU82QkwzRC1saGVGblQzaDZzMjNTR3NUWjZmZHdzaTBxUElv?oc=5",
-    "fonte": "valor.globo.com",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-09-29 01:57:34",
-    "chave": "838e6fbccbeb2d90b9a57eae3f56c1fe18b00ab1101d973376e73645abd1f118",
-    "titulo": "Mercado projeta IPCA em 4,99% e PIB para o ano - Acia Araçatuba",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Ri0wT2pRTzZ2dUlNM1pkYmsxQVBpX2Z5bmZOalhsWUZJLWhSMUFJbGVURXR3SmJqQUFOakYzMUdlMks3bUlWMThsX1ljMDV5TmFNN0JBZ3FsNXk2aEkzVzN2QW9JMHZmNHNR?oc=5",
-    "fonte": "Acia Araçatuba",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-09-29 01:57:34",
-    "chave": "47583a21ab0c9e75ab555237e2a06b7400a43d17dbaca6f4bf8c421f497d1dff",
-    "titulo": "Ibovespa fecha com leve queda, com exterior e bancos; dólar sobe a R$ 5,22 - InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVZ5VkRSQnVBNjh6R1hrZHR2bXhTc01SYXczR083dk03aDMyMndhaWZVdzFLRlR6dG1mUm5kSjROZDEybkdqbjh6czk5SHBIb1Z1V1Foc0o0TDJQbmgwNGtOb0pzZnJwZDFubDNOTDF1TFJScUhSLXp1YmhYWFNWMGFHdEJHT3djcDFzdUYtMA?oc=5",
-    "fonte": "InfoMoney",
-    "score": 11,
-    "tipo": "Oportunidade de estudo",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ]
-  },
-  {
-    "data_envio": "2026-09-29 01:57:34",
-    "chave": "ff09654cae04f3f64e05f0f8999e0f64b377efd363ff2a2fa3ffe26b22688981",
-    "titulo": "Mercado eleva projeção de inflação para 4,99% e reduz PIB - agenciabrasil.ebc.com.br",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT0ZQRnZ4Vm1vQ3RFYW9VUnF1X3JfZWVaUG5nTGFZQ2M1Y3VUV1FhUWUxdEFVMk5PN3c2NVRuSzhMR0xQdFlDbktRa0RIU0dnQkxzZGpwRmhTN0lJbGdFajRaU1NIT0w2cHYzNzdRUWNONXc1MFJwV3J6U0dZV2t4aDVSWWlWNnlXZUpTUDZCU214NUNDSzFuaHlhdlg1RFNvWTdnZndNOXRRQ0ZWNEZKSHkxeWs4dw?oc=5",
-    "fonte": "agenciabrasil.ebc.com.br",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
     "data_envio": "2026-09-29 01:57:34",
     "chave": "9afab5c8cc2bae4d303a85ff58617a75a24cf171fcb2d3094bbcec40e62da4ba",
     "titulo": "Banco Central revisa déficit em conta corrente de 2025 para US$ 67,4 bilhões - Canal Rural",
@@ -17168,6 +17079,103 @@
     "classes": [
       "Ativos Internacionais",
       "Ações Brasil"
+    ]
+  },
+  {
+    "data_envio": "2026-12-09 20:58:45",
+    "chave": "3138590debe808f1a582ff9867ea76345b919cb92532e39f9dce82d85559c334",
+    "titulo": "'Superquarta' separa Fed e Copom: o que impede a Selic de cair? - InvestNews",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXpBNGdUeno4NURIZFlQdGY3dE5XSHVhbG9MYnVsMldxSTc4bG55eV91SktUOUxTMHIyWkNmSUw3ZFl6eEZ4Nk5vbzV0RHRIWF9LRFF2VHpxQXhCMFpzQkJEWFFuRXRyMG55cmx0MTNwd0F6MmlDQVk4SEZHZF82dG1DX1lfTEhRZU9YM0lvQ3BxeFFNQkhQbFN0Nm9CM0c5clHSAacBQVVfeXFMUHNXWlBMOUVhTGtYXzk1dkZyaGtpMjVXMnV1dm5EWUpVNUNncTVrU3dLTWZZMWkyTWlBVnprQkk2YzhXVDJlOEQzZHIydWd5bkU2LXozNnJmaC1yRHpORGk4azBPMjNPeXViZnNXQ203bld4N1Q1UzlmQzlobjB4Zko4Tjg4b282eU1kdmdrdXByeTlMTkRNRFJ2SXlwOXFtaGRHZHJLbEk?oc=5",
+    "fonte": "InvestNews",
+    "score": 16,
+    "tipo": "Oportunidade de estudo",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-09 20:58:45",
+    "chave": "61680730868c901f140004ba0a3b15d4dcea17afdbfe7b9982c7e9c1523bf6b3",
+    "titulo": "Centrais sindicais cobram redução da Selic na última reunião do Copom de 2026 - Contec Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2ZZTk1VUmR5cFVVNFRpN0xYX3h6SXhlVmpLZHA1WERROEJoWDR6dU9aMTVhaTV1bDVISFh4MTRkQTlsdlItWWdGNXQ0YkZRSkx1aTZ4QndlMGJSMVdCTFdBWGtza3p2Q2Rsc0otN0tzRjV5TG1Nb1gxQnJaWDJzQ25aMjNRMWNOYTJNR3l0dHpSS0J6dG92VDBJeHlqbVVaRFE?oc=5",
+    "fonte": "Contec Brasil",
+    "score": 15,
+    "tipo": "Oportunidade de estudo",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-09 20:58:45",
+    "chave": "0f810eb86cc175fe49cd492b8315ec4a06657b6eed2c157666f8789a5ab9cbb0",
+    "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano - Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzM4cUltel9BdTZJLWlkRWo1RGFrRDhZVUxTdmo1b2dRRkVlaVVrT0NWT0NUU18zdE43LU1vMjl0VmRKand5ZnplTlNxQ19oVF9KYmNmUm43Vk1UOWtiLUZ6dVoyaFFpQkd5VVZndTE5MXgyVFMxX0pqenRIOVBKOFg2bzRJazdRQ1FVM0t4VUZ4YmtjVDhrQ1E3UlNuRmZ1aHZiVzRfMnBrZnh5M25wSDBsWkc?oc=5",
+    "fonte": "Agência Brasil",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-09 20:58:45",
+    "chave": "cdd63be55e4f7e4b1e464983735155028387c3062f4f2fd65f8b26aba9b63a77",
+    "titulo": "Inflação em 2027: o que esperar do IPCA no próximo ano - Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5laFpVWjBvaE9iSkU4anhCLXNCNG5OVng3VG9RQ3Atd0diSDJPTzJNVmViNUkyQ253cGdqNjRVQUhIVGVfLXBVSGpQRm9sRW9FTVV3Z045enY1ZzZLVjVHM2U3TUtGQ19vQmFVdVMzeEvSAXZBVV95cUxON1ZUb05JTDBOTjlMRzk3OFFIeGJjdUkzWTA2WEVpTkRmTHdPbzNTb29kMFZJNzMwY00tV1ZwZms3TFE5am9PT3Q2TXNJQzZabm1JcjRSUGtoNmFTZWlkSjE4UnZOamZaRUZDZnhXUmVMa3VOUFRB?oc=5",
+    "fonte": "Suno - Investimentos Inteligentes",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-09 20:58:45",
+    "chave": "a56e862268f9eadec8cfd1438fc410522a204824415488370f9f9e27bdd5204e",
+    "titulo": "Juros futuros recuam após decisão do Fed e antes do Copom - CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0dWQnRvOGR5b1ZVRzJ2TTdkUkVtWjVwUlU4ZzZKcm4yMUZXdGRXMkJ1NDFzZ1NVbjdCTDU1ajJELUZrV1E1d1dacVFTdkw4UDVHajQ3eGlMd09LOEt5bzZFbS1kdV9taHlNTjhtOUFNNTNHY2NTRDY2Mkd4RlV4THRqV1RRa1BMVmc?oc=5",
+    "fonte": "CNN Brasil",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
     ]
   }
 ]
