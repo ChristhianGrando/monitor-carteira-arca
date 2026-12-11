@@ -1,39 +1,11 @@
 [
   {
-    "titulo": "Fed sobe juros e Copom mantém taxa Selic. O que esperar dos investimentos em 2027? - InvesTalk",
-    "resumo": "Fed sobe juros e Copom mantém taxa Selic. O que esperar dos investimentos em 2027? InvesTalk",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQmMyc3VTdGJGdjZzN09Rd0hCTW5Sc0wzblN5QWp4U0Q0Q2FGbVA4Y3BpRjAwTTBBa0lqQ20zakFlZ2pIaWRrdE01TzhkM193THU5WlJURVhhOFRvZHFORlJobmo3S0hUbU9VTHlxdVd3MEJ2Ml9Nbm0yWnFTY1ZQMlFqaFYzcE10eXNzT0x0a1FfSzJzUTIwYlFmZUtlaGE1NTRhSzZmZVM3QjdlZUJHbG9wZGZVd3FwX0J4enprREhZLUZQ?oc=5",
-    "fonte": "InvesTalk",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "bef241fae448139d7cedf1d050338b252795e05a732d840844a5d35ae76ef4d1",
-    "ativos": [
-      "IBOB11",
-      "WRLD11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 13,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Copom acerta ao manter Selic; cortes exigem ajuste fiscal - FecomercioSP",
-    "resumo": "Copom acerta ao manter Selic; cortes exigem ajuste fiscal FecomercioSP",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVVZc2xiVTZfWEhNZ1Z5Ri0wUlRWcFVGVmZYa2d2ZVRBaS0yY1ptZi1MNzVuT1k3RXJzSlBtWHBoZnFOR2QtRm5rS2RnaWFCUGNONU9YbVdoVmlWbUJHenRJcnIzZG1SNjBuV3lEX2lNdXdRVlR1Z1QzbGRMSUxqbzBaTEJNdHZGLTJiMmNiTFpKbkMtRngxUFRYX0JJVFZyUW10Vi1UV2YwczJxT0o2RUQ1R0k0STlUNEhXdV9heVRXaHZraUtaLTZNXzZKZWVhLVBFT3lCVQ?oc=5",
-    "fonte": "FecomercioSP",
+    "titulo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos - G1",
+    "resumo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos G1",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFNONjZWbzRSdDM1b18yWHFwR0hic2RGcWF5ZkNia045b2FyTjRHeERQTTc2Ry1jSE83T2U0dUhRM1hxRklzajlKMnRERXhzWk9jN1hITzkzdm82dC1LN3NlUy1uSEF3LW9hVklINHVXakZ5UWVqM3BNa2NhVmxIMHUwTdIBkgFBVV95cUxPOU8tU2tVMkVvdzBZaTFTR2tpUFJIcV9VU2FCSEJvLUdCdXpja2l6S1VhYkdmbHRPbC1IdTFvRU5VRjBMS2JXX3RaWTdlTkdndlZ4TlR4emtndnk5TmRfVVk1aHAxVjJ6aWNLNV9JZ0V6THBQR1c2QnBnNkR5dUlKaS1fU2JidjdJMnJnMVRrNklrUQ?oc=5",
+    "fonte": "G1",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "445d944d265bf6df8398dd1e47ac6c53dd420a13a845b796293d223a273e7d4c",
+    "chave": "618a0ade4cd399e12ca046d177a4881f779bed968abe4cda244b872001ff190b",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -44,22 +16,23 @@
       "Caixa / Reserva",
       "Real Estate / FIIs"
     ],
-    "score": 12,
+    "score": 16,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de risco/queda/alerta",
       "envolve macroeconomia/juros/dólar",
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Copom mantém a Selic e encerra 2026 em 13,75% a.a. - Fecomércio RS",
-    "resumo": "Copom mantém a Selic e encerra 2026 em 13,75% a.a. Fecomércio RS",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWW9EVzVTZS1Ya1JmdzlJYUo1eVlnbGFuRTd3dmxmTlRoQWljbDkxbFhBZ3lPQmplN09QaTZvVWgtU0dGcGtvOUF5V0FnQnE1VzV4NTY0TnVoNlNqVXg1cHpkdTNNX1NsQ3h2UU5nTlZSOU5iTHMyNE40dE9uYlBpSFBnZHNOMTFPamhkejJrNXdIYnNjTTVhYTQzRm9zSU9GV3BSNVB6cW1LVHBqSTctZmxZLTl5d1hVQW8zczZtSU1NcE94UFd1bG0xQ3ZDV09XbG9acHRkUE9TVHAxbkE?oc=5",
-    "fonte": "Fecomércio RS",
+    "titulo": "Copom desconsidera queda do PIB e erra ao manter Selic em 13,75%, aponta CNI - Agência de Notícias da Indústria",
+    "resumo": "Copom desconsidera queda do PIB e erra ao manter Selic em 13,75%, aponta CNI Agência de Notícias da Indústria",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZTNKZVpwYW10LTdfWW9rRE9DZS1BbTYtYzNTNU05cGtDSkwxczI0b293SWx4THJySG00akY2Y3BMcThpcFAwNmpnU2hsbjB1cnZsUFZXRkZ5NXlQWmlDMUxIaWRzVDhsdUtBRzR1SEdJWkEzcERfUG1GWDNLU1duRjNQaFBxa1h5eU5uWWVVZThRWnFHcDlnaVBkd2tnZm9fQ1VOTjlIdjdUNkx2bUg0UHdwU0tBYi1RWllfazljWmFCcUU0QlYzTXNHTTQ?oc=5",
+    "fonte": "Agência de Notícias da Indústria",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "4f33f1366bb4915c94266eb7cbb88413376fd8809c80e5bb1ebeefb215a7420e",
+    "chave": "2f90db01dd6ebea8cd149bd871ef193744ef77d127081e987e46417f30880f13",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -70,22 +43,46 @@
       "Caixa / Reserva",
       "Real Estate / FIIs"
     ],
-    "score": 12,
+    "score": 15,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
       "envolve macroeconomia/juros/dólar",
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Selic pode ficar em 13,75% durante todo 2027, projetam bancos - Suno - Investimentos Inteligentes",
-    "resumo": "Selic pode ficar em 13,75% durante todo 2027, projetam bancos Suno - Investimentos Inteligentes",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1za0l3MVppRXNBOVJMOUY0U3hwekg3eHhOaHRrdmwtNFFZT1hyY3AwQ1I4RzV6c2UxbnZOU2pqeUxheUIzV2k4cVVUTnBNVjlndEhjWDFHRnQ1MnhuUUVEUnJhMzJaX0ItZ2ZxQ2FnYThwcEJSS1HSAXtBVV95cUxNUVdEaFhrOVRRb2w3eENKSUtjREM0WnZmQjZCbW5IVlJhQlBZMkhVbUxmU1JDZzJWZ05USDh6cDlRT3h1ZDcwTmJwR3dqaVhXdmNyUG9ZVHhNekQ2VFI2ZTBLQ2Z1YVhGY01ZX09ycnZJTGc2M21tQkVEOUE?oc=5",
-    "fonte": "Suno - Investimentos Inteligentes",
+    "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro - Agência de Notícias - IBGE",
+    "resumo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro Agência de Notícias - IBGE",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRFhubERDS2RjaVNPV0x4RHdSYWhCVjU0US1oUmdsX0lZRXhjTE9Ka01uODFrcWZ3c0JNSkVCQkt1SjNEVEVCckt5WEx6UWg3QjVxckNnMlhTalBOcURkbVNWTTFHUUlUcjU3VU1fM3FrdmNWQUtwSFNwVmhMVGxudHZLZ3dfeFY4NjZRa0pqVXVqeU85cmFtLUFtclpyTVpVNTV4RS1pSjFnNGNGZllPbUlmRFhBcWI4aWg0R2xUZ3A0a0Z4bWNpRzFWS3BNZmxRcjZyVU9GRWdpbXd4US0xVmpTbkRpRVJXb0ZYLVF1dTd0LURIbnJwZURVNA?oc=5",
+    "fonte": "Agência de Notícias - IBGE",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "0cc1828878f036ca81f96dbeccf8d50e932c9520eca1ff9e43e3f9e977bc5f55",
+    "chave": "e5074f6793deac9a85119b45b63ca378eb9c0a37a9b74d8dcbb97feef63ce277",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 14,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de risco/queda/alerta",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Risco / Atenção",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "IPCA: inflação de novembro fica em 0,36%, puxada por alta de alimentos - Agência Brasil",
+    "resumo": "IPCA: inflação de novembro fica em 0,36%, puxada por alta de alimentos Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmxUSFBaN1hkZHVjYWdnZDhZRmFLSmJEV0MyM2pudm4ydWx6aktQYlV5QXNxMF9qb0JqcHJscWZ3NGFXaGxOWVEyNkhKNXd3NnVPZHFRRmltSlAwVDV3djJGNnBMd3V3Ullxc3VDVFZ6S3otNzM2aEQtZzBKLXR0MFRTRDVaUWJQd0VyQjVfODROSHplSlpnNnAxcUtINXAyXzVVaEFkaGY2V0FSblprWWZxVWtMd2c0X0lDSGxnc3F4MXp5cElJb0VXS2hYbEhDV2htcmFDNjBzdWxG?oc=5",
+    "fonte": "Agência Brasil",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "ae590fdd867d9a48ad8a7396307a527c20fdefdf4b79d8f15ae1af7472193a8b",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -106,12 +103,12 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Copom mantém Selic em 13,75% pela 2ª decisão consecutiva - Poder360",
-    "resumo": "Copom mantém Selic em 13,75% pela 2ª decisão consecutiva Poder360",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXJ4U00wMFJXakR4Ty1DRzNaYjJiblhxaVkwY1R4dzNXVzUtbFV5TFE0cGNHaUl1aXVkRHliZjV1QnlZejFOS3Q5RzlBT3F6blgxcF93ejBZQzhGZ2YxTnZoX3pmbVoycGNZV3pSM01FWEVWbWxBN0xTellraXBtcmpFVXJGX25mZnk5SUlJS2FRMjdtSE0ya3o2djV2RDg?oc=5",
-    "fonte": "Poder360",
+    "titulo": "Juros altos por mais tempo: confira como investir com a Selic em 13,75% - Bora Investir",
+    "resumo": "Juros altos por mais tempo: confira como investir com a Selic em 13,75% Bora Investir",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNnR6bFl0eDZkUFY3c3BQV1pjNUNrZDZsYWtINmU1eU1MVkQ3MWlaekxDVmxpVGJRU3Nrb1BvRW9yT2VGX2xqMWFiRE5FU3o3X001aUJnUWNZRllCN2RvUzZ0Q2VWSTRibEhHam5UU050MXU4eVVTOFNOSnJlT1dySFRLcUFndEVHRzNqWXQ1V3ExX3ppZXVpR3E5Uks2ZVhFeEhZTEloejltR3BRSFM1cHo5SmVRdmNseVFwcUswYVQ2cWVwOVptV2xDbFN0cF9SRjREcA?oc=5",
+    "fonte": "Bora Investir",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "b0423240750ce56cd8186988631ebc3df639531e96d69003cd2bb88a31b2cd06",
+    "chave": "0a7688f56e80e398a1d85739617159342c901e3bf79eb8cf0460f4641b5b460c",
     "ativos": [
       "IBOB11",
       "KNCR11",
