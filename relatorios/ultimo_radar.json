@@ -1,38 +1,11 @@
 [
   {
-    "titulo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos - G1",
-    "resumo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos G1",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFNONjZWbzRSdDM1b18yWHFwR0hic2RGcWF5ZkNia045b2FyTjRHeERQTTc2Ry1jSE83T2U0dUhRM1hxRklzajlKMnRERXhzWk9jN1hITzkzdm82dC1LN3NlUy1uSEF3LW9hVklINHVXakZ5UWVqM3BNa2NhVmxIMHUwTdIBkgFBVV95cUxPOU8tU2tVMkVvdzBZaTFTR2tpUFJIcV9VU2FCSEJvLUdCdXpja2l6S1VhYkdmbHRPbC1IdTFvRU5VRjBMS2JXX3RaWTdlTkdndlZ4TlR4emtndnk5TmRfVVk1aHAxVjJ6aWNLNV9JZ0V6THBQR1c2QnBnNkR5dUlKaS1fU2JidjdJMnJnMVRrNklrUQ?oc=5",
-    "fonte": "G1",
+    "titulo": "Ibovespa fecha em queda pressionado pelo tombo do petróleo, com IPCA e IBC-Br em foco - TradeMap",
+    "resumo": "Ibovespa fecha em queda pressionado pelo tombo do petróleo, com IPCA e IBC-Br em foco TradeMap",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lNHZEMmRBeEpLUEtyeWtkS0lCRW13ZnZ2OEh4RXZTbGNqNHFDeTRCUU1aOHU1MThjX0k4dlViZUVGZUJ1Tm10WlE0Y0pDVWtoYVNGN2dlSHY?oc=5",
+    "fonte": "TradeMap",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "618a0ade4cd399e12ca046d177a4881f779bed968abe4cda244b872001ff190b",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 16,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Risco / Atenção",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Copom desconsidera queda do PIB e erra ao manter Selic em 13,75%, aponta CNI - Agência de Notícias da Indústria",
-    "resumo": "Copom desconsidera queda do PIB e erra ao manter Selic em 13,75%, aponta CNI Agência de Notícias da Indústria",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZTNKZVpwYW10LTdfWW9rRE9DZS1BbTYtYzNTNU05cGtDSkwxczI0b293SWx4THJySG00akY2Y3BMcThpcFAwNmpnU2hsbjB1cnZsUFZXRkZ5NXlQWmlDMUxIaWRzVDhsdUtBRzR1SEdJWkEzcERfUG1GWDNLU1duRjNQaFBxa1h5eU5uWWVVZThRWnFHcDlnaVBkd2tnZm9fQ1VOTjlIdjdUNkx2bUg0UHdwU0tBYi1RWllfazljWmFCcUU0QlYzTXNHTTQ?oc=5",
-    "fonte": "Agência de Notícias da Indústria",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "2f90db01dd6ebea8cd149bd871ef193744ef77d127081e987e46417f30880f13",
+    "chave": "8bc2a608b091170ef6a19754f119e0cc6abcd3af16f6b418b83e27d97cceed10",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -54,35 +27,12 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro - Agência de Notícias - IBGE",
-    "resumo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro Agência de Notícias - IBGE",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRFhubERDS2RjaVNPV0x4RHdSYWhCVjU0US1oUmdsX0lZRXhjTE9Ka01uODFrcWZ3c0JNSkVCQkt1SjNEVEVCckt5WEx6UWg3QjVxckNnMlhTalBOcURkbVNWTTFHUUlUcjU3VU1fM3FrdmNWQUtwSFNwVmhMVGxudHZLZ3dfeFY4NjZRa0pqVXVqeU85cmFtLUFtclpyTVpVNTV4RS1pSjFnNGNGZllPbUlmRFhBcWI4aWg0R2xUZ3A0a0Z4bWNpRzFWS3BNZmxRcjZyVU9GRWdpbXd4US0xVmpTbkRpRVJXb0ZYLVF1dTd0LURIbnJwZURVNA?oc=5",
-    "fonte": "Agência de Notícias - IBGE",
+    "titulo": "IPCA registra alta de 0,36% em novembro de 206 - Fecomércio RS",
+    "resumo": "IPCA registra alta de 0,36% em novembro de 206 Fecomércio RS",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSkU5b0FEcUN3SVRubEFKUHJFNm84OWtyWjF4aWNTU2FiVndSbXNJSjU3OVVSaWtlYnozMnc2OXVhVFp1a29PNlFIRnF4V09hTjlDVXpjMVhDUGtCWEZtYlJ1TFl6SmVrdWJBMkJZN01kTnY1c2JuSEhFME9DSDZtVHZtazBwZm50NmFIRFpDYWpWem9XMEVmb3dTM3oxSmVaRFg0MEYzdDAwekJCRFliSl8zMWtXaUFYYjhGdzhlUE9kMFBwYWJ3ZG0ybzlPa3lWWjhaTU1qaWpRQQ?oc=5",
+    "fonte": "Fecomércio RS",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "e5074f6793deac9a85119b45b63ca378eb9c0a37a9b74d8dcbb97feef63ce277",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 14,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Risco / Atenção",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "IPCA: inflação de novembro fica em 0,36%, puxada por alta de alimentos - Agência Brasil",
-    "resumo": "IPCA: inflação de novembro fica em 0,36%, puxada por alta de alimentos Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmxUSFBaN1hkZHVjYWdnZDhZRmFLSmJEV0MyM2pudm4ydWx6aktQYlV5QXNxMF9qb0JqcHJscWZ3NGFXaGxOWVEyNkhKNXd3NnVPZHFRRmltSlAwVDV3djJGNnBMd3V3Ullxc3VDVFZ6S3otNzM2aEQtZzBKLXR0MFRTRDVaUWJQd0VyQjVfODROSHplSlpnNnAxcUtINXAyXzVVaEFkaGY2V0FSblprWWZxVWtMd2c0X0lDSGxnc3F4MXp5cElJb0VXS2hYbEhDV2htcmFDNjBzdWxG?oc=5",
-    "fonte": "Agência Brasil",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "ae590fdd867d9a48ad8a7396307a527c20fdefdf4b79d8f15ae1af7472193a8b",
+    "chave": "79d07cd87f67967df0995e2180a91aa4428518dda4328c823498585eeff7734c",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -103,12 +53,64 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Juros altos por mais tempo: confira como investir com a Selic em 13,75% - Bora Investir",
-    "resumo": "Juros altos por mais tempo: confira como investir com a Selic em 13,75% Bora Investir",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNnR6bFl0eDZkUFY3c3BQV1pjNUNrZDZsYWtINmU1eU1MVkQ3MWlaekxDVmxpVGJRU3Nrb1BvRW9yT2VGX2xqMWFiRE5FU3o3X001aUJnUWNZRllCN2RvUzZ0Q2VWSTRibEhHam5UU050MXU4eVVTOFNOSnJlT1dySFRLcUFndEVHRzNqWXQ1V3ExX3ppZXVpR3E5Uks2ZVhFeEhZTEloejltR3BRSFM1cHo5SmVRdmNseVFwcUswYVQ2cWVwOVptV2xDbFN0cF9SRjREcA?oc=5",
+    "titulo": "IPCA: inflação sobe 0,36% em novembro, praticamente em linha com o esperado - InfoMoney",
+    "resumo": "IPCA: inflação sobe 0,36% em novembro, praticamente em linha com o esperado InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb1I3dFFxUElqbXdkajNYOTRDTnNua2l2WElZc2xrd2N1M2piQm9UbS1sVEFTOTRFbHF6LU1tNjdnTl82aGF2QWt6by1FQlY4UzktRFN5eFBlV29WeHctREVfWFo5NmRTWGRtUDU0a0o3M1ZfMkQzajZmUzFxR2xsMW5Ca9IBiAFBVV95cUxQQmhWV29na3l5VlQ3ZkR6ZnhJMkJZNUROTXNUU0pfVnZBeDExSW12cWlrbTYtUXB6REJCd3FXNElZTzlXRFVMeUVYSF9SZEJqLTh2X0xQRUZhLUZSTVFmU1lUYnpCWE9BX0dwejhaUVoycDctYm0zVTc3NGZZdmtJVHJNWVJZOXZi?oc=5",
+    "fonte": "InfoMoney",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "4e14313e3d63a0c730e325b2c52b0f6893d55f6ce0859fd0eace8d0058afa859",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "IPCA: Inflação oficial fica em 0,36% em novembro, puxada por alimentos - Bora Investir",
+    "resumo": "IPCA: Inflação oficial fica em 0,36% em novembro, puxada por alimentos Bora Investir",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaDE4ZWg3TUxUN215U3lCdi13SDNrbTFaRTlzd3BiaWhxU0RLQTdiY3VrSXVzVktkZS1Mbi01cmZjRXlLaGlYTWlreUZBNVUyRmFXRFFkNWRMNTAyLS1qek12VDZpNlU2d1lVS0dRZnl6NnIyMXhzdzFaR2dkQnhOa3FzeC10OU9yYTFDcXlxZHpycV9rV2dGWXJnQ0VBZzNMb0gyalQ4N1d1THM?oc=5",
     "fonte": "Bora Investir",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "0a7688f56e80e398a1d85739617159342c901e3bf79eb8cf0460f4641b5b460c",
+    "chave": "f50306516b6f4d6d6634a36dc608d60f8ede51ef1bea979f61e0e9d509f9a3a4",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Copom deve manter a Selic em 13,75%, mas mercado está atento à aprovação do pacote fiscal e ao tom do comunicado - Bora Investir",
+    "resumo": "Copom deve manter a Selic em 13,75%, mas mercado está atento à aprovação do pacote fiscal e ao tom do comunicado Bora Investir",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb2VYaEdTamJwS0FjUGsza3FfeWxBT0dCZkV3c0VxTUllenNGdHB2ZDlKaHlKdW9ZMXFVR0Fxekh3bnkwaENpRDJEUWY1ampQNFhBMWZWR2ZmdWgxa1NncFViMFB4OTZMeXYwQlA2MXRVWGlCSEVoUU55WVNJbGJoWGpVaWhkTnk1eERfVkRMZVV6eUNweWQwWkxLOFlkLXhmVzNjeXBPanI1S1lCRXdKM2VmcTF1YnZSZ3Bnc0lOTHY1Wld4NVBLVUY4TDdFZGxzOTUxWUUwblVnYzE1UmFMTXRtQ2c?oc=5",
+    "fonte": "Bora Investir",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "d9bcabddee703be30b09bd2404f993dbcbb288aa3383fcb6b0a3124f776dee65",
     "ativos": [
       "IBOB11",
       "KNCR11",
