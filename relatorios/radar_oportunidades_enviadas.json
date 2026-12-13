@@ -1,90 +1,5 @@
 [
   {
-    "data_envio": "2026-09-30 06:43:18",
-    "chave": "5a3d100100914b6f873124355e960aa947c6e3f7266708d578b408fb9acc826a",
-    "titulo": "Falha em motor da Starship, da SpaceX, pode afetar objetivos da missão lunar da Nasa - Terra",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSjl5MnBHVU1ZczBYR1QtMml4RnZSM0hBQjFkZmZqVUx5U2U4eXM3NTJwWHNRNnRQZDNhNDdqb0xVNFlmbWMwRGZHdVIzSExGbWI3SFNuNWFlemM3RHdSNzdTSzNCSDMwSFBtTmtsc0xHN0s0RTM2LWstb283MWh6M0tTUHBBaEp5c1dCVi05N09ienE0dHRhaWZhT3RyY2pDOWRINno3RHZoaTdEMHlGbEQ5TGFjRENkTkRJdWt2TTgwdTdVcmFVSUZNVFNhXzNWY3JkUjEtaFBVbTF1Ym1JaENpZzF4UjZUWXZsOUJ2T0ZoUXB6NWNRT253a1A?oc=5",
-    "fonte": "Terra",
-    "score": 9,
-    "tipo": "Risco / Atenção",
-    "ativos": [
-      "SPCX34"
-    ],
-    "classes": [
-      "Ativos Internacionais"
-    ]
-  },
-  {
-    "data_envio": "2026-09-30 13:43:46",
-    "chave": "e2e0c193749d27255f538269cf66d787b65d2445bd7604d2e729ef07a1cb1176",
-    "titulo": "Inadimplência das famílias sobe e renova recorde em agosto, diz Banco Central - O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVWFoZHd6OTMzbnZ1QzU3djlsaTgtZlRiVklJWUJCbEQ5SnlDTFd1eXpRS250VXJmR05MLVo2cERjNmNUQldIb2ZWdE9LNUtvMXo5a3YzRnN6ellLNEVFelpQM1I3cHJGYXpTQ1psZEdGdWxQY1VUbmQ5YVJ5UWJQcDQ2Wno2cUR4SV9MOXV0Q3FQd3hWcWgwQlkwRDcxbTljNkxHNUk0ZFNNRVlZRlk2c3llQ3E1U3RxcjF0RnpLYURxcEE2eDlDeDdfb1YxalFQ?oc=5",
-    "fonte": "O GLOBO",
-    "score": 15,
-    "tipo": "Risco / Atenção",
-    "ativos": [
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-09-30 13:43:46",
-    "chave": "7d49d4c96aa611064677e9615105e29e6a1d2d69a7eea8b8250aa2c9c341a5ba",
-    "titulo": "Ibovespa hoje: inflação dos EUA e nova pesquisa eleitoral movimentam a quarta-feira - Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGFhTS1KQUhHLU5NV2tycG5UT2ZaOENGNXZKc3N1ZDQybkJZZjVacjQ1T0pzOXRIbmxvbFNUUEJTWUQzQ0Z0eGJZcTRLNzVvVHFzSlFZb1lmaVRzdlVma1V0Tk9LeTc5VWpvemd0SVoyWlBDZEJ6TUpkdFRZeGdMWE8taS13VU1xZW9hNVdXRXdOWFFUMmJzZF9QQmZpSE5KT1lneEItRERGcjEzaV9lcDU3cUlxN3g3WGdWeTBxcUl3YVF3ZWkyamxmcFJORHRX0gHWAUFVX3lxTFAxTXVVZlpUWFh0WEZkS2N0UjRBX0dVaGJWVkxiOGlKQk1CRnVYWThRckdJRDR2b2xjRTg3WEZhbG5xVmNFVU5LbVd1Sk44aXN0WFl6YmJkZW15R3ZyZ2dXa3U0NENqczZzZEFqck8tOW9vdmlOeGJKcGxsUFZab28wdktKQzR1RndCZjFWMTM4MHJKLTdkaWdCUXNEUklvNWZzV3luN3BHUVRBanlUMjdIRXhUMHpneXFLWXVqcG44bWtabGZUSGhWWUFRQjZQdzZQZHNwMWc?oc=5",
-    "fonte": "Estadão",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil",
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-09-30 13:43:46",
-    "chave": "56a0d0758672b1d16768bfa9a8a7ebf46823ac038477fbc6e6df298787c8246e",
-    "titulo": "Petróleo cai, Ibovespa sobe e dólar recua - Canal Rural",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2xDYXlHczBMdDI5VjRENkhFdS1ES1U5ZTd5cVlnLUFUaGdsdTdwUmhBMWo2ZXhRNkxQa0lDalJCUWtsVW9Ub3JxakJucmlUYnBZLW5QVG5xWFpYcUlWazZ6ck0ySmpETzloaDVjXzRYTDI3NTRGXzdoa0JOWGZab0hlQWhNaTQ?oc=5",
-    "fonte": "Canal Rural",
-    "score": 11,
-    "tipo": "Oportunidade de estudo",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ]
-  },
-  {
-    "data_envio": "2026-09-30 13:43:46",
-    "chave": "016c2a42407d05ddd106b2b014866e68a743576962c5584299a72d3b4b5048e7",
-    "titulo": "Dólar cai e fecha a R$ 5,21; Ibovespa sobe 0,46% - brasilagro.com.br",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGg2bVd3UEpEWHJacm5QNzRvTnMtemkxczRKNjdVY0tqRlZJVGZVdWVKLVk5b3phNFBGVEdSLV9HenQ2ZEFhRjBaT1I5SkVwY3h4NTZsYnBxYVJHcTZJeXBRS3RTaWM3TG50YUw3dU9OMEJjZ0JoRHhLclhOS2lEWG05NU9SMVpjRmhvcjZ6MzM?oc=5",
-    "fonte": "brasilagro.com.br",
-    "score": 11,
-    "tipo": "Oportunidade de estudo",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ]
-  },
-  {
     "data_envio": "2026-09-30 13:43:46",
     "chave": "626e9784f205467ba40c3a75969fe69282dcfe038460e3cf7cca51520fe554a3",
     "titulo": "Ibovespa futuro cai com eleições em foco; dólar cede à pressão externa e recua - Money Times",
@@ -17211,6 +17126,91 @@
     "titulo": "Copom mantém taxa básica de juros da economia em 13,75% ao ano - G1",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUzFQQ0Z4dEdRd1BNMk91SHpGQkxOSzg4YS0zeEE5cFRFZlJTQ1BtdGlNRzlLYU51UTdTNFctTUNDX1gtZUZGOS1qLWNxNllXNjNuVHdidmptczZNV0szMlFjcjFrQURMX1ZPR05EX2dVM0VRNFdQLXNYWnBibmJPektyZWJCSHpkRTNBUFFCcWR3ZXk1WWs0MEVnYTUzTkp3Y1pFa1I5T3VqMzBfTXE1cWFFQnlhMXlqQlRKN2VkONIBzgFBVV95cUxNc2pzYW9oTVhtR29SRzJhalk2VnVsWFBFTFdMVTA0b0hjN1Y2TmJzSXE5c25UbEJQV1EwbDZqdHd3WWwxU1E4cXhQUk55SE53RUk1QlRhYmtVT3BaNHV3VENxZkJMMWxDQ1hmYVNiUTdDcTVDbGE3ZzBmVE9remdCQTl5QWtyQUhoczFwM2pYdG9BSGtHSVdxZmdBRFZUTFp4X0FWeTdJcEdoMUo3NE9MRURhN1hNaUVUMWlFR0hzcl9pRUJQcDFUTnlWZzBrUQ?oc=5",
     "fonte": "G1",
+    "score": 11,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-13 17:43:00",
+    "chave": "55aa1ce3104b15524976b937e2c44a14ce0e916c5910ef75b3479eecb3f188fe",
+    "titulo": "Meta da inflação está longe e BC deve manter Selic alta, diz economista - CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2wwdEg2R09Ebi1fbTc1MzVOMUJZWFlBWkFsNkNKeHBiYWwwckZpeEFNSkNjRXpCUUlQLXEtZXA5OEp1TURZZTNlaEt4T3E2T0N2MXg5MmttdEFVd0hBMjJhUWMyWDgteHprdlZmaXVZWEtobGdObnFGb2xpbnltZGU1aVZZbmhnTkN3V2thODJ6MXJPMWJSSTl6WV9NTkNHU3VSRENMZUg4eVpqeHZSTW5JWlZmdlFLZGdJSTdUMVE2aU5YTXZqTQ?oc=5",
+    "fonte": "CNN Brasil",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-13 17:43:00",
+    "chave": "8cf1f761cbc5958c7e80141f309646b21a7607049da68534a143362876931f79",
+    "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda - Money Times",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmJUc29lTFpsZXZrUTl6bmNwZ3doRVRLWDlhME03cmFwbXhJRUp1MW5MdmNxaEhQNkUxWGF2SkFzbFAtOHMyMHAwVWNOMFFBOXZHZDNIZEJaN2J3N3pON1hLcG11M05XTUc2cXpMTElpVEZ3R21EYUFSUHlYRHNKNFEzYjZfMUc0ZlZKSTIxQUprQ1JGWXRPUDROOVJ3eVVWeFJ3bHo3eVBuazRBMnN6eF9Eak43MWo2MUQ1S0QxU1pIcmJUY3c3Skhjaw?oc=5",
+    "fonte": "Money Times",
+    "score": 11,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-13 17:43:00",
+    "chave": "02a2067b82eef6ded9270f0f814da018237fb881b5f33f098e6a4885a76efa2a",
+    "titulo": "Brigada Militar inaugura novo Copom em Osório e centraliza atendimento do 190 no Litoral Norte - Brigada Militar",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdklBbWpMcmw5Rkp3cl9RMUFLSkF2OTllV1JOY0pKMFdzcWFvUndLVG1rVldwWkdmNzJ1S2ZST3BHSUR0WWZnY1gxcnFKUjVsNElOc0FGV05ZYXpzckx1WHJkUFZZM3ZySXp2dUZ1M2R6cTJTQVVlYUhHZXgzZmxyckE5Tms5WjdrVHRpYzdmVVU1Q1p0V2NUMmd1ak9jUUhhejZwRll5bzB5N3E1VWxILUpxTTJqbzhxNUpxa2lqaW9YTHBjS1E?oc=5",
+    "fonte": "Brigada Militar",
+    "score": 11,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-13 17:43:00",
+    "chave": "72d66ef2cc3f3f8540654e1692c201e2aea8e9b1c11df05b90d5852b1b4876e1",
+    "titulo": "‘2027 é um ano perdido’: Bank of America vê risco de recessão no Brasil e Ibovespa a 190 mil pontos - Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQlF0VmZYTEhHMnhPU2JTeEhxYU5XYzVYOTJLZU9FU3Fpam5Tb1N4SC12VnlUVzdIMjl1RnFNUEMweTN1VVFQazd6TzZGWjc3TC1qRl9fRTRaeV9JRWZQNExPVjd5VmJ2blF4dWdXNDlwVHd2RHZCMHlQYlJxc3hldXNHREZua3k2aVMtUm9WUExUcFd2dWNJN3FNb09wNHdsN2lCZDNBT0xmLW9pcnNneHRWRFYxUUNLOWtDVmdhdk9NQS11X2N2cU9Oc1lHUXJNb1ZNM3Fzby1ORWhfcDg4Q2loQmhxYlU4Ni1iNF9YcEZlQzF4c0E?oc=5",
+    "fonte": "Estadão",
+    "score": 11,
+    "tipo": "Risco / Atenção",
+    "ativos": [
+      "IBOB11"
+    ],
+    "classes": [
+      "Ações Brasil"
+    ]
+  },
+  {
+    "data_envio": "2026-12-13 17:43:00",
+    "chave": "b89b0bdb43a535a4821837ee57f50a00e9c0494577ad1e4a0566983b44e6b82c",
+    "titulo": "Banco Central “ganha” a palavra e mercado poderá avaliar potência de plano fiscal para política de juro - NeoFeed",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTFZWUW44R2JMcnphTlZVN0MtOUYwMUxEMjVaTndpS2FPMEhOV3piZTdGQk43cEdVejU0M2JrUmN2THNMWmhwMTkxNENUdzBGNzExUnNjaDdSZURXWE40eGQ1dkVUUWNidEF3UEExTkZMbHl6MllfMEdJQXJfR0NhU2tyZWk1aGE5dW5DWjR5UUlwTGdrZUtoRTNGX29lLS1sMzdhQWZSUFJCR1p6Q0VwVUFiR1pyaDQza05QMlpmSlltZ3ZuQXM4ZFNUaWgwQQ?oc=5",
+    "fonte": "NeoFeed",
     "score": 11,
     "tipo": "Acompanhamento",
     "ativos": [
