@@ -1,37 +1,38 @@
 [
   {
-    "titulo": "Meta da inflação está longe e BC deve manter Selic alta, diz economista - CNN Brasil",
-    "resumo": "Meta da inflação está longe e BC deve manter Selic alta, diz economista CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2wwdEg2R09Ebi1fbTc1MzVOMUJZWFlBWkFsNkNKeHBiYWwwckZpeEFNSkNjRXpCUUlQLXEtZXA5OEp1TURZZTNlaEt4T3E2T0N2MXg5MmttdEFVd0hBMjJhUWMyWDgteHprdlZmaXVZWEtobGdObnFGb2xpbnltZGU1aVZZbmhnTkN3V2thODJ6MXJPMWJSSTl6WV9NTkNHU3VSRENMZUg4eVpqeHZSTW5JWlZmdlFLZGdJSTdUMVE2aU5YTXZqTQ?oc=5",
-    "fonte": "CNN Brasil",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "55aa1ce3104b15524976b937e2c44a14ce0e916c5910ef75b3479eecb3f188fe",
+    "titulo": "Dólar cai a R$ 5,75, com inflação e ajuste fiscal; Ibovespa passa a cair - brasilagro.com.br",
+    "resumo": "Dólar cai a R$ 5,75, com inflação e ajuste fiscal; Ibovespa passa a cair brasilagro.com.br",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONDBxcDFYX2F3WkJYQmhCTE1SVHB0SWVEYXFrU0wzSVZ2elc1VFNhUzFobjRFVUlSSTQtbTNJenFKbjFHdkxrTkdkNFExdEM2MFl0ZjhWTlJSaEVCOWY1dGtxcmcyZk8tbmFfbEQta1p1VlZfU1FtckRaRGcyXzV6b2hFVVpWM0gwMXQxczVRODJzM1NYSk00ajN3c1NWZElITXA5ZEtUcUxnanpGWWJ0b1Jn?oc=5",
+    "fonte": "brasilagro.com.br",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "56a3d8dc1142a86ca1b1fedd6cc0b5fbbb619a726d1dab698d06e502f5b2809d",
     "ativos": [
       "IBOB11",
-      "KNCR11",
+      "WRLD11",
       "CDB 100% CDI"
     ],
     "classes": [
+      "Ativos Internacionais",
       "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Caixa / Reserva"
     ],
-    "score": 12,
+    "score": 15,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
       "envolve macroeconomia/juros/dólar",
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda - Money Times",
-    "resumo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda Money Times",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmJUc29lTFpsZXZrUTl6bmNwZ3doRVRLWDlhME03cmFwbXhJRUp1MW5MdmNxaEhQNkUxWGF2SkFzbFAtOHMyMHAwVWNOMFFBOXZHZDNIZEJaN2J3N3pON1hLcG11M05XTUc2cXpMTElpVEZ3R21EYUFSUHlYRHNKNFEzYjZfMUc0ZlZKSTIxQUprQ1JGWXRPUDROOVJ3eVVWeFJ3bHo3eVBuazRBMnN6eF9Eak43MWo2MUQ1S0QxU1pIcmJUY3c3Skhjaw?oc=5",
-    "fonte": "Money Times",
+    "titulo": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques - InfoMoney",
+    "resumo": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzdFVmF5VnVBam1IMTlRN2szTGJRMEtMcWgzMWYxNkdhbndaMUtleGpRbHpGRWZhY3B3dk5NUnFBT0ZBY185VmdfOFYyX0FIUURqenltOVpWazZENFlONkJoeUlfQUh2T2tJUTJZc1BaZF8zQkttSjBYemtlUWE5RzRqTjd0Nm0yOVpKZy1WLTAwS05kYXhKY1FlYk0zRHhzbUJseHhvSWVsdmc4QUVSRUpHWll1UmZNQjNhS9IBwgFBVV95cUxQcXBaSjVUWXBjeEpoYXdRNVVQNEI0SGJULS04WlE3LTdVWXFPZF85RDdLRHJYR2JuelZmbmJVVGlTYU5XTjlzUTZUcHk5TVFXXzJIRkc1ZXpKR3JkRkwwUmtmejhvZVdqMXVZMlVDc3BqQ3p2aVNtRXVnbkJ3a3d2dUIxZjctR2pDWnJPMXR3R1gwVWdJMzhqNlRLVVVhM3FWNW5LdmJ2THdQWjhVaU03VTJvamlLNEUxSUtJSUZ3ODUyUQ?oc=5",
+    "fonte": "InfoMoney",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "8cf1f761cbc5958c7e80141f309646b21a7607049da68534a143362876931f79",
+    "chave": "4e8f794c34f1105bf6e952361639d2d3028eb49ff8dc03ebea0ba7206f4f6f87",
     "ativos": [
       "IBOB11",
       "CDB 100% CDI"
@@ -50,12 +51,12 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Brigada Militar inaugura novo Copom em Osório e centraliza atendimento do 190 no Litoral Norte - Brigada Militar",
-    "resumo": "Brigada Militar inaugura novo Copom em Osório e centraliza atendimento do 190 no Litoral Norte Brigada Militar",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdklBbWpMcmw5Rkp3cl9RMUFLSkF2OTllV1JOY0pKMFdzcWFvUndLVG1rVldwWkdmNzJ1S2ZST3BHSUR0WWZnY1gxcnFKUjVsNElOc0FGV05ZYXpzckx1WHJkUFZZM3ZySXp2dUZ1M2R6cTJTQVVlYUhHZXgzZmxyckE5Tms5WjdrVHRpYzdmVVU1Q1p0V2NUMmd1ak9jUUhhejZwRll5bzB5N3E1VWxILUpxTTJqbzhxNUpxa2lqaW9YTHBjS1E?oc=5",
-    "fonte": "Brigada Militar",
+    "titulo": "Mercado busca pistas sobre juros em 2027 na última ata do Copom do ano - brazileconomy.com.br",
+    "resumo": "Mercado busca pistas sobre juros em 2027 na última ata do Copom do ano brazileconomy.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFF2b0JISkNDYTNXSjlTWjNQLU5fOFFlbmN2Y1JCMFNHR2NIQ1RVV0ctSWVTNnpUX0U3dmZGWkVabzFOMjAzVzJVODRacmJqMDkyZmF3dGJaajhDX0Jaemo4dFpVdWE3Y0ltSWc2VXJnTTMxX3V6bnJFa0pzUWUzN2xWYXpJbmRLVkU3cG8xUk9CUmc2cWpiQ0RvQlg5Zm1ocE5aWUxfb0wzY01NdmdxRnlqTVM4aUFG?oc=5",
+    "fonte": "brazileconomy.com.br",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "02a2067b82eef6ded9270f0f814da018237fb881b5f33f098e6a4885a76efa2a",
+    "chave": "5e9466405a20647a1beb3e070c21eed622519b442a23864780ad975e362d6c73",
     "ativos": [
       "IBOB11",
       "CDB 100% CDI"
@@ -74,43 +75,41 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "‘2027 é um ano perdido’: Bank of America vê risco de recessão no Brasil e Ibovespa a 190 mil pontos - Estadão",
-    "resumo": "‘2027 é um ano perdido’: Bank of America vê risco de recessão no Brasil e Ibovespa a 190 mil pontos Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQlF0VmZYTEhHMnhPU2JTeEhxYU5XYzVYOTJLZU9FU3Fpam5Tb1N4SC12VnlUVzdIMjl1RnFNUEMweTN1VVFQazd6TzZGWjc3TC1qRl9fRTRaeV9JRWZQNExPVjd5VmJ2blF4dWdXNDlwVHd2RHZCMHlQYlJxc3hldXNHREZua3k2aVMtUm9WUExUcFd2dWNJN3FNb09wNHdsN2lCZDNBT0xmLW9pcnNneHRWRFYxUUNLOWtDVmdhdk9NQS11X2N2cU9Oc1lHUXJNb1ZNM3Fzby1ORWhfcDg4Q2loQmhxYlU4Ni1iNF9YcEZlQzF4c0E?oc=5",
-    "fonte": "Estadão",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "72d66ef2cc3f3f8540654e1692c201e2aea8e9b1c11df05b90d5852b1b4876e1",
+    "titulo": "O Fed vai frear a alta dos juros dos EUA? Economista revela quanto o S&P 500 precisa cair para mudar o rumo da política monetária - Seu Dinheiro",
+    "resumo": "O Fed vai frear a alta dos juros dos EUA? Economista revela quanto o S&P 500 precisa cair para mudar o rumo da política monetária Seu Dinheiro",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPamxGd0pnZE5RVnRVcExtcDNyZURvMElQdWlYLW52UTN1bDZVZldfbzVWcUQ0bXlBWHFCS2lDS1pZcS0wQjNYWXY1WjM3QW50eWZTaXBxZV9td1kyRGtwcUJ2dlktVXplZzRMdE1kek42UHhCdU1UcENBOWRZZ1VmNlI5cGxid25IMGxfZl9kSHU1S0VSdkxwQ0FYeDVvU1hlVzJVRDlNSHVmMFU5eVZSNHlELWZTU0xXLWlVZFcwMWxseEp0YnFMbS01VTI0UkhacFV6N3JQU09TTG5RQUJTYVhiUGlJVDYwYlF4ZllvTndVblFBU0Y1cDBXRkV6Y0RFdlJ3ZVFB?oc=5",
+    "fonte": "Seu Dinheiro",
+    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "chave": "338d238e81973ab284ebd9d5c88f51979b38b1319f23e6f46dfaeb1f54ab7c41",
     "ativos": [
-      "IBOB11"
+      "WRLD11"
     ],
     "classes": [
-      "Ações Brasil"
+      "Ativos Internacionais"
     ],
-    "score": 11,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta",
+      "tem linguagem de oportunidade/compra/desconto",
       "envolve macroeconomia/juros/dólar"
     ],
-    "tipo": "Risco / Atenção",
+    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Banco Central “ganha” a palavra e mercado poderá avaliar potência de plano fiscal para política de juro - NeoFeed",
-    "resumo": "Banco Central “ganha” a palavra e mercado poderá avaliar potência de plano fiscal para política de juro NeoFeed",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTFZWUW44R2JMcnphTlZVN0MtOUYwMUxEMjVaTndpS2FPMEhOV3piZTdGQk43cEdVejU0M2JrUmN2THNMWmhwMTkxNENUdzBGNzExUnNjaDdSZURXWE40eGQ1dkVUUWNidEF3UEExTkZMbHl6MllfMEdJQXJfR0NhU2tyZWk1aGE5dW5DWjR5UUlwTGdrZUtoRTNGX29lLS1sMzdhQWZSUFJCR1p6Q0VwVUFiR1pyaDQza05QMlpmSlltZ3ZuQXM4ZFNUaWgwQQ?oc=5",
-    "fonte": "NeoFeed",
+    "titulo": "‘Faça sua parte, Banco Central, e baixe a taxa de juros’ - Partido dos Trabalhadores",
+    "resumo": "‘Faça sua parte, Banco Central, e baixe a taxa de juros’ Partido dos Trabalhadores",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GQWdPS2tYeG5DRWpobzhFSHlZTDVwRXpwTEZxUENYcC1qbUlZMW9Tcmhob1dkclRIVDFRT0F5NEF6TE1PVlhBU2tyQS1qaXNUc0lGeTdtLTlod1JlcDMwU0gtVGRUZkx0SEJubzluTHd4U29meFR6T2lCSdIBgwFBVV95cUxNTVVLcUJ5b2IyV09FQ3dvWXRFZUtaa09BRmk0RlBlaXluanRrOWlCb29nMDM5WVNESk5aVEhtcTVuekVUSndOcWQyQU1tOTJXNU94QmpGbVZ0MGdKVjVpNnIxeE5mTTBrZ2JZTDc0WWJiRE5ieWhhZjNRTWhUbTg3dnV4RQ?oc=5",
+    "fonte": "Partido dos Trabalhadores",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "b89b0bdb43a535a4821837ee57f50a00e9c0494577ad1e4a0566983b44e6b82c",
+    "chave": "05055ea96531f24f4c869f30cdb0b82a724ae374b8ed523e6489d9db899b011f",
     "ativos": [
-      "IBOB11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil",
       "Caixa / Reserva"
     ],
-    "score": 11,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
