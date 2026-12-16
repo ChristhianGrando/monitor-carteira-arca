@@ -1,9 +1,22 @@
 [
   {
-    "titulo": "Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15 - Exame",
-    "resumo": "Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15 Exame",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUgwNjBFNDh6SUg2cHo5cEV4ZDg1SENFLWVBU3VFLURWa1ZhZ1BTVUpqbEFUZHlDZWJaZWtXRHI5c1JBMHFZOEQzTV9CM3g5UnVnT1NzT0RIQUZ1emk1d3Z1ZEFxWWttVElB?oc=5",
-    "fonte": "Exame",
+    "titulo": "Ata do Copom diz que inflação está acelerando e cita cautela com juros - Agência Brasil",
+    "resumo": "Ata do Copom diz que inflação está acelerando e cita cautela com juros Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWG5CcUVwQmpUbU5SZVpoVG5TMmNiU05RalJCNFdVNGRQNTNqUVROVVEwVi04OW1jT20tN2hKYUxsWDV3Q2F1RUJpWkM4bUF2ODRoVDJxVXpyVV9GUlpkM2wtU2Y5cnFDVUUyajdLYVowZjFnTHg4YU5iR2RFSVdSTmJILWtSWi0tcXBvOVp5ODFxX2lmZkpaWlBzMmNtbUl0ZW9DS2t0bW5Na2ZRQnk0WXRmX0NlVjk2T3NjLTZnY2xyYUZBZkROSVFORlowY1ZwMmNjblVwM3d6allXcVotTHlR?oc=5",
+    "fonte": "Agência Brasil",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "CDB 100% CDI"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado - InfoMoney",
+    "resumo": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
+    "fonte": "InfoMoney",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11",
@@ -14,10 +27,10 @@
     "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros - Estadão",
-    "resumo": "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUnV2cURIZGVWTTZISURad2NiY1VfQ0xFTTRDaDRpb0NPdVRaR3pnWEdXWmMyeFBoWmNmblA3S2tkWUNRNm1VLWtQTXRvUXpPbUx3T21aWlZKSHhLUVdJWHh0Qmo5MVpLNHVzalFKc2JqX2V6RnJxOEViNC1aV2ZBbG9pMUxDcUh0c3AyblFLMnZ4VEhjcXZuVkpnaE5KdXRJb2s5ZnhBa3RFRW4wRmQxYjFzQkhPdVBEU2tPVFdnN1hpTDJSMFVLMzJHYUxpMWVqb3laTWRRN3N5TjZTVVdZNTdwdw?oc=5",
-    "fonte": "Estadão",
+    "titulo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar - Forbes Brasil",
+    "resumo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar Forbes Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0wwbmttTDdjOEM1NFphS1VmRkJDVkxGNHF0UXY1Z0ZrZUZ5X2RYVDI0ekhzVlZsNTRVR20tSXcxUjhsNE1yVVBsTHh4Zkg1dW1Wcy0xNWEzTTlDMVdZZjk4ZE5pSkFsUkhqNkRIMEZoclV5UFFTRUVldzZTeklQWm5lRVlfU21Ob3QzUnZrTnlYMnlkRlFQVlBCZWZ3WmJaMHM2TkQ0aFZGS0hYVEtwVWxYb0luX2R6LThZbWZEc2I?oc=5",
+    "fonte": "Forbes Brasil",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11",
@@ -28,61 +41,63 @@
     "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "O dilema do Banco Central: entenda a estratégia com Selic - C6 Bank",
-    "resumo": "O dilema do Banco Central: entenda a estratégia com Selic C6 Bank",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZbE44VjJnVzFua19vaFlIN2phOUxWZGRwSUkwMUVsYkhiTTBYRm1VMzd2dW5IN0htb3VhRUo3WFd2bXYzMnRZUjhJVVZJV0hWcVJKSGpmLTE5SVdOc1J0OQ?oc=5",
-    "fonte": "C6 Bank",
+    "titulo": "Ata do Copom indica juros altos e inflação acima da meta em 2027 - Safra",
+    "resumo": "Ata do Copom indica juros altos e inflação acima da meta em 2027 Safra",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEt1UGQyVXBjRWpvQWRnVjFpMWpzbjlpaHZlQUJPSTY0cTRtajB1SDB6SUptR1V2ajl6c0xUSVdsNm1oUFlWanhsWl82bUJrOXZEU2d1cHlvV0Nyd1ZhTnhuaWtqdi1heG5CeVVIOEprMDA4SWJrSlR5YTJuemR1eEdPeERMQQ?oc=5",
+    "fonte": "Safra",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11",
-      "KNCR11",
       "CDB 100% CDI"
     ],
     "impacto": "Alto",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Dólar avança 0,41% e Ibovespa fecha abaixo dos 164 mil pontos - Vero Notícias",
-    "resumo": "Dólar avança 0,41% e Ibovespa fecha abaixo dos 164 mil pontos Vero Notícias",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORjV0Z3FvblFwaVZzWXUxdTJ2UXpHQjY1cjNtS0VMbmhJQ2FwNHEzT2o0V0NNN2g0X2JXY2xFSlN0azVfeHgyVldCWFoxdFJWYzFNR01ST19kSi1UcW5FZzJnWEJ3eUVpVkdEclIySklsNkR4SFBFUVNXR09QNmNHYU9kb2NPTGUtcGdaVHREMU95bklEYWZBYUp3?oc=5",
-    "fonte": "Vero Notícias",
+    "titulo": "BC divulga Ata da 283ª reunião do Copom - Banco Central do Brasil",
+    "resumo": "BC divulga Ata da 283ª reunião do Copom Banco Central do Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4N3p6Y2d5Y3RxNVkya1BWbGJ3ZXBRZWtPQ01YaElsVmpPV0FYUU9XWkxDY0w2SktsSndWcEcwY3ByXy1NX3U2X1BHOXFFX2pZMjA3bExtTmNjSUIt?oc=5",
+    "fonte": "Banco Central do Brasil",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11",
-      "WRLD11"
+      "CDB 100% CDI"
     ],
     "impacto": "Alto",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Fed só reduziria juros se o S&P 500 caísse 10%, segundo análise sobre política monetária dos EUA - Acia Araçatuba",
-    "resumo": "Fed só reduziria juros se o S&P 500 caísse 10%, segundo análise sobre política monetária dos EUA Acia Araçatuba",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2c5UDM4MW5ZdUNVbUFUd3hTLXFOa25VQkdWRkpHUjRmOUJRNmlVWkdMc05Yc1lCMzRVbm5LOTI1UThSc2FlelRGWkhCS0t6TWJYZF8tT0Y0YU1TTnc3REtJRDdxTHVoTzUzZUZadDBSTHpfOG9QMnZnNVppbWNCUDFjSWprTzdLeGM1Z2lEcmdyM2F5WnNDXw?oc=5",
-    "fonte": "Acia Araçatuba",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "titulo": "Mercados hoje: ata do Copom e indicadores econômicos dos EUA são destaques - Bora Investir",
+    "resumo": "Mercados hoje: ata do Copom e indicadores econômicos dos EUA são destaques Bora Investir",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUFF4Q2VmQTBMbWhad0hKb3I1MzRITk9ScG9ScWp3NjRrWmxwRzRORGV6RXAtRWdIWEZ4a1Y5N0ZiT040cXlkZVdQNGFOQnFoU1NlQ3hPWEVTLTZSdVFqNnJ2TVBFR2dwMl9oalpSeDcyakp3R3hwRWZBVk9UZ2pwTjR6cVBMX1MtbHF3Z3VPWlhyaXF5MnlqQ2QyQmJMQXVzRzhoT0kyNkw4Wkc0X2ZnaXA4TjlQTW4waTF3X3lCYw?oc=5",
+    "fonte": "Bora Investir",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
-      "WRLD11"
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
     ],
     "impacto": "Alto",
-    "explicacao": "pode afetar exposição global e dólar"
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Dow Jones, Nasdaq e S&P 500: investidores atentos aos resultados de Micron e Oracle - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "resumo": "Dow Jones, Nasdaq e S&P 500: investidores atentos aos resultados de Micron e Oracle Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlpYd0VTNjFDUDdBN0piWjI4bkE5WXMzMnItOXF1Rzd0aEYxZ0F0dFduRDRSV3U2dGxGU19vZEZEVktCVDJZa0I0eTc4ZW1VaXhpVVl1TGFjaW1FMS1UUzQxMWprdXNiTHpCbTJjWk5UYzQxWm9IdVRzTWJRazZnU0pLVzJka1NDQkpETVBpTnBoYVgwSTlnUUVXSzVHNnNzYmhOeE9Od3B2ZUNjeFAzeC1UZXMyQ0pMWklGakYtXzJSdTkydmNXckR3dEdlZ2lxY2c?oc=5",
-    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "titulo": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo - Congresso em Foco",
+    "resumo": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo Congresso em Foco",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajFMcHQ0cTU1ZHpYSUVEaHF6Z1RiRFA2LVY3T1E1Wmt5djlUYzFEZG02b0hGd1RVUV94S2loc0NKSnVjWUtPR3JEQWNDZFlFaEJ1QXJ0S2pnaVNmZ3ZudHhoQnJRMmlNMVhEdlR5X0xGbnFHcGRwUFdfaFF5Y2Jrb05WS3hNWHZfZHl1bEYwZnJDNDFXVnB0WkFrV3JYS0V1bjVzeWJKM2tsZVZkTHdxV1pRVng?oc=5",
+    "fonte": "Congresso em Foco",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
-      "WRLD11"
+      "IBOB11",
+      "CDB 100% CDI"
     ],
     "impacto": "Alto",
-    "explicacao": "pode afetar exposição global e dólar"
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo - G1",
-    "resumo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo G1",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNb3Q4c3U1STI4TWw3M2JacDdDLXVTUHRTRGhBNFBDMkdmRVFrRmUtOGJYeXZST0JBcmtVY1VJQmE3UlFLVE4tU1BmS19BRTc0Mk5BNmxFNVdLNXJrVDMxaTJBV0k2TVJaWDdGV0hrN3RmWDEzS1A1SlFKYUpkYjdxZTBKMWdnUDVXdnVmV2JOWkxrUmRsTFhLbk5KUWVqMHJNUlhLRkZISE5XanNwSzZHbkpFeWtKVDgzdG4xX0taNk9sOUZLeVJiZ09PSklnbTY5M2V5UXhNVVVxOTZ4QWpVLW5YV2tBTjBqYUJJUFQ5YzlEZHE5ck41TjBXZzM1SVhVS2dCVWdxN2s1V0lEU19pMDlaMzlMamtyaXfSAagCQVVfeXFMT3F3WFZ5VU10SG1lOGlRSEs5bnZ6b3RCRFl4M3UtcHVfTFlJT1F3WEJHRXktSkxWTXlIMnNOVUxqbF9NOFVWZGVQV2FmMXRsSVBOZGlZSjNiaExWUUdxT043QWs0UVJTaG1qcF9rQ0FxM2hiU3U4N1FPaXpUT2x2V2QySUg1Wk80QmxaVWhHd1E1X3RiLWNFSzJXWkduQWlFSXpqOFNveGlveENLLTRXczZkUDB2Vk5xV3lmSGtIcVlTZllIREpLaVRiS2JIWHFvQ09xSXZBam5xN2JLN1NJcWZHNXluRGgtNTI2VTExbjdRaERRZVRUU1B2ZU9MdVFtTmpQR3lEbjN0Ym55TUhRbEhNU09XbzU3SzFlWWhoU0ZJN3daY1piWTg?oc=5",
-    "fonte": "G1",
+    "titulo": "Fattorelli: Outra crise fabricada pelo Banco Central vem aí - Auditoria Cidadã da Dívida",
+    "resumo": "Fattorelli: Outra crise fabricada pelo Banco Central vem aí Auditoria Cidadã da Dívida",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVctNWh5NTVLak1jS2RLakVRZTFKa2pic2JBWnZQRV9BSW9MRnZSdkt6dS1vZVplZG8zOVBzR201N2ZtTnVQZmllLXd2Zy1Ed19FVjB4akVlay1faWd4TW02alJfQTVzVzJydWRmcDdqYWZOcTBZb0xWUWZoMHc0U0dyNEJUcG1Dbk9vV3hadUFLT0hmWXh6Q2dPU1VkZkxi?oc=5",
+    "fonte": "Auditoria Cidadã da Dívida",
     "consulta": "CDI OR Selic OR IPCA OR Banco Central OR Copom",
     "afetados": [
       "KNCR11",
@@ -92,33 +107,48 @@
     "explicacao": "pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano - Agência Brasil",
-    "resumo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
-    "fonte": "Agência Brasil",
-    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata - Folha de S.Paulo",
+    "resumo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGlleWFYT1JtRkJrRjBXdk5aSmdVRWl5eWlOMy14VGw2QWFoWjh4V1FyREhveGZMQ2hQU01OOWh6T3VENFNVR054V1p4M1NET3VRNmlMZlBnUmhUZlRER1ZyLW9jT2RTY1BFOVJBbzZkZDRldE9NcDQxY18yOU5SOVNCenFiSlRpb2hseGNyMjRCRzRNZlJyS3pBYUdHT0g2LW5RZjRzczJJVzJwSUdVRDZKTXRFSGtZUTkta0prT3c1T3JXR0RtVkVXdWExSlJGY0EyeXhja1RfbXRGMmwtUUhTWQ?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "consulta": "CDI OR Selic OR IPCA OR Banco Central OR Copom",
+    "afetados": [
+      "IBOB11",
+      "CDB 100% CDI"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "Banco Central sinaliza juros altos por mais tempo diante da inflação elevada - Gazeta do Povo",
+    "resumo": "Banco Central sinaliza juros altos por mais tempo diante da inflação elevada Gazeta do Povo",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1BrLWd5T2ZDLWpRWnYzVWNxTUV3dlVxdFd3M2J3MGIzX1NlNFlQSDRERFN6OXBhYkw1ODZLVlp4dzhKWXVSX2dob0hYZHgwM0dVTjVkMC0wNFBpV3ZOWjB5aUFIeUU5aTRXbEV3LUZ1aExOOUZjeURzLVlMNTdaSGpMdGxycHVWRVlFRDZqS1RpLUdWTlEwd1l1ZHRsSWl1am1kcVRCMWdQRExxSVpPYQ?oc=5",
+    "fonte": "Gazeta do Povo",
+    "consulta": "CDI OR Selic OR IPCA OR Banco Central OR Copom",
     "afetados": [
       "CDB 100% CDI"
     ],
-    "impacto": "Médio",
+    "impacto": "Alto",
     "explicacao": "pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Ibovespa Futuro cai com G20 no centro das atenções; setor de tecnologia fica no foco - InfoMoney",
-    "resumo": "Ibovespa Futuro cai com G20 no centro das atenções; setor de tecnologia fica no foco InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFBpOFQzR1Z2TGFsaHpPY0pwNHFDNHNsV3FZMDg5Q0JUMVhJakFTWHFEbS03VlpOWHBzb3hCbHNxeGU3enZqOTIyVXdaSUxhUFFLZ2FpWm9YWDVEX1ROS240eF9OUmh5cngwZHVSY1NEOFd0NzRTMXBhbkRqdV9UM2phNl9uSkNDWDJkczJZMk1YTE9wMzl0SFdzSV9ZS2JfbmFmdmpYQTV4U3AyVGJwZmkxS3piMm13dE9pdXBNa9IBxAFBVV95cUxPQzJDeko2a200TWdxTzczd0x4SEU3Y1hFWEswbVRZWkQ2OGhCMFhUUmxwMkVzRWtSTVdveUtPWDFWb3lVaGY1YkpnMVJORmxqNXZVY3hqaHlWWndFS3Q0elhaMWVyT3ZNTzRrNXh2Y0pocDJ1YmNzcVpOdEtFZ2ZVdjJoalNzekZwYTJ4RFRjVEE3eFZRaTdicVRCUlJ3c3B4dmVsbUR0Y0YwVjlyamVmUm1YT01fUWlpZ2JTbW5GZWRlaTJm?oc=5",
-    "fonte": "InfoMoney",
-    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "titulo": "Copom vê inflação pressionada e defende Selic alta por mais tempo - CartaCapital",
+    "resumo": "Copom vê inflação pressionada e defende Selic alta por mais tempo CartaCapital",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1dVTS1hdml4VE00YkFTV2RPV0pXeWowbkhLSWtsbUZ3ZXVoR3Z2M1VudEtVVUZyQXl2Y0l2cjlEUnVVNk5oNUlIRUREeWtKR3M2LU50NXgxZHlOOVdNaFM5cm9MakJCUEwxUlNtd2h5UU5Rb0h0eThQdGVWSEZkdDdhc2N2WTUwZ3oxT2ZJc1pZcmNRSmpJTWM4SF9ZNkVnUVN3UUNGRy1ubUE?oc=5",
+    "fonte": "CartaCapital",
+    "consulta": "CDI OR Selic OR IPCA OR Banco Central OR Copom",
     "afetados": [
-      "IBOB11"
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
     ],
-    "impacto": "Médio",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV"
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Fechamento (14/12) | Pressionado por blue chips, Ibovespa marca nova queda e fecha aos 163.550 pontos - InvesTalk",
-    "resumo": "Fechamento (14/12) | Pressionado por blue chips, Ibovespa marca nova queda e fecha aos 163.550 pontos InvesTalk",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WUC11NnZURUpXd3JpejZTYnhuOGdPdjBlTEh6SjAwc2dsNjA0amRydVRPYVgxZjZibDBqcUZBR1hUeXpjZ1o2RXc0MnNmNVdRbVduZ1VOejNfellMWXlZb1F0RURpNjVtbUxaS2Q5N0hVYmNWTkE?oc=5",
+    "titulo": "Fechamento (15/12) | Ibovespa tem quarta baixa seguida e fecha aos 162.465 pontos - InvesTalk",
+    "resumo": "Fechamento (15/12) | Ibovespa tem quarta baixa seguida e fecha aos 162.465 pontos InvesTalk",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZmQ3MElzU2Z1Y3V3RFE4S2ZWa1BfdndYUzZ3eWZoZVUtQVJpMjJjRU05VE90cjFKS2R5anBtazhycFJzYXVyYmdWQWZWUm9OZWJEVExQUmFMVlNGOGFVamw3NzJNSHFfZ2pkZHlYZFBaU1B0X0E?oc=5",
     "fonte": "InvesTalk",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
@@ -128,9 +158,21 @@
     "explicacao": "pode mexer com bolsa brasileira/IBOV"
   },
   {
-    "titulo": "A Jefferies reduz a meta para o S&P 500 em 2027, à medida que os riscos de mercado aumentam - TradingView",
-    "resumo": "A Jefferies reduz a meta para o S&P 500 em 2027, à medida que os riscos de mercado aumentam TradingView",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwamgtX3doTWNsbkxPQjhrRTlsTTY3b3IwRFhwcDhLakZsVjYwNTRCSzJsU1lHVHF1cktReDh6UXRpSnJBQ2p1blM4WFJscTZxR2twVGVHTUFqTU90aVptaldxaUFzcTZXSFFkZ0M2T2ZzWk94QXY4?oc=5",
+    "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro - Agência de Notícias - IBGE",
+    "resumo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro Agência de Notícias - IBGE",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRFhubERDS2RjaVNPV0x4RHdSYWhCVjU0US1oUmdsX0lZRXhjTE9Ka01uODFrcWZ3c0JNSkVCQkt1SjNEVEVCckt5WEx6UWg3QjVxckNnMlhTalBOcURkbVNWTTFHUUlUcjU3VU1fM3FrdmNWQUtwSFNwVmhMVGxudHZLZ3dfeFY4NjZRa0pqVXVqeU85cmFtLUFtclpyTVpVNTV4RS1pSjFnNGNGZllPbUlmRFhBcWI4aWg0R2xUZ3A0a0Z4bWNpRzFWS3BNZmxRcjZyVU9GRWdpbXd4US0xVmpTbkRpRVJXb0ZYLVF1dTd0LURIbnJwZURVNA?oc=5",
+    "fonte": "Agência de Notícias - IBGE",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "CDB 100% CDI"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "S&P 500 registra fechamento mais baixo desde abril - TradingView",
+    "resumo": "S&P 500 registra fechamento mais baixo desde abril TradingView",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZMWhyRDhEUzFVUGtubFpGYXJzdTBuNlBza3BKY0xHQXMwZ0RmcHoycnQ1Q2haYlN6US1va2ZEUUNxYWVzVVlNWXI3YmxiV2RXRm9TNXdTdHdHcWRJSnNSRTFZS0NoX1JJZGF5eHdiWTZHQnNDVU00?oc=5",
     "fonte": "TradingView",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
@@ -140,51 +182,15 @@
     "explicacao": "pode afetar exposição global e dólar"
   },
   {
-    "titulo": "Além do S&P 500: o que muda quando a carteira de ações vira global - Suno - Investimentos Inteligentes",
-    "resumo": "Além do S&P 500: o que muda quando a carteira de ações vira global Suno - Investimentos Inteligentes",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FeG4zUnRGV3Iyd1JvOUlVRndlSW1GS1lyQzJNWlhJMFNQVktOQkV2YlFyWVFUYk9LblFhaUVhTC1rUnUtanRBOTQ3QnpaR2JIU2s4MkZBQm9rbDhnWk9heEVKREtfOHhHYjF4Skx3OVNSZENiQS1pbG9STWd4d9IBgwFBVV95cUxOeTZpVTgxd1NSRjJ6WnJoUGlVLU51TjRwX3J1ajNEU2pSWk5zWDlUTkFLZTQ2eGY1SHdSYXVtbkdSS2NhOXZtSFlzcnV2MG5QN2xtQldLWG11WGtMclJSRl95WFgwcmlXYUhPd2szeUQ5X21OWTR4N0V5OEJ0X3hKQ29NUQ?oc=5",
-    "fonte": "Suno - Investimentos Inteligentes",
+    "titulo": "S&P 500 está a 48 pontos de fechar o ano no vermelho 2 meses após máxima histórica - BeInCrypto",
+    "resumo": "S&P 500 está a 48 pontos de fechar o ano no vermelho 2 meses após máxima histórica BeInCrypto",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40dUZtcWp0bi1STWIxVlJqOGlleDJZTjd5d255QnN6bnVYSWJFYUtKa0VsbUp4cTAzTi1aS2ctcGYzSFRtLTZScXEwOTJxdW9xbDNUalczWWtTQWw3d1Y4NWFnZTQ2aUQ1Snl3bw?oc=5",
+    "fonte": "BeInCrypto",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
       "WRLD11"
     ],
     "impacto": "Médio",
     "explicacao": "pode afetar exposição global e dólar"
-  },
-  {
-    "titulo": "Investo Gp Etf S&p 500 Fundo De Índice (GPUS11) - trademap.com.br",
-    "resumo": "Investo Gp Etf S&p 500 Fundo De Índice (GPUS11) trademap.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SUmN5a2p5RUVoOXdPVzR5X1JBYU43Z0F1ZUVkZEtFZTdhbF9LZzlnZHMwZDJVdFVPakVXY2pUb1JHTEYtMXNpaFN2Qlo1QQ?oc=5",
-    "fonte": "trademap.com.br",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "afetados": [
-      "WRLD11"
-    ],
-    "impacto": "Médio",
-    "explicacao": "pode afetar exposição global e dólar"
-  },
-  {
-    "titulo": "S&P 500 e Dow caem com apostas em alta dos juros; ganhos de chips liderados pela Broadcom limitam perdas - UOL Economia",
-    "resumo": "S&P 500 e Dow caem com apostas em alta dos juros; ganhos de chips liderados pela Broadcom limitam perdas UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcDVsWHl0cElzRVlaNUNhVHJIX1ZvMlZQU2MtZjBJMTZfTXZmQ3NCcWRwSUJ0Y0VoRllJSVp3WnNlLTRrYVVCcTN4WS1JUmpKRlk3alRUU1hOdV9sSEczWTIwQXVjczhVc21MaGN1akxIcU9Xd29TUHNYWFFIdmtmOGp4M1JvVmMxWENLTEJYMl81ajhTVklEM1lGbTg1V19CNmtTZlRsMXZIUkNFVkthY0p1aDRGc0JURlhPMWtZVWd3RFB3aXJFcDBvUDZkdzhrdmcxV2UxV0pPVTlGUkc3YWdMVDFhdzNnRXJ0ZHM0di1lX19C?oc=5",
-    "fonte": "UOL Economia",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "afetados": [
-      "WRLD11"
-    ],
-    "impacto": "Médio",
-    "explicacao": "pode afetar exposição global e dólar"
-  },
-  {
-    "titulo": "Data center de Elon Musk gera poluição detectável por satélites da Nasa - SITEPD",
-    "resumo": "Data center de Elon Musk gera poluição detectável por satélites da Nasa SITEPD",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeF82YWlVelptSHMxb2JaaDJVWnJqbThJQ2JnN3QtZTI2U3Bzcjh5a0pDVW5RSkdsQXNUU2NBQ0JLN0FmTlhOQ2ZmWHFJb2lGbmFBMm9JVzNsVFVEUmlIaGhYemFsYkNyNmFFS0xCemlLWkw4enpOTElMTzhsVG9NOWs0NUxMeXhLNEd6dFdGb056RFotMjVqYnd6Z0F6b2RnUEFaNUJaNTk?oc=5",
-    "fonte": "SITEPD",
-    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
-    "afetados": [
-      "SPCX34"
-    ],
-    "impacto": "Médio",
-    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
   }
 ]
