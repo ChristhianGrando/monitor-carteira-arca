@@ -1,89 +1,5 @@
 [
   {
-    "data_envio": "2026-10-01 13:15:22",
-    "chave": "c5da3153f800515248d216e1daef79e2975b8d8849718a7cc5e37bc11b9acadb",
-    "titulo": "Banco Central revisa contas externas e amplia déficit de 2025 - Revista Oeste",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3RVRDMxNzRsM1JtQWRNTXppR1hMMVhWdnBETEctUXR6N3NfeU9femdqbXg2VVBIVldJZ09qMlpzbF9WWnc5QWk0b3NodURQZDFpclU5R0FIMTZhdTBwSlpndHYyejRoOG1ydmtfaGllWGFVZ2xLa09vaTAtR3BoXzBTZnBhM2RHR1BPd01wVjFMWXJmczRkZmg1VV8?oc=5",
-    "fonte": "Revista Oeste",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-01 18:54:58",
-    "chave": "b3136031d152119f2b2548a6b0223cd412011a8bff1a2763a1c14665b3cbb293",
-    "titulo": "Tesouro IPCA+ 2050 tem alta de 8,4% em setembro. Entenda - InvestNews",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXpjX3FhY0EyTmJBRGNJOEFKMWgzLWhyQkMycUZ3OHgtZnZLbERuV1k0al9oT1QtbXFrbElackVaVUE3XzlzVW1hTXpnQk42eENjYklIUGNvMXluenh1Ymh5aE9QNExCMjRsdTlzN2o1MmlGZGc3NEo1NS02a1E1WdIBhgFBVV95cUxNX2lPRWJCX0QxbzNUdVV5d0xuQ1hzTlhtYUhudGZoYzFER1BfOW5HVEloSmoydHFRU2FiTGpXbHZWWllBd1QyWjU4emFyOUFBSlMxbzhYMnRaVF9GTlBEZ3Bmd3cySEgzUnFVaGVIamlqYVpzMnJiZDZSVU95cDRjSHhRdVJTZw?oc=5",
-    "fonte": "InvestNews",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-10-01 18:54:58",
-    "chave": "9bbdb6aa41c683af9a97e1c977187dda4e579e4ceaab46691cfb7a86bc103686",
-    "titulo": "Criptomoedas: Essas duas regras do Banco Central passam a valer hoje; veja - Money Times",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTjRtYzhoVHc3SGpocElnZHNDWlRaYUhrel9xT3p6QlFJM24zaXdTTF9GaVdnaGhPZ1J6Q0h6S3l4UG0xZzhmblpuUXVJcmRiYkEzRjV5a3Q4M2lzM2drU1d3VGFoXzdZYmtkYkl6UTNpZzVlMC13NTlMdDJXdUxuY0RFc081aU9CVG1odWRDOG04dGNXb21oMFhiSW1qbzRKZVpnRzdvTGJvT0Jk?oc=5",
-    "fonte": "Money Times",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-10-01 18:54:58",
-    "chave": "b54300fbd5161da0bb729cbe088573752356bef4ebeb26b5898de697b6937c26",
-    "titulo": "Elon Musk assume projeto ligado ao Pentágono sobre 'futuro da guerra' e volta a ocupar função no governo dos EUA - O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMXZpTnA2U2hUZzU2RHlhQTd5NVZDSTl4SUxyNTdlMzZwUEhwNFhHaER0MHRyNi1qQURPQVlSQ3hLU1dLMFRwUHpQUnZiMEZ0VFRjNEF6T21xMWJFMlBhblJYbklHSlZPTlYxVy1yNDZoWkF0ZEdFN3JHdWtBdE9jS2FJMHdZdjZ3QThqSVVCbDk4UnVCMHlzNC1EOGFGb0prVjFqNHp4RV9nMmI1Tng1enBtbDAtMzFnbTkwNFdZaXVfVDBiR2IyUV9ibHNQVVdKaWZ2RXNIb2xvNTZQak5LTmJFZk1xZGk2V1YtdjJGNXZNVEV2cU1aWElB0gGIAkFVX3lxTE1NbURjaEh4MVhPeW5pLWd4RnVadWM3NVl3Um1OUHF5VmlCM1Zad1V4V0lGNktzZVlyNjBBOHF4cUxfQWpZRk9qcE9OSXhmOVRFZ0tUbF9oS21qOWZ4MjItQVhGVVc5dUEwazVZZVBQYmJISW9yWThuN1djSjA0UmotUFc5cktuV0pFQUZBbVkwNG14cGNRMzM1YjM0MEFob0RyWEVIMHEzRkFfZlhSdHFIcjlJM2NQb1Z4eU0zZDJ3Zk1SVFJNMWotckptVXljOGVsZGR4YWhmcDZoeW1rMnNGa0Z0NG9id3pXVUdud1pvWFNZRWExQjNLcmRvWEZlTzdNM1BhVlRsbw?oc=5",
-    "fonte": "O GLOBO",
-    "score": 10,
-    "tipo": "Risco / Atenção",
-    "ativos": [
-      "WRLD11",
-      "SPCX34"
-    ],
-    "classes": [
-      "Ativos Internacionais"
-    ]
-  },
-  {
-    "data_envio": "2026-10-01 18:54:58",
-    "chave": "53522283d8a34cecc65b204d14f98a96784a0ccebe1aa25e8b5a49313ada00f8",
-    "titulo": "Pix e TIPS: parceria entre Brasil e Europa abre caminho para pagamentos globais instantâneos - Banco Central do Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aSUJoTFdJaDN1VDdWZkU5enEyV0p1UXlmc3pXRUs0XzJrVmJ0a0MwU0VqaC1ZOUhrRGZyM1RETkIzTVpodGpyY1VIMzZKSGdoX3ZiZ0RjRjJ1dGQ5T0o1ZA?oc=5",
-    "fonte": "Banco Central do Brasil",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
     "data_envio": "2026-10-01 18:54:58",
     "chave": "bc58f0f298553f6024729a75c15bd6eea36b5fdcf69f866ec6527b4b2bfb9196",
     "titulo": "Pix por aproximação: Banco Central retira teto de R$ 500 e cliente define o próprio limite - G1",
@@ -17223,6 +17139,93 @@
     ],
     "classes": [
       "Ações Brasil",
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 21:44:12",
+    "chave": "dd005b9fbbbdd49c5d6305d36871a4a55363e0098bcc7f65818012b256d02b0a",
+    "titulo": "Reforma tributária: atualização pelo IPCA - Sinduscon-SP",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qZWZQdTFWSGc5TDRTWVpFYTg1MFlHM0dub2h4RWJDZmJkLWR4NXBkME9vZ1hkVTNxZDNGbEh6UDVHcFQ0ZHRuLTRsZ3c3eGtpYUlZRjBKNVB6WFZfcDM0U3Jrbk9WSHlhTkxUNjJjUGpsUl9iQWpN?oc=5",
+    "fonte": "Sinduscon-SP",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 21:44:12",
+    "chave": "5088564e1f0ad037d28fc52dcf5a748660da0719a80ee068c43250f429155a54",
+    "titulo": "Selic e IPCA no mesmo ETF: como funciona o CDIB11 - Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xMjUzYVZ3N0ZaZEdvUG5UbDRlbFRNNXJINGN4WkdTU05KNnJpVkpBM1pPQjYtbEdaRDlVMHVoc044cXlzUnhtRDRja1EweDJ4N2MtRG1oS2szTFUyMWZvb3dzaDVXandWYl94NTM3cDJtSi1NQi1sWDlSNVDSAYIBQVVfeXFMT2JMMVV0QTMxMXdydXlycGRxMWhDYWp1VWFYSnk4SHFpSVVubE1wWng5MC0tZzVNOWJIMFVJUXVJSTVta2lPWFRpSjd0WU5hN25CV200dWE4M2poSm94NXJPX3ZNM1N2M1g3c200Z0NfbGxZSHBnaGdwNFFwZTFkYWpUQQ?oc=5",
+    "fonte": "Suno - Investimentos Inteligentes",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 21:44:12",
+    "chave": "27604e71df37fa9a9b8bec8f71a35a55c09262a5e86eae2909b983f989e8330f",
+    "titulo": "Veja os melhores FIIs com a Selic a 15% - Nord Investimentos",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRllDYVZtNzJBaVRiVENvcWQzNTY2emQ4aFZCVjg5bVRjdXJyV0d2LUtMLUVGVUMxcm16anZjTWY2YlNqaEsxRDkyQXFITzA5UGlMVXhwOGV3eXRhdTJodXpueE0zVDIxUDFTZmZNMmctTkhFZmQ2bzh6dVdQVURCOGJB?oc=5",
+    "fonte": "Nord Investimentos",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 21:44:12",
+    "chave": "4f04cff1429d59cb1d1691e623101438735b76eadc6c9df4625dce7fea7bcae0",
+    "titulo": "BC divulga Fluxo cambial mensal e IBCR de outubro - Banco Central do Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxWkk3cVE4b2hGaERvLUtwQTlwV0xreXdSazg2WXBSbnoyd08wSlBDSnZlZGdnOGdKejMyak5UZnV5RUJXV1JsTEM4aUdxOWs2aXJ6VFh3MmFNb3F4?oc=5",
+    "fonte": "Banco Central do Brasil",
+    "score": 10,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 21:44:12",
+    "chave": "d00e38d8fc8e45405fc929586712af0e33ccabcb95c8f05c048ddf7646a6208e",
+    "titulo": "LC 179/2021 e a autonomia do Banco Central - Estratégia Concursos",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mREx0Umh5YzNxTXRmaTBFenNXbTlsNVBfUVRlcEZ6MDhyQkVrc19UeVBadmFxQTZOd1hhZDItZE1CMFlMYnBVLUFqWTBVWl9JSzI2VVdSa0UyM1BBZFZNUW9jSHFyTk4zTHk5MFNDdzZId1RkU1HSAXtBVV95cUxQMHlzYzkycXdaaUY1TjE1aW1ZelZVTmJhWG1Fb3pqZjBLejVRYm40T0xsYXJyMkFLUGVPTHNlT3lBZDBCaV9wdkR6TnZoV0syLTVxNnpmSjJWR1pxYWdkNDBKRXk1Y2JtRjV4bjdSVFZqeTNJRk5IMmR4Tlk?oc=5",
+    "fonte": "Estratégia Concursos",
+    "score": 10,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
       "Caixa / Reserva"
     ]
   }
