@@ -1,88 +1,5 @@
 [
   {
-    "data_envio": "2026-09-30 23:49:38",
-    "chave": "8216afd0ff6c34c6cdebaf7921f76a364474d0cb08cd06ee2e9f39b3c9309953",
-    "titulo": "S&P 500 recua, enquanto Nasdaq sobe após dados indicarem aumento moderado da inflação - Terra",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaWs3TnBCRnRBeUtMNlRleG0tNERvbkhfTS1OUG1Oc0VlWnhtclRuaEdlSlMwVWpnMWpmQnRlMlMtbEdOTmNCVUZrQWRIT2lJaEhSQ1VTaThMYzRnSGFZQVViUXl2YnpNVjNWZHVkeUlEai1KeFlQM29vYXJyeWpxRDFrR0U1LS1OcVExZC1lbXlzOFE5QVQ1bzdkWE5mS2NBRHdtTlZLX0tuZnNxZkdyaXU0eUg4MllZaTRMZ3otay1jYTA5OXlwY2dEbXRsQzR2SmowZ1BvUXoyTUFCS3lacnhyQy1OcTlCX3FLektDdExJYVpkTmc?oc=5",
-    "fonte": "Terra",
-    "score": 11,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-01 05:54:10",
-    "chave": "b70c027162e976c8d2354b6ad310233b6b8f47148b568cbb7f2c4889b79606b7",
-    "titulo": "Selic em queda: Quais ações investir - Genial Analisa",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYkhHWTdnelphYzd1QlRZZ0o1b2ZGMkdRZ3VZR1M2MmJSZ0NaaFNrVVZMeFFpekpiUUdiM2hfU1RXc2JCQ1pXZ0lnMThwSjJpZGg2Rklhcjl2Yks3UUJEMUFNQnBxUTZoMDEwSk9PQ0FuemZQRTJ1R3NFUEItNkZIUmlmWEhiWFpaVGVzLXNMMkRVcjlqN19RMEJXNFlVR3dyNzNGZQ?oc=5",
-    "fonte": "Genial Analisa",
-    "score": 15,
-    "tipo": "Oportunidade de estudo",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-10-01 05:54:10",
-    "chave": "019d996cd96fa72d17ad053609d5f703d53920c59d5cc528090dbd9674c48819",
-    "titulo": "Fed mantém juros: inflação desacelera e Wall Street sobe - ISTOÉ DINHEIRO",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdnlBZnRWRnRoOTBfU2dsTm5KRmxsMDdqMFJJX0Y5RDNaU2hzUmx5QnBGWXNiMjlLWXJrRy1NRW1DNGUwa1pBMW9PRFBDNDVDSXZrVkhscUpXdnZYRTdIYnp2bEtjbnZBUlFV?oc=5",
-    "fonte": "ISTOÉ DINHEIRO",
-    "score": 11,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-01 05:54:10",
-    "chave": "1d06acd5e5f86cd93f9403373c2893f322cf85fc58d99278761bf8a798cf327f",
-    "titulo": "Banco Central: contas públicas têm déficit de R$ 10 bilhões em agosto - Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeXhCTi0ybk5QNDJNYjAzWUc4ZUdpLVhhdmw0QXRmU3J5SnJKRzVUT0plcmh0alBublRDUGR4YmFfcDcyLUN4aW9BTm5TeDh0NEJqVktpMFhxRzc0cnYwcG5QNkdNem41VzVFeFpmak1HR2s1OFcxMmVpRVVreHUzSFdmVHZUcnFSS3NmZl9heGhZOHNFRHpDQlZSbUtMNDV3T2tuSDBKdDZ6VDJoZGhSVG5IVlgyZDdjVi1MVFJ3NmZQd21qWlF0cHdsRUxlQV91TnJjRHJ5aUZZMkhlakE?oc=5",
-    "fonte": "Agência Brasil",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-01 05:54:10",
-    "chave": "bdeb3715a0f14ae45ecc6d834b043f36a65b83e625da9efb1d3fb3e9f5b9f263",
-    "titulo": "Dívida bruta atinge 82,9% do PIB em agosto, diz Banco Central - Poder360",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlhSV2YxSERCVXh1ZHQ5eDljNkFBS2lHMV9wbnFCT1RiY0h5Vll1ckF5dXhQUzdMeEZQb2FYUmhVbktRTl95c21VWkdkSzNhY29XbUU3cnd2UUlZVkZBLXRZN0pVMnR6OTdhcTNRellWTWNtcGNJRzN3V0UyeWFia0hLd1pRX3FYaUo0b2pEMUpsdGh4OVBIcmVxbXZfRGpIUldRbA?oc=5",
-    "fonte": "Poder360",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
     "data_envio": "2026-10-01 05:54:10",
     "chave": "4b506a8b9626e0dcace668cd12a138f214805dfc8914b6d214c1db89d39e377c",
     "titulo": "Dívida bruta do governo chega a 82,9% do PIB em agosto, aponta Banco Central - Estadão",
@@ -17204,6 +17121,97 @@
       "CDB 100% CDI"
     ],
     "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 01:11:47",
+    "chave": "f4c5378f412b2d40b72c58b92984d2125ef1d860a315a05d60ca76e9820f488d",
+    "titulo": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado - InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
+    "fonte": "InfoMoney",
+    "score": 15,
+    "tipo": "Oportunidade de estudo",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 01:11:47",
+    "chave": "0fef1c5a443ac7d34f2b543171237b0845daf3b905c49770ef1cf0be95f767f8",
+    "titulo": "Fattorelli: Outra crise fabricada pelo Banco Central vem aí - Auditoria Cidadã da Dívida",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVctNWh5NTVLak1jS2RLakVRZTFKa2pic2JBWnZQRV9BSW9MRnZSdkt6dS1vZVplZG8zOVBzR201N2ZtTnVQZmllLXd2Zy1Ed19FVjB4akVlay1faWd4TW02alJfQTVzVzJydWRmcDdqYWZOcTBZb0xWUWZoMHc0U0dyNEJUcG1Dbk9vV3hadUFLT0hmWXh6Q2dPU1VkZkxi?oc=5",
+    "fonte": "Auditoria Cidadã da Dívida",
+    "score": 15,
+    "tipo": "Risco / Atenção",
+    "ativos": [
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 01:11:47",
+    "chave": "8c41fb3ef5dc4d1b009478051169a4ddc9bcc7882a9db91c159782cdeb227da8",
+    "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata - Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGlleWFYT1JtRkJrRjBXdk5aSmdVRWl5eWlOMy14VGw2QWFoWjh4V1FyREhveGZMQ2hQU01OOWh6T3VENFNVR054V1p4M1NET3VRNmlMZlBnUmhUZlRER1ZyLW9jT2RTY1BFOVJBbzZkZDRldE9NcDQxY18yOU5SOVNCenFiSlRpb2hseGNyMjRCRzRNZlJyS3pBYUdHT0g2LW5RZjRzczJJVzJwSUdVRDZKTXRFSGtZUTkta0prT3c1T3JXR0RtVkVXdWExSlJGY0EyeXhja1RfbXRGMmwtUUhTWQ?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "score": 15,
+    "tipo": "Risco / Atenção",
+    "ativos": [
+      "IBOB11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 01:11:47",
+    "chave": "4a9510e5fcba7897c5dbac1b48056f397b361a20b3ebbb0a194f7e993d53f940",
+    "titulo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar - Forbes Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0wwbmttTDdjOEM1NFphS1VmRkJDVkxGNHF0UXY1Z0ZrZUZ5X2RYVDI0ekhzVlZsNTRVR20tSXcxUjhsNE1yVVBsTHh4Zkg1dW1Wcy0xNWEzTTlDMVdZZjk4ZE5pSkFsUkhqNkRIMEZoclV5UFFTRUVldzZTeklQWm5lRVlfU21Ob3QzUnZrTnlYMnlkRlFQVlBCZWZ3WmJaMHM2TkQ0aFZGS0hYVEtwVWxYb0luX2R6LThZbWZEc2I?oc=5",
+    "fonte": "Forbes Brasil",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-16 01:11:47",
+    "chave": "bcd0389a9efc84b5c4ec69f2a108c00f307e49ba5cffa45e3b091fe762990455",
+    "titulo": "Dólar fecha a R$ 5,771, perto da estabilidade, após ata do Copom - Poder360",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelNWT2JvSm9PZHlyY05kUFJvVXNTZWlIOE83RE1rbEdweTR4UjhWaVpKRVBYTDBOcWVndkVzU0pXbkF1MXlnVkFPWUx2bVMxeGVTaHhqMTdUX2pBTmQyY0VySzU3Z3JpODFidHo0MHYwX2hnQy1OemJyLVZxV1FvUTF4SWs3V1luX000Qk9FMXNTbE1jNzY4aDBRVEtXQ0NOSTZNY3otNA?oc=5",
+    "fonte": "Poder360",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
       "Ações Brasil",
       "Caixa / Reserva"
     ]

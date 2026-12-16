@@ -1,11 +1,38 @@
 [
   {
-    "titulo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo - G1",
-    "resumo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo G1",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNb3Q4c3U1STI4TWw3M2JacDdDLXVTUHRTRGhBNFBDMkdmRVFrRmUtOGJYeXZST0JBcmtVY1VJQmE3UlFLVE4tU1BmS19BRTc0Mk5BNmxFNVdLNXJrVDMxaTJBV0k2TVJaWDdGV0hrN3RmWDEzS1A1SlFKYUpkYjdxZTBKMWdnUDVXdnVmV2JOWkxrUmRsTFhLbk5KUWVqMHJNUlhLRkZISE5XanNwSzZHbkpFeWtKVDgzdG4xX0taNk9sOUZLeVJiZ09PSklnbTY5M2V5UXhNVVVxOTZ4QWpVLW5YV2tBTjBqYUJJUFQ5YzlEZHE5ck41TjBXZzM1SVhVS2dCVWdxN2s1V0lEU19pMDlaMzlMamtyaXfSAagCQVVfeXFMT3F3WFZ5VU10SG1lOGlRSEs5bnZ6b3RCRFl4M3UtcHVfTFlJT1F3WEJHRXktSkxWTXlIMnNOVUxqbF9NOFVWZGVQV2FmMXRsSVBOZGlZSjNiaExWUUdxT043QWs0UVJTaG1qcF9rQ0FxM2hiU3U4N1FPaXpUT2x2V2QySUg1Wk80QmxaVWhHd1E1X3RiLWNFSzJXWkduQWlFSXpqOFNveGlveENLLTRXczZkUDB2Vk5xV3lmSGtIcVlTZllIREpLaVRiS2JIWHFvQ09xSXZBam5xN2JLN1NJcWZHNXluRGgtNTI2VTExbjdRaERRZVRUU1B2ZU9MdVFtTmpQR3lEbjN0Ym55TUhRbEhNU09XbzU3SzFlWWhoU0ZJN3daY1piWTg?oc=5",
-    "fonte": "G1",
+    "titulo": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado - InfoMoney",
+    "resumo": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
+    "fonte": "InfoMoney",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "f4c5378f412b2d40b72c58b92984d2125ef1d860a315a05d60ca76e9820f488d",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ],
+    "score": 15,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Oportunidade de estudo",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Fattorelli: Outra crise fabricada pelo Banco Central vem aí - Auditoria Cidadã da Dívida",
+    "resumo": "Fattorelli: Outra crise fabricada pelo Banco Central vem aí Auditoria Cidadã da Dívida",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVctNWh5NTVLak1jS2RLakVRZTFKa2pic2JBWnZQRV9BSW9MRnZSdkt6dS1vZVplZG8zOVBzR201N2ZtTnVQZmllLXd2Zy1Ed19FVjB4akVlay1faWd4TW02alJfQTVzVzJydWRmcDdqYWZOcTBZb0xWUWZoMHc0U0dyNEJUcG1Dbk9vV3hadUFLT0hmWXh6Q2dPU1VkZkxi?oc=5",
+    "fonte": "Auditoria Cidadã da Dívida",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "d5068b8d56deec7a0c21b7427c80ac33a459665048a711e01fc2ab50a5aa4725",
+    "chave": "0fef1c5a443ac7d34f2b543171237b0845daf3b905c49770ef1cf0be95f767f8",
     "ativos": [
       "KNCR11",
       "CDB 100% CDI"
@@ -14,10 +41,9 @@
       "Caixa / Reserva",
       "Real Estate / FIIs"
     ],
-    "score": 18,
+    "score": 15,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
       "tem linguagem de risco/queda/alerta",
       "envolve macroeconomia/juros/dólar",
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
@@ -26,88 +52,12 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "O dilema do Banco Central: entenda a estratégia com Selic - C6 Bank",
-    "resumo": "O dilema do Banco Central: entenda a estratégia com Selic C6 Bank",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZbE44VjJnVzFua19vaFlIN2phOUxWZGRwSUkwMUVsYkhiTTBYRm1VMzd2dW5IN0htb3VhRUo3WFd2bXYzMnRZUjhJVVZJV0hWcVJKSGpmLTE5SVdOc1J0OQ?oc=5",
-    "fonte": "C6 Bank",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "983faeb96591836b5bf6a338effd52a8bb0f9119eec8401aaa464950cf6b81f4",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "IPCA FICA EM 0,14% EM OUTUBRO - Portal CNA Brasil",
-    "resumo": "IPCA FICA EM 0,14% EM OUTUBRO Portal CNA Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85TGdhYmY3b2xlMHJ6eGJ4SlBjcTlvM1Y4SlhlZUtidjhsV25Qa3oybFB0X3JickZCdWp2ekJDTTNmdU5mSkVrR256UEMwTHlvbnBEOWFyaXlHVVZFdVZaTVRJSQ?oc=5",
-    "fonte": "Portal CNA Brasil",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "ec35253273f911a5fc670aa2d8ca450384182e9253309e111e174539d646290a",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Tempo real: Ibovespa cai 1% com tombo de Vale (VALE3) e NY no vermelho; dólar sobe e fecha a R$ 5,77 - Money Times",
-    "resumo": "Tempo real: Ibovespa cai 1% com tombo de Vale (VALE3) e NY no vermelho; dólar sobe e fecha a R$ 5,77 Money Times",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGYnp4cl9jNHZWUW13a0ZSRlNad3lVWDZ2MGZybXJiZEthekZ3Ym1mTkMtVElpbUVDeDYtX3VydlVjMkJsWWdsNEphbW1ZV0dwcUtjYzQwOVN0N3V3aVZLRGVhTFBhWHVtVVdNdg?oc=5",
-    "fonte": "Money Times",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "850f6787fce14b2fcd86c423fdb6fba19a9fe5acd805361e70056d1645f56e38",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ],
-    "score": 11,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida - Agência Brasil",
-    "resumo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmYyem1hUzJDWmQ3YnlWd0ZlTlItRDM0YmJTajdGc0JWeTh2Z0VGZFRsUTcza0hUZmpUQ2EyYy1Laks4OTUzeFIySFp5NG9oMlUyUFBMbk1FZGRjWE9DM0g2T0RVTUgzT2VNSjY4M2VfMXBrOU1lOHBDVDkwSDZkQ1pQTzVGUmx3aTl3MFdPV21zZlhFUXhxOFFob3lEX3hBSm9GVGZrTWNkS2NUOFUzMHBLaWg1SzB0WWtxbzhyTFc?oc=5",
-    "fonte": "Agência Brasil",
+    "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata - Folha de S.Paulo",
+    "resumo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGlleWFYT1JtRkJrRjBXdk5aSmdVRWl5eWlOMy14VGw2QWFoWjh4V1FyREhveGZMQ2hQU01OOWh6T3VENFNVR054V1p4M1NET3VRNmlMZlBnUmhUZlRER1ZyLW9jT2RTY1BFOVJBbzZkZDRldE9NcDQxY18yOU5SOVNCenFiSlRpb2hseGNyMjRCRzRNZlJyS3pBYUdHT0g2LW5RZjRzczJJVzJwSUdVRDZKTXRFSGtZUTkta0prT3c1T3JXR0RtVkVXdWExSlJGY0EyeXhja1RfbXRGMmwtUUhTWQ?oc=5",
+    "fonte": "Folha de S.Paulo",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "90f68f394b6e2ae2890b8702b6d64a1c49d0a72b144f294cfffc59eff07436ff",
+    "chave": "8c41fb3ef5dc4d1b009478051169a4ddc9bcc7882a9db91c159782cdeb227da8",
     "ativos": [
       "IBOB11",
       "CDB 100% CDI"
@@ -116,7 +66,60 @@
       "Ações Brasil",
       "Caixa / Reserva"
     ],
-    "score": 11,
+    "score": 15,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de risco/queda/alerta",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Risco / Atenção",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar - Forbes Brasil",
+    "resumo": "Dólar Tem Oscilações Limitadas ante o Real com Ata do Copom e Exterior no Radar Forbes Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0wwbmttTDdjOEM1NFphS1VmRkJDVkxGNHF0UXY1Z0ZrZUZ5X2RYVDI0ekhzVlZsNTRVR20tSXcxUjhsNE1yVVBsTHh4Zkg1dW1Wcy0xNWEzTTlDMVdZZjk4ZE5pSkFsUkhqNkRIMEZoclV5UFFTRUVldzZTeklQWm5lRVlfU21Ob3QzUnZrTnlYMnlkRlFQVlBCZWZ3WmJaMHM2TkQ0aFZGS0hYVEtwVWxYb0luX2R6LThZbWZEc2I?oc=5",
+    "fonte": "Forbes Brasil",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "4a9510e5fcba7897c5dbac1b48056f397b361a20b3ebbb0a194f7e993d53f940",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Dólar fecha a R$ 5,771, perto da estabilidade, após ata do Copom - Poder360",
+    "resumo": "Dólar fecha a R$ 5,771, perto da estabilidade, após ata do Copom Poder360",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelNWT2JvSm9PZHlyY05kUFJvVXNTZWlIOE83RE1rbEdweTR4UjhWaVpKRVBYTDBOcWVndkVzU0pXbkF1MXlnVkFPWUx2bVMxeGVTaHhqMTdUX2pBTmQyY0VySzU3Z3JpODFidHo0MHYwX2hnQy1OemJyLVZxV1FvUTF4SWs3V1luX000Qk9FMXNTbE1jNzY4aDBRVEtXQ0NOSTZNY3otNA?oc=5",
+    "fonte": "Poder360",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "bcd0389a9efc84b5c4ec69f2a108c00f307e49ba5cffa45e3b091fe762990455",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ],
+    "score": 12,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
