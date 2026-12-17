@@ -1,11 +1,11 @@
 [
   {
-    "titulo": "Reforma tributária: atualização pelo IPCA - Sinduscon-SP",
-    "resumo": "Reforma tributária: atualização pelo IPCA Sinduscon-SP",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qZWZQdTFWSGc5TDRTWVpFYTg1MFlHM0dub2h4RWJDZmJkLWR4NXBkME9vZ1hkVTNxZDNGbEh6UDVHcFQ0ZHRuLTRsZ3c3eGtpYUlZRjBKNVB6WFZfcDM0U3Jrbk9WSHlhTkxUNjJjUGpsUl9iQWpN?oc=5",
-    "fonte": "Sinduscon-SP",
+    "titulo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos - G1",
+    "resumo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos G1",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFNONjZWbzRSdDM1b18yWHFwR0hic2RGcWF5ZkNia045b2FyTjRHeERQTTc2Ry1jSE83T2U0dUhRM1hxRklzajlKMnRERXhzWk9jN1hITzkzdm82dC1LN3NlUy1uSEF3LW9hVklINHVXakZ5UWVqM3BNa2NhVmxIMHUwTQ?oc=5",
+    "fonte": "G1",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "dd005b9fbbbdd49c5d6305d36871a4a55363e0098bcc7f65818012b256d02b0a",
+    "chave": "02ef52351ecabff3a9b9e294e8eba76adb13f882aba83e275586fefb48731b17",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -16,74 +16,47 @@
       "Caixa / Reserva",
       "Real Estate / FIIs"
     ],
-    "score": 12,
+    "score": 16,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de risco/queda/alerta",
       "envolve macroeconomia/juros/dólar",
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Selic e IPCA no mesmo ETF: como funciona o CDIB11 - Suno - Investimentos Inteligentes",
-    "resumo": "Selic e IPCA no mesmo ETF: como funciona o CDIB11 Suno - Investimentos Inteligentes",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xMjUzYVZ3N0ZaZEdvUG5UbDRlbFRNNXJINGN4WkdTU05KNnJpVkpBM1pPQjYtbEdaRDlVMHVoc044cXlzUnhtRDRja1EweDJ4N2MtRG1oS2szTFUyMWZvb3dzaDVXandWYl94NTM3cDJtSi1NQi1sWDlSNVDSAYIBQVVfeXFMT2JMMVV0QTMxMXdydXlycGRxMWhDYWp1VWFYSnk4SHFpSVVubE1wWng5MC0tZzVNOWJIMFVJUXVJSTVta2lPWFRpSjd0WU5hN25CV200dWE4M2poSm94NXJPX3ZNM1N2M1g3c200Z0NfbGxZSHBnaGdwNFFwZTFkYWpUQQ?oc=5",
-    "fonte": "Suno - Investimentos Inteligentes",
+    "titulo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76 - Exame",
+    "resumo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76 Exame",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb01ndTBNMm9VSjN1bFVPR05OWlRlMXJvWUVDQWRoQmdKX3ZmcWJYR1ZURGhKMDEzZjFYWV9yQ3JnbzJVc3Zsc3o2Q244aDViY0RFZHhzQm9lTkhuX2ZuZmdTR3BHZ1BHNjZN?oc=5",
+    "fonte": "Exame",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "5088564e1f0ad037d28fc52dcf5a748660da0719a80ee068c43250f429155a54",
+    "chave": "6688eaf40891de45954536b12c23aff4bc864323b64ad4e2c9a182c320c1bb57",
     "ativos": [
       "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
+      "WRLD11"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Ativos Internacionais",
+      "Ações Brasil"
     ],
-    "score": 12,
+    "score": 11,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Veja os melhores FIIs com a Selic a 15% - Nord Investimentos",
-    "resumo": "Veja os melhores FIIs com a Selic a 15% Nord Investimentos",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRllDYVZtNzJBaVRiVENvcWQzNTY2emQ4aFZCVjg5bVRjdXJyV0d2LUtMLUVGVUMxcm16anZjTWY2YlNqaEsxRDkyQXFITzA5UGlMVXhwOGV3eXRhdTJodXpueE0zVDIxUDFTZmZNMmctTkhFZmQ2bzh6dVdQVURCOGJB?oc=5",
-    "fonte": "Nord Investimentos",
-    "consulta": "FIIs oportunidade compra desconto vacância dividendos Selic",
-    "chave": "27604e71df37fa9a9b8bec8f71a35a55c09262a5e86eae2909b983f989e8330f",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "BC divulga Fluxo cambial mensal e IBCR de outubro - Banco Central do Brasil",
-    "resumo": "BC divulga Fluxo cambial mensal e IBCR de outubro Banco Central do Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxWkk3cVE4b2hGaERvLUtwQTlwV0xreXdSazg2WXBSbnoyd08wSlBDSnZlZGdnOGdKejMyak5UZnV5RUJXV1JsTEM4aUdxOWs2aXJ6VFh3MmFNb3F4?oc=5",
-    "fonte": "Banco Central do Brasil",
+    "titulo": "Banco Central da Suécia mantém juro em 2% ao ano e sinaliza alta em 2027 - Valor Econômico",
+    "resumo": "Banco Central da Suécia mantém juro em 2% ao ano e sinaliza alta em 2027 Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHlkQnpMeWRkREI2cFlya0JaVDBTT1VPWG1qZGxHMlljck15Z1FwLWJ3XzFkSkRraFFTQlZRWkhZMGR3TWtPNXh5ZlJBQ0cxb0VUT1pHTXU1bmlFWWoyRUpzSDJJR0RnTzNvVWdieGFxM0dXSlhyUUp6eGtMbEU4d3dnS2I1VFZsQnRMQUxJY1VFTllHS1NLanBubnZ1SDhXenpzZzd2Znh2emVoeWVRRHFaeXktUU80bTExbTUwLXZXZE9kaHA0bk5za1QyanhuYUllNE5aZVEzS1JidTF30gHuAUFVX3lxTFBad2ZXWE9OU0I2R19IbHVfNXA2S2RWMnFkOWFWWGdVZXhYTUdfMl95YkhlamZaQVo0enoza1FJeFB6anhuU2Q3TTVRaU9Tc1B6cloybGRtN1N3Y0dGOW1qZG5wcENJWmVhRHRhRnBlaVNlVDQ5SjM3dU5INEl0T1QtaExWakVJYzFtX01nM3lpNjA2SVIyUEFxQlhtQTJYS3c1OEpBNWhUT3ZiQXVObkxOZ3MzbmJNUWxwQ1luNG5CelprMXZVTS1LWEgyWm92UWJ4Y0lVVUZtZ29tbkw3X2ppU2RzSU0ta21VQXZXOVE?oc=5",
+    "fonte": "Valor Econômico",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "4f04cff1429d59cb1d1691e623101438735b76eadc6c9df4625dce7fea7bcae0",
+    "chave": "0d2112e29f756e041d023e47a7a94f23be7b471c0be343920e57f01f67e1999c",
     "ativos": [
       "CDB 100% CDI"
     ],
@@ -100,12 +73,34 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "LC 179/2021 e a autonomia do Banco Central - Estratégia Concursos",
-    "resumo": "LC 179/2021 e a autonomia do Banco Central Estratégia Concursos",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mREx0Umh5YzNxTXRmaTBFenNXbTlsNVBfUVRlcEZ6MDhyQkVrc19UeVBadmFxQTZOd1hhZDItZE1CMFlMYnBVLUFqWTBVWl9JSzI2VVdSa0UyM1BBZFZNUW9jSHFyTk4zTHk5MFNDdzZId1RkU1HSAXtBVV95cUxQMHlzYzkycXdaaUY1TjE1aW1ZelZVTmJhWG1Fb3pqZjBLejVRYm40T0xsYXJyMkFLUGVPTHNlT3lBZDBCaV9wdkR6TnZoV0syLTVxNnpmSjJWR1pxYWdkNDBKRXk1Y2JtRjV4bjdSVFZqeTNJRk5IMmR4Tlk?oc=5",
-    "fonte": "Estratégia Concursos",
+    "titulo": "Só Anatel e Banco Central priorizam cibersegurança, avalia especialista - TeleSíntese",
+    "resumo": "Só Anatel e Banco Central priorizam cibersegurança, avalia especialista TeleSíntese",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFYwRkNnMzR6ZTRiYkdpT1ZJeW9oblRWcU53TElDSFpXcEp5MzhYUUdMMHk2TzJZLTRmWHJuckZuR2M4SW11M3AzOXpiRmQ5dDNTS0ZMY2Q2X0x6X1lSV3NPSUtWSWpmWldGb2NUbmwtc1Y4WXZhRC1mYVR5ZThIdTFoUkFsSnFHWkR5X2NnWjEyZDBFYnQxcnVGaDRiQWc?oc=5",
+    "fonte": "TeleSíntese",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "d00e38d8fc8e45405fc929586712af0e33ccabcb95c8f05c048ddf7646a6208e",
+    "chave": "b968232163af1e27f9c88d2c46a40190f35130a67533c509e85796733c69778d",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central informa incidente de segurança envolvendo dados de Pix - CNN Brasil",
+    "resumo": "Banco Central informa incidente de segurança envolvendo dados de Pix CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYUdQc1BsY0hkU19OT2hjVUZyMnR4b1Z5ZkNjck5lWkJHVF9lSW5JOEJKV2ctX19pVUJmcVB4cUpPNkhwamd2dFdqTW5oTkdUQzhRV2ViX2tkWUxZMjdlZUxaWk5IWlU2bnh2TUZoa0d3anFON2tEOVpKVjBNVHJFTXp5Q0ZiMkpmdFlUeDZwRnV3RGVrcllYRGJUMmJmZEx0NWg3aTVlMnFRN0ZRV0xCMEVyZlk5aUo5UFdSZjBBb0Q2WTF5bVE?oc=5",
+    "fonte": "CNN Brasil",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "4fee01411b29546810bde14b9c1c26698910934375072770ef36508f896be556",
     "ativos": [
       "CDB 100% CDI"
     ],
