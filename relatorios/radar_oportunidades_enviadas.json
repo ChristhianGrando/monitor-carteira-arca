@@ -1,84 +1,5 @@
 [
   {
-    "data_envio": "2026-10-02 15:49:20",
-    "chave": "92e7beeee5e0939154cd1764df68beda929adff31d1428e9292f005b5c77b4ae",
-    "titulo": "Renda fixa com IPCA + 7,95%: analistas apontam opções para investir em outubro - suno.com.br",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iS1U0Y2Z2SjEtNWJRR2xWajJveTNKTEc2T0h0ZGlsVWY1eG1oOGk1TUNrMDNXN1BPVk5QbTZVMHRITEVUZ0NBbV9nOUtEYkxLcGx0eWdlT2p3V0lEOFpQY2lvVndvRlRVcFB1WS1qYTluMmhONGhqakpLWW1BdkXSAYQBQVVfeXFMTmtLQ1F4alhPcmtEVjZValQ0ZzNFQnpoUnZNVUw5S1Y5X0tYaHhEbnlNUzFiWmh0d2V1UzVyYURPbmtpNHc1NDJvZWJOM2hMR0dFdUhjZEhJMm9uVVcwc3lLaHZUbkZQRzFwMnFvUC02Q0FiVEtuaUxQWExVM0ZPcW1MenBM?oc=5",
-    "fonte": "suno.com.br",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-10-02 15:49:20",
-    "chave": "66fdfed572e53d8eb6b56fcbd4bd7597875c399c03aaad99ef2cfdd9878db217",
-    "titulo": "Carteira do BTG tem 10 ações para atravessar as eleições e risco de queda de 10% no Ibovespa - Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVU1uNlM5MnlfWEhfMlphQXVoeUp1MTZvQTdNZlRkbk9sV2RKM1FXU2ZCbW0zUE9mQ3lwcGNUSVBlUzQyc0ZNSGRCM0pSVF90cGR4RlhJNFkzSHQzZ1l0aHdiOVZUNW9jX1VCOWVDVzU1RUU3TlF1OGdrb2JNZ1JGUmlMdllGNnRPOFBibzZoazVRb0N2aENjb0lmdEdwcXY3NnlqVjd1a3c5eGJUQnBaa0FON0N0VDhpYVFIYmNEWGNYYW5KLWRWNExhRUIxajJBaG9lMFJxcVZkZUpHYjNSeDBfUkbSAeoBQVVfeXFMT0hTZUNqSW1ibXVvNm1LU2JhYTkzOERYcWJSRkJrZ29VRHJSU19XUk1xaEd3MmNLei1ydVhqaElHMFJKZ1o0SkhhZkxrbXNkRVFEb2lvTGhHOGpTeS1ZLVdHTi11ZGZuZlc3dkl1eW5nTGswZV94NDZGOWM2MHc5dUpMLTdmb3lET1VFV0ptc2hSVFZwQmMybTVmeFpRRWJTa0lJYnBXRWZockJ3TDBwN3VfdjU0T2J2VHVCM210aDZVZHB2Y3VVdHY2aDNVVWpYWU1mZXkzTTlpNlJPb21WMTFycnFSRHFoc0ZR?oc=5",
-    "fonte": "Estadão",
-    "score": 12,
-    "tipo": "Risco / Atenção",
-    "ativos": [
-      "IBOB11"
-    ],
-    "classes": [
-      "Ações Brasil"
-    ]
-  },
-  {
-    "data_envio": "2026-10-02 15:49:20",
-    "chave": "21cd1fac7f2d19eb594716fe4ee8f2fad66697a999a8c6f5a92d5dd33e2629e2",
-    "titulo": "“Poder do Congresso” cresce com vagas em aberto no STF e Banco Central - ISTOÉ DINHEIRO",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT3B3aHE4R1llNmtGR3VIZEhVRnZFVTFpZ1ZBMkhYbUMxc3d3Y0J6OFU0aGtzYVBGNHRSUElwUjZPMGxvRXg3ZUFRNmVYbnJkNXB3dHkwM1RlWXVJTDJLSnhoalhEeUhpWUsySEN0RUVTY3VGckZUQkp6dXVhRDJ2UQ?oc=5",
-    "fonte": "ISTOÉ DINHEIRO",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-02 15:49:20",
-    "chave": "e03e8da85715f0417c6a0805804b237926c669e4c4ee19482ce16291a9b08e7d",
-    "titulo": "Notícia Vagas em aberto no STF, Banco Central e autarquias aumentam importância da eleição para o Congresso - Kinvo",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWNLVTdQM0VDSEJRbHlDUlljcGpzTVJDT2JfVUN5RVBLMlVJNjYzVUx6X2VUY1ZocnpSOFVmM1lRRG5lSmFneDZLYm9RTW1oM3NfY0pNVEIwd2RLU2ZORGEzNHV3S1M3elFaeDRVX3hLZlUtcXFfcndXZXp2MHM1d0tmYmJCVXBzeFd2S3FWMGdDZkF5MWQzUkE5MzQzUEZGczUzOW81ajVqM1EzaHl1bjJ6U01TeENlNkhNdkZCNmVQSXAtcXc?oc=5",
-    "fonte": "Kinvo",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-02 20:45:06",
-    "chave": "7415ce1ff88d56c3c5fd0a54314417a782b615a532cac3414664620d5fa218f8",
-    "titulo": "Banco Central retira limite diário de 500 reais para Pix por aproximação. - REDE BRASIL DE TELEVISÃO",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOajZCNHptSlRNQVM1UjEzb0w4SHFnTFo0Rnk0akJRanY4eVNVdjFVUmNRTUdOTTBZeVh6My1NZTd0Wk4tNXpoM0wxN3kxaFRUVFZ0WTI2bThoRDNtUm5BMEdRNURLY0V0dmpJOHQtYVlGaElCZkZCMEhzVE03RWQwRXlKcVkzcTZmWnlsTmplM3lVVUlpb1FIdGQ1QU1zcU5UajZhNzBkMS1odw?oc=5",
-    "fonte": "REDE BRASIL DE TELEVISÃO",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
     "data_envio": "2026-10-02 20:45:06",
     "chave": "41a3ee1bc774143e4e5bf10e61a4586a6d05c94d456b3d42c0d19ab887e512fa",
     "titulo": "LULA DIZ DISCUTIR COM BANCO CENTRAL LIMITE DE UM CARTÃO DE CRÉDITO POR PESSOA - - Bahia Economica",
@@ -17239,6 +17160,85 @@
     "classes": [
       "Ativos Internacionais",
       "Ações Brasil"
+    ]
+  },
+  {
+    "data_envio": "2026-12-17 21:13:15",
+    "chave": "b9b20081d10287e98acd67fcdaa757ca5c96cb1d5e90ed3561b9ed872e77637a",
+    "titulo": "Banco Central não descarta 'risco de recessão' na economia - G1",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRU13OEdCdmg1cXA3VWtBZnNzcXBhVXFSeHZXSlRodFJQZVFqa1d2a1JaTEh4Zjd3UVYtdE14WS1hV2U4cUpwaWtjalFqWFRRQWxlaTJJWWRGR2dQV3psOFp5M2trTW8xMG9HbmN0cmRjVHVsZF9tblhXTXgyZzAtRUNnbVFqLTVfaXQ2ak1JT3NJZm1iTzJ5OUg1dVNpTU91OXpra2Zpamh4OXk1eDVGctIBvwFBVV95cUxORlNmZGQ3U1Jta25aT2hvcmlpTFJWUkxQb0dhWXhKRGdBSWktOXhIeV9DTkZuVkhObWpwRjhhaDdJbmVJVm9QZTFYd0lwbG0wWmMxMW1UM2pXMm9KVG1PVFFVeDU0cmZuTEdfc2ZEaWNIU1ZpZXB6NEF3YXIwUEkzYlNDS29NUURpT3FwRWxPdzRIQllQYUZsSWgycHN2Y1NJUkU2VWJvWjFKTEhxaVpBTDdiSmR0RmZ6amo0UU5pYw?oc=5",
+    "fonte": "G1",
+    "score": 14,
+    "tipo": "Risco / Atenção",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-17 21:13:15",
+    "chave": "d7aaa53263045c8cd0547ad04de15bf8b6f7bad2c4ffca8ca4fcab3015692983",
+    "titulo": "Banco Central vê risco em projeto que protege contas de políticos - SBT News",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnVOZHNNQkxuVGRCb3BfOUpZb1ZscEwtdHJlR3JDUkZTWHZ1Q0N6RzkwakFmNEFYekJKTW5jTFI5aDBISlNSVVpZN0F0em5MZG9faGRvTkI5VE81TkQ5LXdxZFpqbXB6VC1xNERSZ0FvNmlHbU1lTVVBY1dHb01GaGlMTW5CZ01ZRkREZ19EeTZSOTJhVGdyR295dnZHOWc0UzJoc0JRT09qTHBGMXc?oc=5",
+    "fonte": "SBT News",
+    "score": 14,
+    "tipo": "Risco / Atenção",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-17 21:13:15",
+    "chave": "d2e852dc622ee9931e4af27e5256f6968525214f2208462c15b1f568ebac8e99",
+    "titulo": "Especial | Mudanças no cálculo do IPCA - www.stonex.com",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUwxaVJxMEJ4akVfNXRGc01FajAyVFFVb3VfdE53OUpZQWVaYzAzeU92OFZQNDh4MndlbTFQWC1iRUdTYURHMHFXbXZsejlrUlJBQTMzVTQ5MFhHalBEdnhhNHBIcUxsNGpGQzZOY2VRR1lxTWo1SDJEcm9fdENCWQ?oc=5",
+    "fonte": "www.stonex.com",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-17 21:13:15",
+    "chave": "25d788e2f6665f936ab77703b7578219197fbcf276a3ee36a98c2af20bd66d43",
+    "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A. - Banco Central do Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xc1pDV21nd0xRNVNXaENGc2V0YjhkR3IzVHNETXkyVFU1a0hfdlhJcjNmSm9QeEhSUzlVSGVHWnVwUmpVMHh1Uy1wYnhvZXJOMUV0Um9TZ0FNMUFj?oc=5",
+    "fonte": "Banco Central do Brasil",
+    "score": 10,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-17 21:13:15",
+    "chave": "57d9eefe25f38b512858b9c7f5474c66b3c63d4149e5e07a3e52eed0c6b94881",
+    "titulo": "Banco Central reduz pela metade previsão do PIB para 2027 - Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWmY1c0lDaVNwVW1RMEc2SUNXYVVCRWFHOXNNSjgyejJyZ1VEVi1CcnVmRHlWRmlic0FDaVhTTl9pbFUtaERzcjdRbVAyNi16UHJUeklFR0EyNGdwWlFLU1JQVmpLLVdyc3VXSzlTTWR2aHF6ZTR2ZlNGMGJWdDZCRS1JcDNRQU13REFHdS1QMDRBY2hSeTg4Y1VaTUxjeEJKVXp6UEJrMklqWC1KZFdLYUNNRTZ0bUpEWm9xM01SM3RuY2tBN2M2SWh1UzBHcjEx?oc=5",
+    "fonte": "Agência Brasil",
+    "score": 10,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
     ]
   }
 ]
