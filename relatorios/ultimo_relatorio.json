@@ -1,1 +1,189 @@
-[]
+[
+  {
+    "titulo": "NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro \"refém\" da Selic - NeoFeed",
+    "resumo": "NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro \"refém\" da Selic NeoFeed",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWd3ZXdtdGhTeGx4UkhvU2prdmxRUjZxanY5MGpJSy0yUm9sWFZ3UjlVVU9pVDZBcTJtYlNHd28zck5FYTZidXVveEM0N3pGTjBGN1FJMEZRQS1zN1o0WlZsWXVfQjQ4a0RkRERWWmxjNFJzaHJucEdxYTczQ0NjOUZ3ZnQ1LUdVUzdwTGJyeHp4QkZlYjAwZVlDdUlpaFJoamNpZ1BSdDZBSF92RGY1bmVPc0pKUkRMTUtkbkxNdnFOZjloTGRVQTZnNDBMRE54RXBXcDhlRll5X3c3?oc=5",
+    "fonte": "NeoFeed",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "Reforma tributária: atualização pelo IPCA - Sinduscon-SP",
+    "resumo": "Reforma tributária: atualização pelo IPCA Sinduscon-SP",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qZWZQdTFWSGc5TDRTWVpFYTg1MFlHM0dub2h4RWJDZmJkLWR4NXBkME9vZ1hkVTNxZDNGbEh6UDVHcFQ0ZHRuLTRsZ3c3eGtpYUlZRjBKNVB6WFZfcDM0U3Jrbk9WSHlhTkxUNjJjUGpsUl9iQWpN?oc=5",
+    "fonte": "Sinduscon-SP",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "Dólar fecha a R$ 5,77 e Ibovespa sobe 0,70% nesta quarta-feira - Agrolink",
+    "resumo": "Dólar fecha a R$ 5,77 e Ibovespa sobe 0,70% nesta quarta-feira Agrolink",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmUzdDlwdExvN1JWSVJMSDV0Uzl0Q3dfRFlwWjBWdzdfR3NPbGp2VmYwZzFTNE1namVyaEptaW5UTi16VnJMaHlqbFZXTDFvSHhZeGt1bm4zbHljTk82LXJaVmsyR2VzT1NyOE4wTGZTOEdRSVN1RDdlSC1LWVdocEhoT0tBNmltMjRzVnNvMHlWYXEzTEVUYnhHT19GcWw3eUduakFfMFFYQk1pbjIzcg?oc=5",
+    "fonte": "Agrolink",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
+  },
+  {
+    "titulo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76 - Exame",
+    "resumo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76 Exame",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb01ndTBNMm9VSjN1bFVPR05OWlRlMXJvWUVDQWRoQmdKX3ZmcWJYR1ZURGhKMDEzZjFYWV9yQ3JnbzJVc3Zsc3o2Q244aDViY0RFZHhzQm9lTkhuX2ZuZmdTR3BHZ1BHNjZN?oc=5",
+    "fonte": "Exame",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
+  },
+  {
+    "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas - Agência Brasil",
+    "resumo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTVwR3ZlbWhsV0VQMmc2WlMyMEtITzdfVmNqT0J1RUNRUS0xd1RGS2VuSnI1aVc5VHhvUW9aUEdIclBRNTFwNTFDR1Z0bGxtYXRsdzdsWkQ0NTVsZGRTZDlaeC0yd25ublJCd0NyNFpzVGJwSFR6RlZYTE5kelZ6bVBzWTdHTFlXSl9SQmZDbGlDOVZnTGExc0ZBZU9jc0JibC0tZGdncXlaREFHLVN1Q1V6alE?oc=5",
+    "fonte": "Agência Brasil",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV"
+  },
+  {
+    "titulo": "Ibovespa interrompe sequência de 4 quedas e tem 2ª alta do mês: o que explica? - InfoMoney",
+    "resumo": "Ibovespa interrompe sequência de 4 quedas e tem 2ª alta do mês: o que explica? InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjI5U0ZZTmh3dEM4Nk5fcGYxMEQyempubGdwbzVxVDd2ajhzcWtKa3hvZ3djaXBoeDFCQkd6T2Z4MXNSZjNYYURJZkZDdExwUjNZQS1OT3BFZW1rRkt3eWVZN2Z1aUkzSmxiNG9jOS1zcVdMcHJ6YzZuZWJGbkowY3pfM1Q4RGRoZGRoY3ZiZ1gyR28wR2lUMG9WXzV2R2IxOHNCNnN1YTFfcmtBQjRuSEQ0VVdZZ9IBuwFBVV95cUxNWk01UUdNTGN4eVkwUlkxQl9Tbk9xTWxabmc2RWFjRUN0WUkwX3VseUlHak56c3FMc0ZEdFRDanRyX1FSNUpMdzY0SUtaRi15ZE1yYURpdFVyb2RIdjF4TC1GSnVXWkQ3RV9Dc0VqUFluTHgxMGMxN2RYaE1fMWw2TXV1cy0yNDlXWUp0UjJHdUpCZ3RDYnZudU9oZDBqZkZNSzZ4TEZpMm5vaGdVNjlzbFRock5KWXoyWV80?oc=5",
+    "fonte": "InfoMoney",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV"
+  },
+  {
+    "titulo": "Ibovespa fecha em alta com trégua apoiada por bancos - UOL Economia",
+    "resumo": "Ibovespa fecha em alta com trégua apoiada por bancos UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUFQdFZXLXVCUWZFdGc4aHcyWnViX2U4VmVrd2RfZmVLOGhFSzJLRno0azUtMUFlZVprTGo1T3VGYi1fanpWa0N0YjVNRkxxOUxDRUZTbzJRRXF2UWlvdmVVZ0l5a0IyTF9ySmJHaUlYTkhvalVWZjVRSThXWHAtN19uQmFtd0NOY1JwYXg1Z25uLVlTV3c3M2ZmRFY2S2RkRWwzWEZSVE90cjg0NFc4WVlB?oc=5",
+    "fonte": "UOL Economia",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV"
+  },
+  {
+    "titulo": "Ibovespa enfim reage, CSN (CSNA3) dispara 5% e Americanas (AMER3) salta 12% - Suno - Investimentos Inteligentes",
+    "resumo": "Ibovespa enfim reage, CSN (CSNA3) dispara 5% e Americanas (AMER3) salta 12% Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JQWJrT1U3QU54SXp6NXNxOGpqUkNkQUMzckNHLVEtS1RiUktiQ1FGUUFDbmkzX1l0cUtkd1JqQmo4QXg1dnBNdldDRU51N1FQSUdZc0V5X2NnWFN3SHJrTWlTTGI1N0JZWU1OUjZhdS1pMFYyd05KRkFaONIBgAFBVV95cUxPTGw3T3g2UDhHYVZpa3lxTjJMc25GMkxORndtVTBBSDViMFVQSlpmcUQyVVljU2J0eThDNEJyMjRVNUZDdjRiV0xGNXo2eFlPVTVmQU01TmdkU1VBdDlZbXZ5TUd4MGdnbUlpcmZMRk90eDkyS3NDLWRrXzlmMzIzbA?oc=5",
+    "fonte": "Suno - Investimentos Inteligentes",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV"
+  },
+  {
+    "titulo": "Opinião - Mensageiro Sideral: SpaceX quer lançar Starship 10 mil vezes ao ano em 2030 - Folha de S.Paulo",
+    "resumo": "Opinião - Mensageiro Sideral: SpaceX quer lançar Starship 10 mil vezes ao ano em 2030 Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1docGZ0dXhDZVdld0dZUTlsSUd4TnJGNnZ5SnN1NmNoOTlXdjE2a2p5Q3UtRDhreG42amQ4QmhHangwSThDVmhnQUZQRmYwbjVLSm1LdlNXVzFyZ1lWcHF5TGw1Y2s1bkk2UVpSQnIzTVh2b1hiNDlNQ2dBekR0eldHdFBCNGZTT2pmdzE2SGNpQ3BGMFY4TzNfYTZnOWVVS01Wb19hWVhCZTBGYUZMYTgzSkhyU2tGSmtPeFBHZlp6dw?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "afetados": [
+      "SPCX34"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
+  },
+  {
+    "titulo": "Hamilton é chamado de 'hipócrita' por Elon Musk e rebate; entenda a troca de farpas - Exame",
+    "resumo": "Hamilton é chamado de 'hipócrita' por Elon Musk e rebate; entenda a troca de farpas Exame",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjdSYlpxaWwyQ1BvYTVNWGdRMEVjbGZlaWQzWmhOYzYwS1JVU3JQZmdEelVtQTZMUnR4TjBVaEMzUkNfUFpKOS1FSDF2YkZUSHBacVVjeDFfUGxDYjNyaVo0ODRBS1lHbDFWcHhQYXFQVjlCRlBGakZMcDJJY1M1ZmhKRjV3WjBnZU9GSWpnRmVray1YMGtGUlpDR0J0YldXS2NyQ1pNYUZJaUE?oc=5",
+    "fonte": "Exame",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "afetados": [
+      "SPCX34",
+      "KNCR11"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional; pode afetar FII de papel, CDI, CRIs ou inadimplência"
+  },
+  {
+    "titulo": "SpaceX já fala em lançar Starship várias vezes por semana. E garante que poderia chegar a 10.000 decolagens por ano sem afetar os aviões - Terra",
+    "resumo": "SpaceX já fala em lançar Starship várias vezes por semana. E garante que poderia chegar a 10.000 decolagens por ano sem afetar os aviões Terra",
+    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNOGJUV3BvRUhfVjVKQ0ZGX2JMQi01bkVaQTRFOGdBOTVOZW8tVXFMLV92T2RSVG1haV9wM3FtS2NSb1dlRUY3U1Z1TWRrUlRDd1QtdVFSZVhDZkpWdElleUxuTGFKZzhleU85a0JaOXdrMDZZeHR3Tm80XzN0LUtkY2N0bHBXOHdWNzVkSFhtTnRwaVpNY2J3bFg5by1RdE9GeTlNSkpYMjU3QVp2aW9qTkVIRGVuQUQ3QXVhNm5qeW84S3h1RktaYmRsZDljSXlDS3JjeGpFTDZYWkRIWXBVLTlPOWR4V2ViSUFickcyTW9GYVJjOHQzWkRNaHU2bGNSZzRnSGs3Y1lGVWlWTjVma0tvSFdvQjBRaFZ6Q2pfVV9UcjBHeVhTcnBoTmtqNFRaaXYwOQ?oc=5",
+    "fonte": "Terra",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "afetados": [
+      "SPCX34"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
+  },
+  {
+    "titulo": "Musk quer lotear órbita terrestre com datacenters no espaço - Gazeta do Povo",
+    "resumo": "Musk quer lotear órbita terrestre com datacenters no espaço Gazeta do Povo",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZm9iYXlrNUpLWkg0MU1NWF9PNzVWQlMwd1Q2MUF0NGg4TXB3cDdPWGE4T3pMSU1YMFJnQUY2MEdfbVJpY0hsVVp2Ymo0REZRRlNvdHF3ZW9ITmY2allmd3dhS2pGTjhrbFBLeVIwd0lhTHh5VTRoVERTeDVPQ1h6T1BreGo5N3pWY0poT0hMNExFbGUwWE9Da05VUnFPU2NvcFlfTUE5VFdWV3p2SlVGVlpjV05TR0hYYVgwS1RR?oc=5",
+    "fonte": "Gazeta do Povo",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "afetados": [
+      "SPCX34"
+    ],
+    "impacto": "Baixo",
+    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
+  },
+  {
+    "titulo": "Data center de Elon Musk produz nuvem de poluição que pode ser detectada do espaço - O GLOBO",
+    "resumo": "Data center de Elon Musk produz nuvem de poluição que pode ser detectada do espaço O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSzVrQWl6ZndVay1UaXNJOVRqNEFRMWM2eFZSeVlvZGdTaWZjY1dhSXJXVFA4blpLUDk1dTZ6eVZQQVJYekM1VFJHdHJra0xwZXlXVjV6dzZjb2ROSnJROU13VHZqZTNiRFVXYS0yaDRXcXpaV20wT0w2YTFycDQtMWNGMVZCZHpkZzdCcFRrU1JBUW83T1BEMDBORGdkTFJycm43NlNCV2dlRU02VEw0bG5OWTUzTW45YnJQc3ZnN3RMNlZjbTNCQXNmQ1RQUjFycVBLLXVaMlg1MVBJM1Qzc3p0SU1fNTDSAfYBQVVfeXFMTXpxRUsxeXJscjE1YTgyVnhlRmpUMXliRzlpbzhhTVBmUER1Y3lZYWJsSFFGMWdnSzYzTmpIMVpGRUVJMloxSUtDa0lRTHBJbGR3RGRnUF91S3pxekZmcmI4ZllCNFBIbTBwbHIwOTNWcDV1cjNEM09lNUR0SkppRWlpTndjV1l5UV90SnF3UTFibkFIWnl6N0dHVF9ZZk1pLWF5T2ZqcmxWV29UQVBDaWJSTmNaWU42NFp4SnVFRG5GRWQtYU5KRXRXZTdmVDM2UW9sRTAxOWNiZEYzZklvLXFwVjlNZWNQLWV0Q0FEbHdUUzRvb0dB?oc=5",
+    "fonte": "O GLOBO",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "afetados": [
+      "SPCX34"
+    ],
+    "impacto": "Baixo",
+    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
+  },
+  {
+    "titulo": "Satélites da SpaceX, de Musk, ameaçam o céu - Monitor Mercantil",
+    "resumo": "Satélites da SpaceX, de Musk, ameaçam o céu Monitor Mercantil",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Kb29aTW5Da0wtMjNWSHZ2dVNyckVnVjlDejloRXp0NThzdVNBanY0VnZUNWw0T1lyYWFvOVFCVFZuOHNjNU82RDhpY2RCVVhvQUR3Nk9ST2xrZlZtWHpmS2xRbm5kT05WbHlUS3lPR1MtaFFxSUk0V29UZ0N2UWs?oc=5",
+    "fonte": "Monitor Mercantil",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "afetados": [
+      "SPCX34"
+    ],
+    "impacto": "Baixo",
+    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
+  },
+  {
+    "titulo": "Elon Musk agradece? \"Starlink chinesa\" atrasa chegada ao mercado brasileiro - Canaltech",
+    "resumo": "Elon Musk agradece? \"Starlink chinesa\" atrasa chegada ao mercado brasileiro Canaltech",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeDJTeHE4MVV6c29fYXNFUERUUWJlMUF2TXZTSWNRTWViVkFrRDdEWE5pazlIRFNyLVdqckhxaTlrSXlTdjdpTjdNbjV0OXY3VGF6NUpVSWlvMC1ramt4ZzgwSFByRGFLblNzb21xWWNLNWhiRFNFcXVFRDdiZDVpMFdOTzgxSTByVm1nZDN4UzZEamd1TGEwcElSVEk3ZDAxaU5vNFh3QkZCZw?oc=5",
+    "fonte": "Canaltech",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "afetados": [
+      "SPCX34"
+    ],
+    "impacto": "Baixo",
+    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
+  }
+]
