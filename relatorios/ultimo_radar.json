@@ -1,83 +1,35 @@
 [
   {
-    "titulo": "Banco Central não descarta 'risco de recessão' na economia - G1",
-    "resumo": "Banco Central não descarta 'risco de recessão' na economia G1",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRU13OEdCdmg1cXA3VWtBZnNzcXBhVXFSeHZXSlRodFJQZVFqa1d2a1JaTEh4Zjd3UVYtdE14WS1hV2U4cUpwaWtjalFqWFRRQWxlaTJJWWRGR2dQV3psOFp5M2trTW8xMG9HbmN0cmRjVHVsZF9tblhXTXgyZzAtRUNnbVFqLTVfaXQ2ak1JT3NJZm1iTzJ5OUg1dVNpTU91OXpra2Zpamh4OXk1eDVGctIBvwFBVV95cUxORlNmZGQ3U1Jta25aT2hvcmlpTFJWUkxQb0dhWXhKRGdBSWktOXhIeV9DTkZuVkhObWpwRjhhaDdJbmVJVm9QZTFYd0lwbG0wWmMxMW1UM2pXMm9KVG1PVFFVeDU0cmZuTEdfc2ZEaWNIU1ZpZXB6NEF3YXIwUEkzYlNDS29NUURpT3FwRWxPdzRIQllQYUZsSWgycHN2Y1NJUkU2VWJvWjFKTEhxaVpBTDdiSmR0RmZ6amo0UU5pYw?oc=5",
-    "fonte": "G1",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "b9b20081d10287e98acd67fcdaa757ca5c96cb1d5e90ed3561b9ed872e77637a",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 14,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Risco / Atenção",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Banco Central vê risco em projeto que protege contas de políticos - SBT News",
-    "resumo": "Banco Central vê risco em projeto que protege contas de políticos SBT News",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnVOZHNNQkxuVGRCb3BfOUpZb1ZscEwtdHJlR3JDUkZTWHZ1Q0N6RzkwakFmNEFYekJKTW5jTFI5aDBISlNSVVpZN0F0em5MZG9faGRvTkI5VE81TkQ5LXdxZFpqbXB6VC1xNERSZ0FvNmlHbU1lTVVBY1dHb01GaGlMTW5CZ01ZRkREZ19EeTZSOTJhVGdyR295dnZHOWc0UzJoc0JRT09qTHBGMXc?oc=5",
+    "titulo": "Ibovespa sobe 0,87% e dólar cai 1,72%, para R$ 5,677 - SBT News",
+    "resumo": "Ibovespa sobe 0,87% e dólar cai 1,72%, para R$ 5,677 SBT News",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGNzWnUyY2FYWmpHTzR4N19JSFBHUVNPd3ZsY2piaEZUSlhJQlNZMVdVSWxESklaTThXbEQ2LUpKQ2ZOWHNnS2Z4NFA1LWFLNG9CSWpJQ2ZVbGZFckVPWmMtSDRObmItejRfTktrdzhJSGF3bEItYUc3NnZ4dENXT01MWldpaHJZTUZpUjhsdVRsSFd2ZzlV?oc=5",
     "fonte": "SBT News",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "d7aaa53263045c8cd0547ad04de15bf8b6f7bad2c4ffca8ca4fcab3015692983",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 14,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Risco / Atenção",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Especial | Mudanças no cálculo do IPCA - www.stonex.com",
-    "resumo": "Especial | Mudanças no cálculo do IPCA www.stonex.com",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUwxaVJxMEJ4akVfNXRGc01FajAyVFFVb3VfdE53OUpZQWVaYzAzeU92OFZQNDh4MndlbTFQWC1iRUdTYURHMHFXbXZsejlrUlJBQTMzVTQ5MFhHalBEdnhhNHBIcUxsNGpGQzZOY2VRR1lxTWo1SDJEcm9fdENCWQ?oc=5",
-    "fonte": "www.stonex.com",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "d2e852dc622ee9931e4af27e5256f6968525214f2208462c15b1f568ebac8e99",
+    "chave": "d596d61c936d9298a3a40d72985a68e33c0c93d0802e4b8d84c3bde930033a79",
     "ativos": [
       "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
+      "WRLD11"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Ativos Internacionais",
+      "Ações Brasil"
     ],
-    "score": 12,
+    "score": 11,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A. - Banco Central do Brasil",
-    "resumo": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A. Banco Central do Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xc1pDV21nd0xRNVNXaENGc2V0YjhkR3IzVHNETXkyVFU1a0hfdlhJcjNmSm9QeEhSUzlVSGVHWnVwUmpVMHh1Uy1wYnhvZXJOMUV0Um9TZ0FNMUFj?oc=5",
-    "fonte": "Banco Central do Brasil",
+    "titulo": "Banco Central decreta liquidação extrajudicial da BK Instituição de Pagamento - JOTA Info",
+    "resumo": "Banco Central decreta liquidação extrajudicial da BK Instituição de Pagamento JOTA Info",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWjBHQzYwMXAzNnJxZXFiRHJLM1hRbWpyM3RMbHdYY0QwSnhsVElieTc4R25vazE5QVpleHVnemIyY3ZFVjlOdTdjb2VLNExJRG5WQmc0Vl9kVk5XY201eFczZnVETklJTHM0ZE5fYlRqaHpRS2EtZk1wSWg5VUhoejVPWWRWRGthTW52LXhmV1o1RndvZk9qWFQweWtRTFZhbE5pcURQS3ZWMFJ2azhHNWVEVkhLQkMtTFRMczN6bDZMeDVYLUE?oc=5",
+    "fonte": "JOTA Info",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "25d788e2f6665f936ab77703b7578219197fbcf276a3ee36a98c2af20bd66d43",
+    "chave": "2c66ea564ab532e7b4b6bfbb768edf8020357bdb6e36fdea9c976cf678dbe5f3",
     "ativos": [
       "CDB 100% CDI"
     ],
@@ -94,12 +46,56 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Banco Central reduz pela metade previsão do PIB para 2027 - Agência Brasil",
-    "resumo": "Banco Central reduz pela metade previsão do PIB para 2027 Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWmY1c0lDaVNwVW1RMEc2SUNXYVVCRWFHOXNNSjgyejJyZ1VEVi1CcnVmRHlWRmlic0FDaVhTTl9pbFUtaERzcjdRbVAyNi16UHJUeklFR0EyNGdwWlFLU1JQVmpLLVdyc3VXSzlTTWR2aHF6ZTR2ZlNGMGJWdDZCRS1JcDNRQU13REFHdS1QMDRBY2hSeTg4Y1VaTUxjeEJKVXp6UEJrMklqWC1KZFdLYUNNRTZ0bUpEWm9xM01SM3RuY2tBN2M2SWh1UzBHcjEx?oc=5",
-    "fonte": "Agência Brasil",
+    "titulo": "Banco Central corta pela metade previsão de crescimento do PIB em 2027 - UOL Economia",
+    "resumo": "Banco Central corta pela metade previsão de crescimento do PIB em 2027 UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGhJRi1LbUFMQkU5SlRWTVROODVzZXJjVXd5R1BXVjJBZUxjMzBROWd4SHVsYUduNXU5Z0IxbGs0UW8zOG5xV2VXcmF3Y2Q2QXhoMnRMM0V0YlhtUU9wblFjMEMwNkVyaXNRZ2JpQ0s3SG1XSGUyUTNuVEpSaGNIWlNuVlBGNm1PUC1kNW5ockVsLXVGb0d6TVExUk54dw?oc=5",
+    "fonte": "UOL Economia",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "57d9eefe25f38b512858b9c7f5474c66b3c63d4149e5e07a3e52eed0c6b94881",
+    "chave": "1cf50465cf0148e01f86ab85ecc0bfbe8f41f00d65cc7ae37e069c7e468cf83b",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central corta pela metade projeção do PIB de 2027 e vê inflação de 5,1% - VEJA",
+    "resumo": "Banco Central corta pela metade projeção do PIB de 2027 e vê inflação de 5,1% VEJA",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHVDYk9hVi1oaVZWdjlBZ056R1hyM01nbVRBb3l6bmNRcFBlQTFNQm9tSlVaRk12bmxWdmxHcUJuZktJdkladm1QNE9nODhMOURQZW5uU2EwYS1QZk1BQ3NNWHU3ZWxQMGJsMmhfV3JNNG5QUTRqNm42TG16c2xDYkVHNmNfMjhuOUJPRzRyaTVRNzltN1lXdzdlVlI1QUJjTHZfbjBLS1ZZdlM5cGVTUw?oc=5",
+    "fonte": "VEJA",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "f069f394ea332b95f6cdf95bf4412146d2cd50f34107f5e2270373e7a22a6b1d",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Mercados hoje: relatório do Banco Central e decisões de juros na Europa são destaques - Bora Investir",
+    "resumo": "Mercados hoje: relatório do Banco Central e decisões de juros na Europa são destaques Bora Investir",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHU3VE5QUWJpVC1la29TWTR1c0tmRnNSZ0tBZ18wc2VGOE42bFRIRU5IUFNaaVd4NEpDTzVWZGZTU1ZubV9RMDU2T0NJcjY0dzdDeFltT3dBdVdya0phOEx2T29CQzhiY0R3TW5FY2pZSnNtOVB3VllBR1ljODEwRmVHakVja2h5YjJVSlNBS3FNSHJCRUNwMXdRaUxvdmlmSUZfSzdoV1M2VjJXdkYxZjlTRUoycDFacXNIZjFIU0NKcGpxRndQZGlaVUVwdw?oc=5",
+    "fonte": "Bora Investir",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "78d546b992978409174cab40fe07e2eb619c51a23df4ce40a0cd1c497e5f66f4",
     "ativos": [
       "CDB 100% CDI"
     ],
