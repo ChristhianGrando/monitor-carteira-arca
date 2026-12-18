@@ -1,37 +1,35 @@
 [
   {
-    "titulo": "Governo e Banco Central proíbem escritórios virtuais para bancos e fintechs - UOL Economia",
-    "resumo": "Governo e Banco Central proíbem escritórios virtuais para bancos e fintechs UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0xxQWs2bzRVdTdHZlNRZUxMTkZMYktrWm4yUllCc09pdTJRblZiaDVTT0hrYVBNS1kyYVI5bHlET2JSbmdmQzE1SUdhbXhpTlBjWnYtdE9DOTJ5d1N0OGFXRXlKOXdnaGlYS1NrUFNlUHNyMzg4aDBzX2lSYmZidG1TeXBzdGhZMGtWVm5FYXRxemFwT1VuZ1E5c3pYMlJEcHRHdV9samQzc0RmWGVnbUg3REF0R2tGUGtvU29yWks?oc=5",
-    "fonte": "UOL Economia",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "c17998c67bf2084115598c48924ef3f94bdc2e6b77509ba59204f92e17829b8b",
+    "titulo": "Dólar cai e fecha a R$ 5,67; Ibovespa sobe 0,87% - brasilagro.com.br",
+    "resumo": "Dólar cai e fecha a R$ 5,67; Ibovespa sobe 0,87% brasilagro.com.br",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTjNEejVCdU5DRjJiR1VMb1JPRHNydEJTYnN6MUd5cjkzcVFiUW00RGVmODBkRGpkXzVRbHVadGlFMTdaWFdYQjJtcnp5NkNRSC1EV0ViazBxT3NaellGRFkyQVBGeEc2cURlSjViUXpnR1hrNkpSUXNxZ1Jwd3dKTVJkRVNyVFh1NW52cmg0OEU?oc=5",
+    "fonte": "brasilagro.com.br",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "8aa7999027ec81cab7f8d32c75cbbfc8746416d42b633adfcebb9a43ef5a1bf6",
     "ativos": [
       "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
+      "WRLD11"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Ativos Internacionais",
+      "Ações Brasil"
     ],
-    "score": 12,
+    "score": 11,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Banco Central Eleva Projeção de Déficit em Transações Correntes para US$ 65 Bilhões em 2026 - Forbes Brasil",
-    "resumo": "Banco Central Eleva Projeção de Déficit em Transações Correntes para US$ 65 Bilhões em 2026 Forbes Brasil",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU2tDamc4TE4wRmFBU1BxYVQtMm9oZjlsdkdKZlFIZW5FMy1KX2R5X2FqM05kS3RUSDFZdi15cGJUNzI5NndrQXQzdHdFbE9UUmg1TFlNbkRGaWhvbnI3d2RURmZ5WXpFLTlmOHh0Q1hkTU5QVGRvSXVDay1fT1lHOWRWOEFwQ2dpZm9La0d1UW9tZVAtZTF2WVRFcWdMTFFhc3VKVU9sNlFibHpPcDhuMDJudks5ZDZ0VjY5ZlVSOWotejlxbENVNGF6RE95VDA?oc=5",
-    "fonte": "Forbes Brasil",
+    "titulo": "Banco Central do Japão eleva taxa de juros ao maior nível em 31 anos - G1",
+    "resumo": "Banco Central do Japão eleva taxa de juros ao maior nível em 31 anos G1",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzg2V0xmQlp2RnNmcHVNOFZ6ZnA2MTgwNW51ZVpvRXRhRmlrbE9rSzE1enVfSzBXSGVoZE9nb0xtcW90Y1N4azNITEhGRzVhN2tTckZzbHRrOVdENmFFX0R6WFMzVHlKU25wMnNnQVFzYWNfSEpwclNqN1FKNTNKRHpfRFFqOHQzZnh4b1dvVW1zVFgwNmFfbDBHMmM2aWN6M3RjbXZKVmNyRkxxSWFyMWVxRHJzQdIBxAFBVV95cUxQVTNaUGtjQksyZkZIM2l0STJiR3FSS0s3M0JZbnpHNDIzalJOWWUwQlZfOUxET0tPZkVyR0lQZTM4VnpObFEtY2hOaHNRUWN0THFEUXBoSDZ0VXM4Mm9rYmU1VzI4alZqcGZ0NWtEak5qTmhHT1RqelZ4b2syeVRPdmpFVzlXS0ZPMlM3SDNCQ1RZWWRQSldrX2lmM0lLSW1xOFpnOTdDSW1pR2xlSUhUcHBnZWVNQXpQQm1qNFZHV2xPbzFR?oc=5",
+    "fonte": "G1",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "c9dac68d89ff72cfcf7b902afc241e2e2a264afadc8bbca7f37283ca0218b5a2",
+    "chave": "8be9b685bdfa02577d01d1e6e6482927883b5eb5a4aebf08d6f422dfa1a9b60b",
     "ativos": [
       "CDB 100% CDI"
     ],
@@ -48,34 +46,56 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Banco Central chega a 25 liquidações em 2026; veja lista - Suno - Investimentos Inteligentes",
-    "resumo": "Banco Central chega a 25 liquidações em 2026; veja lista Suno - Investimentos Inteligentes",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RcE1CZWlhQktjdDAzVFpIamh3UjZvOEt1WWQwYm5hZzg2NnF0TGprUGJhMHpzUTY2dnVMTUlMZmxyd3N4ZUl0UnRyYzY4V0tvRGVFUXpXWmRQVm9ReUZPYXZrdC14cEhmUDJHellyd3hsZ1ZKZEVUVnRMN050UQ?oc=5",
-    "fonte": "Suno - Investimentos Inteligentes",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "0f610fa3bc457151ba029598def0daa6d853203a67209d2926833d3171c10e0d",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7% - CNN Brasil",
-    "resumo": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7% CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ3dQSG4yS0ZTVWt1dW02NmdBaVQwNW1QWGsxcFRjYnhxWldIeUlIMXJCX21yeDRmUGpTYTNmSmF4NWtVOWtkZW9SbVBtSkFLLWg0MEFWY0NGWWg4eUJxclprSHB3Mktlb2JlZmtZajZyNTRUMXBTNDd0dnBfRjh1Qjh2X1JLQ0NZVUcxYWxldHg4NnpoblhwZHpFbERoN3NHdlpIUk9WV3VWYjVCMnc3eHVmdW1uaWg5cjVTVk9JbUFiOU0?oc=5",
+    "titulo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta - CNN Brasil",
+    "resumo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSF9yWTVBOXVoVTlpT1N2Q0ZmVTlHTDA3R0w2aTlYMU5yNzJta0NqRDR6MkgzbUQtSy1jWlhRT25ROUlGaVlrWHBSLUNyUUJ2bm1oMEdFZ254Mk53VVI5N1Mwckg5N1E3Z3E4eGQ3UFZEUXdPdTBJSUx5RllSLVczSHhMSmNIVDFwaGN5NXMtRWdlRFBKdTNMbHBCd05EQXBLbWQxZXExRmdvRVN1NnRBSFUxcXFYaFZuQVFuaGhQa3NVNmNzMXUtYg?oc=5",
     "fonte": "CNN Brasil",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "0f43132a4089002408ab6db1f4cf8b4298e39597a2c74e1e073a03b4fb79fbda",
+    "chave": "e83c2fcac20500e91ce03c22d545187e4f5b2180a75a103561a6f4cd4148c1a3",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central Europeu Avalia Possibilidade de Nova Alta dos Juros - Forbes Brasil",
+    "resumo": "Banco Central Europeu Avalia Possibilidade de Nova Alta dos Juros Forbes Brasil",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGxFZkt6d2RiQm9BREEtMFNRSnI4a3NHTXNuaVNOWDRHcVh3ZUk2NS10NzRUOE44VDcyVVpFMDBHaEc5YktTSHUwS2xBMFhsQ2g1RW1kUVlaV0ZKQTI4VkZ3cEVqTXBnQ3RLWXlVOUlMa3hyX3F2WFFjRE5SSjltV2ROZlhXdUs1UWFpZC1nWVBoQjJrZGNmQzlfZ1JSckZMbWozT3c4aktTSExvU1E?oc=5",
+    "fonte": "Forbes Brasil",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "cec3f4a7b129aa82f25ebd44d1c94f58fa7c1071c5d977dcbab2eceae8c7771c",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos - Estadão",
+    "resumo": "Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos Estadão",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVdEYzI0MTBIWFo2MGMyUGctWUN5QWdZMXNNdEk2aURDYl9pUGYzTDRtQkp0dXBRTkV6SzZScVBFMlhwRE5BdFk1V1VKMWxSTEtiRnFrajBQX2N0bUJOM1lMX0ltdXdRdUI4ck9nZ3RKYlcxWnNJMm1wYmk0SUtUR1BidjhMei0zOHFaaUhPcUJ1UdIBlwFBVV95cUxObTRsQ0JLMXhaYXNDblg2aUxmR2RhbmM4anRlMDhXYnpzeG0zZjNIT3F3elRDVnp3NmNYWFktV0ZOWDd3a2JSRzRYNnQ5YXh2YlozYUdmZ0JWV0VJQm1KeFo1cng4aVh3RzlrdTlNb1I0Ul9yRWZfalJ3YUQxOXZLb2F6dDlJU19DcVFXQk04ZENQbVlzaFZv?oc=5",
+    "fonte": "Estadão",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "54de85461ec1074b08edfb7afe401ca7eff77ba3e4e0f4e46aa907b4c50453d3",
     "ativos": [
       "CDB 100% CDI"
     ],
