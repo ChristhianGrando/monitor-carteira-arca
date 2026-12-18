@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 17/12/2026 23:58
+# Relatório da Carteira ARCA — 18/12/2026 16:57
 
 ## Carteira monitorada
 
@@ -13,131 +13,131 @@
 ## Resumo
 
 Notícias coletadas agora: 50.
-Notícias novas, ainda não enviadas antes: 37.
+Notícias novas, ainda não enviadas antes: 36.
 
-Foram selecionadas 15 notícias relevantes para este envio: 2 de alto impacto, 9 de médio impacto e 4 de baixo impacto.
+Foram selecionadas 15 notícias relevantes para este envio: 6 de alto impacto, 8 de médio impacto e 1 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Ibovespa sobe 0,87% e dólar cai 1,72%, para R$ 5,677 - SBT News
+### 1. Ibovespa perde força com blue chips e cautela no Brasil e no exterior; dólar fica de lado - Exame
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, WRLD11
-- Fonte: SBT News
+- Fonte: Exame
 - Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGNzWnUyY2FYWmpHTzR4N19JSFBHUVNPd3ZsY2piaEZUSlhJQlNZMVdVSWxESklaTThXbEQ2LUpKQ2ZOWHNnS2Z4NFA1LWFLNG9CSWpJQ2ZVbGZFckVPWmMtSDRObmItejRfTktrdzhJSGF3bEItYUc3NnZ4dENXT01MWldpaHJZTUZpUjhsdVRsSFd2ZzlV?oc=5
+- Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE1CSVBYT2JsaV9HdmR2RHdacXo3WUd3VkZhMWhiZktyajQ4cmwtVWlMd1JkLWJkZkpqM212SDEwMEstbnZET19EVVozRVh1Yl9wNGcyTml3ZTczcHBSbEVzcUFGTVpfNl9wWXdv?oc=5
 
-### 2. Especial | Mudanças no cálculo do IPCA - www.stonex.com
+### 2. IBGE incorpora nova pesquisa de gastos ao IPCA a partir de janeiro de 2027 - Safra
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
-- Fonte: www.stonex.com
+- Fonte: Safra
 - Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUwxaVJxMEJ4akVfNXRGc01FajAyVFFVb3VfdE53OUpZQWVaYzAzeU92OFZQNDh4MndlbTFQWC1iRUdTYURHMHFXbXZsejlrUlJBQTMzVTQ5MFhHalBEdnhhNHBIcUxsNGpGQzZOY2VRR1lxTWo1SDJEcm9fdENCWQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE9ETk9naHo2a1g1Z1pkLTFJaFNhdjYzbmhWZ0lJZUF4YVd0cUdRdE9ZRDVEdlFxdWJ2NUt4bGtURzdrQzh1LV9kZXUwdm9wN2NDRnV4bTZJVUdUUWlCcVN1SFQyelFscmNXb3pKTw?oc=5
 
-### 3. Mercado agora | Europa recupera perdas recentes e sobe; Ibovespa avança - InvesTalk
+### 3. Dólar cai e fecha a R$ 5,67; Ibovespa sobe 0,87% - brasilagro.com.br
 
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: InvesTalk
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE9wNGs5MTc5Q2MweEdoWHBHN0ZaVXRhbHNVc25CRFVRVWFIVTY1R1dBLUZNVW42YXJvSHV5bUw4QnhJaWlsNlJpX3dhbS1BOEdNZjlzZlVNMG1VOUxNRmtQWEZzd3B3RTc1LTFwSTRkOF9uS09jQ2c?oc=5
+- Impacto: Alto
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: brasilagro.com.br
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNTjNEejVCdU5DRjJiR1VMb1JPRHNydEJTYnN6MUd5cjkzcVFiUW00RGVmODBkRGpkXzVRbHVadGlFMTdaWFdYQjJtcnp5NkNRSC1EV0ViazBxT3NaellGRFkyQVBGeEc2cURlSjViUXpnR1hrNkpSUXNxZ1Jwd3dKTVJkRVNyVFh1NW52cmg0OEU?oc=5
 
-### 4. Ibovespa fecha em alta com blue chips em meio a apetite a risco global - UOL Economia
+### 4. S&P 500 e Nasdaq rondam estabilidade após resultados da Micron interromperem rali de IA - UOL Economia
+
+- Impacto: Alto
+- Ativos afetados: WRLD11
+- Fonte: UOL Economia
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdEE5a1hLQWN1SU1VbVl6M1VWbTZfOEdnR19sNGhsdTZwRW9UZVVGVWpoZUpNVmRRZXlzRTZ6WXJ0WFFQejJSNHYxTkFPc21GNDNlS0wzUlU3eVMxcVJENFhMTHZZRmRvODB0YWlubGhHM3R6cUk4NUVGN0dtX002YkQ3UmZjWlJ2Rm43T2Q2RWE4OE8tWjVJZV9OWkMyc0U3eEpJOXhBc3Z4MXJIeWRyX3dNU0UxUnEzVGdwRVp0cXg4Wi1xV0NXUF9wQ3lTVTFzalhoRUhralNNTDJUVThj?oc=5
+
+### 5. S&P 500 e Nasdaq rondam estabilidade após resultados da Micron interromperem rali de IA - TradingView
+
+- Impacto: Alto
+- Ativos afetados: WRLD11
+- Fonte: TradingView
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTFBLR1h5SzBZTGcyaXNhM3pYMXRkR1h1aDZNSUlVQ21SSEJyVmVjNmx6eGRKWFZqLU9iSU1wdVBmdzhRaTU0a2VsVEp0RGdVZU03Um9pUU1lOXBicjRkRVhBNGdvLTVPTjRaVzNROW1sVTRCYnQxdk9B?oc=5
+
+### 6. S&P 500 e Nasdaq rondam estabilidade após resultados da Micron interromperem rali de IA Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos
+
+- Impacto: Alto
+- Ativos afetados: WRLD11
+- Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRWJObzl6NzgwcXRHUUFQdXZULXdRU1dhaW5KN01McEgxOWVmdXl6VmY1N1U2ZTFZbnVNU2hTYXRIdHlYU2VfQVo5ZVZWZDU0YXdTWi1uQlU1Y2xYeU02d1RaczdIc0VKQVQtX25VWWVaemt3T3ozbE5sQU5FQTNMa3F4dHZldDVBZEVjMHZvSG5oSHBrQjdhYUZnVXhrdERTSW5Hb1luanM4OFdlNmpMUmhHTmFSc2QtbzBINzJKZmstMXFadVRvNmZ2ZlJ4NXJiajNzbWhFUUtUUQ?oc=5
+
+### 7. Cautela fiscal e recuo em NY e commodities jogam Ibovespa para baixo - UOL Economia
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
 - Fonte: UOL Economia
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOY08tTlFTVkw5SFlIOE9sbVRDQVdHcElleElnbHNnYllEZVdjOV9CUzZJMDNiTGY5OUEyR0dQR0Mtb0Vsd2xXRHo5SV9QZUhZMGUyMjdROTlTZnZuNUhDMmVlRWJ5eU02RFdxV3RjVWQxZ2tkaW9NUUExTnFwMGdsSmpCT1JTeWk4ZlZLOVlrTDhieUJSMmJfZS16T0s2NE80em9NM2tPUHlJUmd6aHNZcjBFYURpRDE1Q21hQ3FyNDZlMWFLTW56TkFn?oc=5
+- Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTjhDaXZGSFFvdUZSakR2bk5xN29CSThWRVlVWkdaZ0h6OHJ0NzVQYkU0NTlBM3lOal91NElYTnJzNVFuay1rc3N5MEVWdlIwYjlINkIySDRPVTJaVW5rV1Q4VHdYRzRzazVrVk1lczhTTlYzTFgzOG5mUmpTOFN1aTlsVHNQMWIzTEFBdG9lNmk1V1h6ajVYaUVvZkdBbFB2ZUgwc1VuU2NKX0RlWklRcFd6UUhzckJaY1k1bHA3TjN6R2RfaTZUVW5iNU8wb0Vlckpr?oc=5
 
-### 5. S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco - Notícias Agrícolas
-
-- Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: Notícias Agrícolas
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTTRZWF83QlFYbGhYWW9qd1lQcVZ1RlhzdWpOSmVyQUZmRWhkWGRDWTE1TndNakV2dUhTbDhuTFdRdmpnMFdWZ25oWTNybWRHbjZoM1BBdHZSMEFmLVF6b05NbS14T1pHRnBTTjlEN2x1OGFvNkVNZ3RCUkdBaE5ITDhVeS0xVDBtUWhDU05VaXppTzYtTjE3czNLV2lvWm9OUThYOS05eTlLV1JCMmlCR3UyLTAyMW41X0Y5SGtQZTlpSjc2b1cwT1ZaM21ZemlKS2kyLWQ4cHBTTUltYUNBR0I4M2N6QdIB6wFBVV95cUxPQU5NQkJXTjZhNGhKY1NzM1JNTC0wdkV0RnM1TC0xM29RTUpkUngyWTlFYkxhUEJmUkh2emtGbkFMT1VhQzZQNERjVUNBZVZ3a2hfejhfYWpIVl9zemQ0ZHEzdUQ1cTZDUF9Jc3FoUkxWS2k1OWVSZnZsZ2FhQllPcHRiOGZvMEhMWkNtZmVZaU5MblpjSDI4MlRjWXAwZVhrdHVGamppdjdRdExwd0hhTnEyd3MwWXRaV292U2xoNHlfN3FGZGJua3NFZ29xRDF0QkQzbkhtSG45TnNtbjVnX0ZHMmhFXzBvNlpr?oc=5
-
-### 6. Wall Street dispara, com Nasdaq avançando 4,14% e S&P 500 registrando forte recuperação - ADVFN
+### 8. Ibovespa Futuro fica perto da estabilidade com foco em plano do Tesouro para 2027 - InfoMoney
 
 - Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: ADVFN
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmxyZzJtUzZXM3JSZVVFc2IzTFdQdmZxX0lleWtNUmtyUHhPU0NCX09vZE1IZURjdFROa3JfV2cyRDNpcDFQSURtY2Q3MDRiRVVySmpYQU1oNzVxbDhxQ2pwdVdib0JaaTNBV01kSmgtMld1ZEk0SlVIcWtUa2xlY2pSY3c5QkM4Mi12LWxSd20td3JHamxQV0tTV0RQdWRCM040MmdCNG1IVUFibUM1c1p3MElUUlVwNmpIN1QwTHQwenM?oc=5
+- Ativos afetados: IBOB11
+- Fonte: InfoMoney
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGd3bk9teUlFV0xoVGdhS05rb2pqMFhUTTZrU0tuVHc5M3c0OEFjMzN5aDhEakFEMkNBeE5VWVpBVkJOVUR2SXctWkFjX2NKVFRkamJsMFk3aVRVeGd5Qk1BQ1FjeHJWUnZaSjR5U1VSUHNTQ0NJYnFsUFRmT0ZGNkxUeUFpdFBybWlQTnFCVnF4c2Z1dVFOby1WeVg5OU4zelQ2YkRsSmRnZ0tKX3dESEtJN1JJc2l3YzM3VtIBwgFBVV95cUxQMEd2dFRab0UxenUtV2pQeG9NMm4xVzBTMjQtajRQUWhXZFA0NDNCTThEVEhSbHhxaWkyRGhrZTBzSWE4cHBTeGxxWXFwb25lU3laTEQyQ2R5ZGdhNmpyeWxTbWVNRDliaWxmcGZ4M1F1R0NlbEZFVTI3VEVXNFRfVkZ2dkRCTjQyVHhQZ0I3VVNGNVFISG93V0NLc3c2NzFMNUEtWFZNa3VRRFRvTU1HakMxcVJrQ09zNnpQT3U1VjBEZw?oc=5
 
-### 7. iShares Core S&P 500 ETF (Derivatives) (IVV) Hoje em Real: Cotação IVV/BRL - CoinMarketCap
-
-- Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: CoinMarketCap
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxOYnlMMWZHWm54ZFNHTWgzYWtTRm1xWUlzX3o5Nms1R2VEYWhNSmozaVV2Z1pNRDVYcERRODVUZDlVaHhDRndkcGNFSDZkSFBuTHc4OEVKTjV0QzVWYUlNNG9OSE10ZVFhQjdPelU2RUZHdDlmSU02cjQ3V3U3YlBQd1FCaTd0VkU?oc=5
-
-### 8. Elon Musk e SpaceX são processados ​​devido a vício em jogos de azar e morte de um homem nos EUA - Times Brasil | CNBC
+### 9. Ibovespa recua em dia de ajustes à espera de pronunciamento do Tesouro - VEJA
 
 - Impacto: Médio
-- Ativos afetados: WRLD11, SPCX34
-- Fonte: Times Brasil | CNBC
-- Explicação: pode afetar exposição global e dólar; pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxOcm1pb0Y5REM1YUozM0QzOHNZTGVlYm5FOFVxa1NvQUJna1Y2Q3A2eTU5YndiX1F1SkdDRDExRUZXd0hGOU51YW5COTBjS043NGN2V1ZyNUVQUzlJMGVsWDBFQnl1UnBQX1A2TGZlTGgwTEdjOEFtTkY2aWlhVVpUU0NzLWRaTGdsM2hBcGgtdE5tTjA1amZSQ09PTGNfWUlpYWxFMkp6dVVFX3hJSGdUV2lMM0pkVVFnMmtySm0yUnoxZUlXRGpB?oc=5
-
-### 9. Banco Central não descarta 'risco de recessão' na economia - G1
-
-- Impacto: Médio
-- Ativos afetados: CDB 100% CDI
-- Fonte: G1
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNRU13OEdCdmg1cXA3VWtBZnNzcXBhVXFSeHZXSlRodFJQZVFqa1d2a1JaTEh4Zjd3UVYtdE14WS1hV2U4cUpwaWtjalFqWFRRQWxlaTJJWWRGR2dQV3psOFp5M2trTW8xMG9HbmN0cmRjVHVsZF9tblhXTXgyZzAtRUNnbVFqLTVfaXQ2ak1JT3NJZm1iTzJ5OUg1dVNpTU91OXpra2Zpamh4OXk1eDVGctIBvwFBVV95cUxORlNmZGQ3U1Jta25aT2hvcmlpTFJWUkxQb0dhWXhKRGdBSWktOXhIeV9DTkZuVkhObWpwRjhhaDdJbmVJVm9QZTFYd0lwbG0wWmMxMW1UM2pXMm9KVG1PVFFVeDU0cmZuTEdfc2ZEaWNIU1ZpZXB6NEF3YXIwUEkzYlNDS29NUURpT3FwRWxPdzRIQllQYUZsSWgycHN2Y1NJUkU2VWJvWjFKTEhxaVpBTDdiSmR0RmZ6amo0UU5pYw?oc=5
-
-### 10. Mercados hoje: relatório do Banco Central e decisões de juros na Europa são destaques - Bora Investir
-
-- Impacto: Médio
-- Ativos afetados: CDB 100% CDI
-- Fonte: Bora Investir
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHU3VE5QUWJpVC1la29TWTR1c0tmRnNSZ0tBZ18wc2VGOE42bFRIRU5IUFNaaVd4NEpDTzVWZGZTU1ZubV9RMDU2T0NJcjY0dzdDeFltT3dBdVdya0phOEx2T29CQzhiY0R3TW5FY2pZSnNtOVB3VllBR1ljODEwRmVHakVja2h5YjJVSlNBS3FNSHJCRUNwMXdRaUxvdmlmSUZfSzdoV1M2VjJXdkYxZjlTRUoycDFacXNIZjFIU0NKcGpxRndQZGlaVUVwdw?oc=5
-
-### 11. Banco Central corta pela metade projeção do PIB de 2027 e vê inflação de 5,1% - VEJA
-
-- Impacto: Médio
-- Ativos afetados: CDB 100% CDI
+- Ativos afetados: IBOB11
 - Fonte: VEJA
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHVDYk9hVi1oaVZWdjlBZ056R1hyM01nbVRBb3l6bmNRcFBlQTFNQm9tSlVaRk12bmxWdmxHcUJuZktJdkladm1QNE9nODhMOURQZW5uU2EwYS1QZk1BQ3NNWHU3ZWxQMGJsMmhfV3JNNG5QUTRqNm42TG16c2xDYkVHNmNfMjhuOUJPRzRyaTVRNzltN1lXdzdlVlI1QUJjTHZfbjBLS1ZZdlM5cGVTUw?oc=5
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTG5wam5aS1JVSDRIel9nejZheG0xQUY3TlZTTWRucHUxN25pZ3JYamNETlJtSU5pX2hoSXhSbmZUNG4teGZlX0ZDRTB0MkxPWFYtN1VVTnV2OUwzVmt1ZjFmRGpCMFl3a1ktMEtJR0h0aTc1dWpreWJQR21iTl92OU1nVXNiX2VIQjNYaFJSUXRfbDJZMGcyMVRQMHVOQ2Y3MjVZYlNFRUFRQQ?oc=5
 
-### 12. Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio - G1
+### 10. Banco Central do Japão eleva taxa de juros ao maior nível em 31 anos - G1
 
-- Impacto: Baixo
-- Ativos afetados: SPCX34
+- Impacto: Médio
+- Ativos afetados: CDB 100% CDI
 - Fonte: G1
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ05veEdhV1o3TmZwWHFmaFZjNmZRMHBJb1pvUnhWTFZwaUJId24yUEFkZjVQTWFyRGpuRC1JTXB5eTBXdFRNM1Q0cXZlQUkzNVVYVmtHM3p1aWNmZ1Zub3N5UUhGaWJMQzE3azZDMGRIeVplRmUzMk9ySEFsN2JRTVFPRDZacXFFZmQzUzFnRDgzNkp0XzVmTGswa3J6SFZ2NlROd2xpREJFb0V4NkNVRC1CWVRQU2VJUlNnQXprSG1ndWxoejBYbHkwZVpoVENpaEFWX25LbVRpaS1jQjBtQ3lpZDhiZXN5MXfSAfgBQVVfeXFMTlVJM25WSk9sTUFCeEZ3Q3VfUlJiRmpmRndMYXlsRUJ4bjlFbjJQaGxyQWZrN1FrMS11N1Z0R2tpXzZ3SzUzUHNNOWVCWFNfU2RFaUVadW1BOWk4WVl4NXV6clozMWtIOGwtZmRkazg1Q3pfQjQwdHVsQ3lTVlZqaG9xSDB4LTM0Nkg5d2ZJWFlBV3RQN1dRQlM1VUhpOEdmeGsxeFdybmYzMzlGRy1fTnh3alNwaDJtaDFjTHNZQ2F3ZjdqVEV4TjJfSmJ0eWtUZ2ZqZU9xTlFqblRxSzhLLW1Rd1J0alU1RzF4NVM2M3p1YTFKVUk3cHo?oc=5
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzg2V0xmQlp2RnNmcHVNOFZ6ZnA2MTgwNW51ZVpvRXRhRmlrbE9rSzE1enVfSzBXSGVoZE9nb0xtcW90Y1N4azNITEhGRzVhN2tTckZzbHRrOVdENmFFX0R6WFMzVHlKU25wMnNnQVFzYWNfSEpwclNqN1FKNTNKRHpfRFFqOHQzZnh4b1dvVW1zVFgwNmFfbDBHMmM2aWN6M3RjbXZKVmNyRkxxSWFyMWVxRHJzQdIBxAFBVV95cUxQVTNaUGtjQksyZkZIM2l0STJiR3FSS0s3M0JZbnpHNDIzalJOWWUwQlZfOUxET0tPZkVyR0lQZTM4VnpObFEtY2hOaHNRUWN0THFEUXBoSDZ0VXM4Mm9rYmU1VzI4alZqcGZ0NWtEak5qTmhHT1RqelZ4b2syeVRPdmpFVzlXS0ZPMlM3SDNCQ1RZWWRQSldrX2lmM0lLSW1xOFpnOTdDSW1pR2xlSUhUcHBnZWVNQXpQQm1qNFZHV2xPbzFR?oc=5
 
-### 13. SpaceX e Elon Musk são processados por morte ligada à IA Grok - CNN Brasil
+### 11. Banco Central Europeu Avalia Possibilidade de Nova Alta dos Juros - Forbes Brasil
+
+- Impacto: Médio
+- Ativos afetados: CDB 100% CDI
+- Fonte: Forbes Brasil
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGxFZkt6d2RiQm9BREEtMFNRSnI4a3NHTXNuaVNOWDRHcVh3ZUk2NS10NzRUOE44VDcyVVpFMDBHaEc5YktTSHUwS2xBMFhsQ2g1RW1kUVlaV0ZKQTI4VkZ3cEVqTXBnQ3RLWXlVOUlMa3hyX3F2WFFjRE5SSjltV2ROZlhXdUs1UWFpZC1nWVBoQjJrZGNmQzlfZ1JSckZMbWozT3c4aktTSExvU1E?oc=5
+
+### 12. Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos - Estadão
+
+- Impacto: Médio
+- Ativos afetados: CDB 100% CDI
+- Fonte: Estadão
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVdEYzI0MTBIWFo2MGMyUGctWUN5QWdZMXNNdEk2aURDYl9pUGYzTDRtQkp0dXBRTkV6SzZScVBFMlhwRE5BdFk1V1VKMWxSTEtiRnFrajBQX2N0bUJOM1lMX0ltdXdRdUI4ck9nZ3RKYlcxWnNJMm1wYmk0SUtUR1BidjhMei0zOHFaaUhPcUJ1UdIBlwFBVV95cUxObTRsQ0JLMXhaYXNDblg2aUxmR2RhbmM4anRlMDhXYnpzeG0zZjNIT3F3elRDVnp3NmNYWFktV0ZOWDd3a2JSRzRYNnQ5YXh2YlozYUdmZ0JWV0VJQm1KeFo1cng4aVh3RzlrdTlNb1I0Ul9yRWZfalJ3YUQxOXZLb2F6dDlJU19DcVFXQk04ZENQbVlzaFZv?oc=5
+
+### 13. Banco central do México mantém juros em 6,25% e sinaliza pausa prolongada - BNamericas
+
+- Impacto: Médio
+- Ativos afetados: CDB 100% CDI
+- Fonte: BNamericas
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1MtamF1WGhidERVdEItWkVpTWYybmlNR2ZHdy1ndDZrUHlrYklNTVZOTU52bmNrU0YzMTFoc1FITWY4OG9NSFZjV000U0V4ZFJhektjY3FYcTc3V0dhTFd0c1JJSTktVHFROE4wc2dKS3RIYm9jcWd2SVY3eGxHZ01ucHdib2xVcERvanp4WGJYVlpkdmE1d2FNX25FREEyUTZRbDM4WGJfaVpQMTRJ?oc=5
+
+### 14. Banco Central do Japão eleva juros ao maior nível em 31 anos - SBT News
+
+- Impacto: Médio
+- Ativos afetados: CDB 100% CDI
+- Fonte: SBT News
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2E5RzFRVll4dHJGN1FWdlVQTnVEenJTYW1SRGpMVERyZFZvcGRWeW9famdHdUxYN202cWVPYWM0YUsyZjg1ZlVocHZ1bmxhRVc1YlVvbURQOGZZZE9wT0pxNHBaTjlLeTRVLTlmVW1Ja204RXd1X3RRazJnWWVnc0lvdkRVMWx6TER3eTVtNWVtTWhvendsaVRXUTBXd21Jd1BJ?oc=5
+
+### 15. Elon Musk e SpaceX são processados por morte relacionada ao uso do Grok - Estadão
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
-- Fonte: CNN Brasil
+- Fonte: Estadão
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNYy1LTHVhQ3huRldjcGQ3Y1dObFVoY0REekJWSUNSVGhMRXBGSmVNNkNOTndWYWlqckQ3QUlxNFBrdGVKT1BKRVVzT3dyR0o0NDZjMm5yTTNiVUgwdWQ4NkdJMVNnMHhFSGJ3a3VTd01WVUMzelFxVnp1bXVlWmtFeUtxbExXQUZpZE9BVWRXZ243a3pYT1NJU2pRZ0h3NFkzcGpNZDRuZ1hpVmxIMngtOXNtSDFRWS1nZHV5cjVNNTJ3Qlg4UVFhQWFR?oc=5
-
-### 14. Starlink, de Musk, pode virar rival de Vivo, Claro e TIM? - InvestNews
-
-- Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: InvestNews
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOZDZJNXJJSHoxQ3VkaktoUWN3YTNXT1N6akN5czEwNXd0aUZVb1ZSYlRYTFo2OEk3TG9XMXQ1OGpFUEdhOV9ZUVVURXRpNXpGMkd0cUFxTzA1R3FpUHZlMkFmVEpEd0Fvc2FPTFNkcC1MWUtBZmZCRFRoQzFpcmNIYtIBhgFBVV95cUxNU3lRRDRZUGRYZTNKNXBYT1FSN2Z1QzRkcThMUmFOYlpiZmUtVThwYjRGaWdtY2hVUjN2dGg0TC1oWDBnUW1ZSzVVQzdzTGVOUVZFSTBsbF8xZUpZNzBQZjJaeXF4VTRoYWpzV2ZrTUJZeUx1YXdSYjBpWHJFSzdoUUpvbUw5QQ?oc=5
-
-### 15. Elon Musk é processado por mulher que culpa Grok por suicídio do filho - Metrópoles
-
-- Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: Metrópoles
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3dMNzA5UmU4Q3NRM2lwd3BfeE01Nnk4bG1LdnAxLXdUUmdHTUlQQWlIYld5em5wc3F6ek5nMFhKbEdVcXJKcHdwanhhdFpDdTI1VzlKcFJnckt0WnhwQ0F6ak9ETDZFMF9zWDFXemZxV1JZREZhOVM1Q0tqQktkcjRZaUNvQnIyV3JmZFVPWlhVYTUwd0VTRTlELTVPenBMMTgydTQwMURQeXZweXRJ?oc=5
+- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOdXhvdWo0SngtQmpPU2NKWldmcXdmWm1hX0xlWUtOZnVubWhTUFJqMmtSQktxY1JINlhlYnRGd1RSZ3NtXzUxM1FxY3Vyc0xyOWxHM29MVHdwN0NBLUFuczU4ZXBsVzRzLVJ3NUF2RFFRTmtSS2Q0R3I5bGdKbXFNUEZqRXlfcnZPdkZCdUV1NzVyR0hlVGJQUER4WThMbmpRMkZ3Y0xvdkNVQlN4aFVwcW01SWdJMUJOcEt1UWZtekN1UGVt?oc=5
 
 ## Conclusão para o próximo aporte
 
