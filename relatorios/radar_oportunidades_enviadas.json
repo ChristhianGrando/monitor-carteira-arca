@@ -1,86 +1,5 @@
 [
   {
-    "data_envio": "2026-10-05 09:04:49",
-    "chave": "1401eee90eabda688cb5167f2e53e00d5e7ddca065a2a0232b49886992bdacc7",
-    "titulo": "Ibovespa sobe aos 192 mil pontos; dólar cai, mas fecha a R$ 5,21 - brasilagro.com.br",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRy1qVjEzSnhFb180bDVVNkVJM3QtMkw4VW9HUGxxdmNWLWVDbEZXeDBfaVliT2JVdWtwcS1URkpENEd4UHFvNXBzMGdEVWhvYzRMZzFpMDBQTnNPMU1McEdUdVFoaUE5UnJyNkVnSkJhOG9fd3Q2SjBCWGFPVTBHdk9IZDdxeDJvNklvODVTU0d3Wld3Y3lnZjNoQzJHSEVEMmxrVXFoTQ?oc=5",
-    "fonte": "brasilagro.com.br",
-    "score": 11,
-    "tipo": "Oportunidade de estudo",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ]
-  },
-  {
-    "data_envio": "2026-10-05 09:04:49",
-    "chave": "ebcc4ed6a6bff70ccd47641134f681fbaab3d629289a6b1777773db245712767",
-    "titulo": "Inflação sobe e pressiona Banco Central - CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDNveWpDZ2MtdUJjcG54Nk1WMy1ZbDU2bUFhWDd2dGNqaEw4NTRENTFYT3AtdkQ5STZHWDNhOVpvWUZvTVEzR0ZqNDZxWWdDTzM0WHFVWEtoRFpCQ3d1SmNGVFpIUkJBeVducUN1eV9aLUliVGRaZ216RDN5bk41VEFqbWhqSWRuendTQ1dyVXBBRmtvUFhR?oc=5",
-    "fonte": "CNN Brasil",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-05 09:04:49",
-    "chave": "42bb103023930b55515d4099b9053dd299127528a6c458e24ab664c1f378338e",
-    "titulo": "“Poder do Congresso” cresce com vagas em aberto no STF e Banco Central - istoedinheiro.com.br",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT3B3aHE4R1llNmtGR3VIZEhVRnZFVTFpZ1ZBMkhYbUMxc3d3Y0J6OFU0aGtzYVBGNHRSUElwUjZPMGxvRXg3ZUFRNmVYbnJkNXB3dHkwM1RlWXVJTDJLSnhoalhEeUhpWUsySEN0RUVTY3VGckZUQkp6dXVhRDJ2UQ?oc=5",
-    "fonte": "istoedinheiro.com.br",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-05 18:28:29",
-    "chave": "5572512cc544d404b1e31920e359e866fb73b0198e1bbab89c158f49259f4120",
-    "titulo": "Boletim Focus: Mercado projeta IPCA acima de 5% em 2026 e segue reduzindo as projeções de PIB | 05/10/2026 - XP Investimentos",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOHNCMkZQVWNaanROLWtMaFBZeHBNUlJJcGEyenBmd1pZOHRydlg3NEt1Tk5LREJYSmdMbEZJWTR4a2Z5UDhSckpzT1FUNzBEcTVFSVJTSjBrUWlfaW1LajMwTkNlMW9xNWZpcXRYQ2ZKcGRmRUZ3ZFc0bnhvM1pXYlg1NVJhMk41YWNITUFjSGExbnpEa1ZnTzJhb0d0elZZekwwU05ZT0ZXZVlUM29GSE1YSnJiTTV6OFhQWHJWZHREWkpYNmJSaGlxSTN2eUNSZEY2T2RrYVE?oc=5",
-    "fonte": "XP Investimentos",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-10-05 18:28:29",
-    "chave": "5a615ec00283e10d8dd4225cd9abd2a69ac908048b760eda64442fce424e4913",
-    "titulo": "Focus: mercado eleva previsão da inflação para 5,01% em 2026 - Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUZMMk1taFcyYjVzdTlLaWVPNEJqTVJEaW1qYV9JZUt1dmtHSlZjUU9uc1ZKSjVvU09rWUdvbFlzUmVuSFVVTWpnT0M3YTZZcHl0VXJ5OElUX1Vnd2hkcF9yS3RyRFpRelNCei1xNWxoUkhYRmJtVW1jYlRRZGl3V3l6QjZzZy1aRURHaVZqX3FLY21QUU5SMDAtUE9hN3RReWtNNURWSXRkc2t6N1ZlbEU4Q0ZPZw?oc=5",
-    "fonte": "Agência Brasil",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
     "data_envio": "2026-10-05 18:28:29",
     "chave": "99c357defad28712905b8ea4a9f7737f8af61f1cd931dec2a1c7e56f42cf7a33",
     "titulo": "Focus: mercado reduz projeção para PIB de 2026 e eleva estimativa para inflação - InfoMoney",
@@ -17223,6 +17142,87 @@
     ],
     "classes": [
       "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-18 22:47:42",
+    "chave": "977bda33b03f1f9a9c556235357390e7bcc534e9b21648c3eec2605f4bc11061",
+    "titulo": "Tesouro quer reduzir fatia da dívida atrelada à Selic em 2027 - Poder360",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEJYX00wTHNnLVkzdzZtN1ljeWZ6UzREaUIySTY3WmZTSkZXNUtFNVVCSnBTaDFvdG9HUVcxRDgtNnFZa00xWG1ZZUpIQkthakxHNzZBZHhscENOZjJpcWx0SENLQmRPRDB3MC12VzFqRE8zWk9Fc2I2QXJ2S2FRdF9wd0wxNUFBRmNhR29sbWdlcERKSWYxbUtUUFpmWnNZM0JWSEJvZV8?oc=5",
+    "fonte": "Poder360",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-18 22:47:42",
+    "chave": "52792e8791fc34fa34545931d2ebd8a3e88b90737238864cbc0b99778378ca88",
+    "titulo": "Ibovespa e dólar fecham semana em queda; veja os destaques da Bolsa - Estadão",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSWRxOG5pTVpUdl9zajB2czZRaHdUejE3VC15OHFzU1BETmVuLTVORmJMNkVSaGkycVU3WGtvbTdaMFJkUVo0cVh3Q3hFaXgyYm03S2JoREVFaXdRd1R6YjgtUmh0aTBFQ0d1a1p3MXlUd01BOTMwQnpPR3RDTjh5OHBDNmoxeDlfNlBLY0RuZGd3a05JRk81VVZRd3h4aFZUc2VrY1ZVNlJYdEtpY1V6VHg2b0ZXbG9jZFJ2WjNTZ0MwYjVrV3VrYzNmNHFDZw?oc=5",
+    "fonte": "Estadão",
+    "score": 11,
+    "tipo": "Oportunidade de estudo",
+    "ativos": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil"
+    ]
+  },
+  {
+    "data_envio": "2026-12-18 22:47:42",
+    "chave": "a2ac06c91de77d86ea72d2c8b9a578b1a8de75d4a6f3937e7b49ffeede578e67",
+    "titulo": "Banco central do México mantém juros em 6,25% e sinaliza pausa prolongada - BNamericas",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1MtamF1WGhidERVdEItWkVpTWYybmlNR2ZHdy1ndDZrUHlrYklNTVZOTU52bmNrU0YzMTFoc1FITWY4OG9NSFZjV000U0V4ZFJhektjY3FYcTc3V0dhTFd0c1JJSTktVHFROE4wc2dKS3RIYm9jcWd2SVY3eGxHZ01ucHdib2xVcERvanp4WGJYVlpkdmE1d2FNX25FREEyUTZRbDM4WGJfaVpQMTRJ?oc=5",
+    "fonte": "BNamericas",
+    "score": 10,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-18 22:47:42",
+    "chave": "996a1e22ebc886f6fb9246c548275d5e2dcb6d73d086fffa0d94fa0550c93fac",
+    "titulo": "Banco Central decreta liquidação da BK e congela bens de controladores - Diário do Poder",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcGhIZjZNblB4Sjg4VGtWMFMyRlRtVWxWOFAwLUx0NENCQm5LaFVQbkIyYkhJaHAzWGtFajc5eVZzNVVGMVVMT1hfUUdNb1dDc2RZUTlUTGkxdWg3RjZYNkM5VF8yQkxpU0o0R09MczJ3WGxGVEtXUVVlUmg5RGR6NFlEOGxKWVROUmdaWUxEYUlDTlFTMVpvWm5kWm1zUklHdWZuQmJjazBZblp2TDdxR2I2UFpnN0dnaS1aQnB30gHDAUFVX3lxTE83djFVbHFmMEszVE5ubHBpaWhMU1BwZWZfczh2Wkt2dHI0UFpLamVRaWtjZko0dk9ZaHItenBZSHBOVzJBZ3VaZldWb2d6SmgwTzhZYmxVU19aQ2JnUWgtX3dVOF9ybzJuOW5uVWtVb3NUSllvby1vTTBXMTNUdXJ5WVA1N2loS2hWb25CM01MbGlGNXRuMTVlQ2lFUGhIX01PaGE4QUdmR1JkLWUzV0JxSWIwN0p3MTdxR2pyaERFVFJnOA?oc=5",
+    "fonte": "Diário do Poder",
+    "score": 10,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-18 22:47:42",
+    "chave": "b66167e1981f03ae059a2eb94e52ea8e4fa0a3cf28342b6e92538aebd1dd92f2",
+    "titulo": "Risco fiscal limita Ibovespa em semana de recuperação em Wall Street - VEJA",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDJjWFNGX2wtRmVLbmRTb2xuOFBFYmlGelZsTjk4aXB6SllFeGJ2NFVoYU9nSktfbEctLXh0cDRXR0hNUXdJSG5OWDluYk1MVXRfbTB3cGtLWU53dXNQRUpTT1dsTFBSWTJGa2xBekFvdk5CS2ZnZGlBLTlWV0t5V1dES3g2S3FIXzNSNTRhVWJmdmh2dkU1Nk05eUZfOGs1Z2Z5d2FJcUJZUzhTN0xmNjM5X0NPRThmMWNGTmtB?oc=5",
+    "fonte": "VEJA",
+    "score": 9,
+    "tipo": "Risco / Atenção",
+    "ativos": [
+      "IBOB11"
+    ],
+    "classes": [
+      "Ações Brasil"
     ]
   }
 ]
