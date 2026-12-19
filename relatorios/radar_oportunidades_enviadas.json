@@ -1,35 +1,5 @@
 [
   {
-    "data_envio": "2026-10-06 15:12:36",
-    "chave": "bc112791b18b51127abd17aa2945dd3f3cf79c65005ab18fa6ade0392594b876",
-    "titulo": "Ex-diretor do Banco Central assume comando da ABBC - UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUxwMzl5M0hrOGZhSm5sYXZvTGU1bDRsSlJFajZpUzFVLUJSb0p3MmpCWE1EbDQtYXFXanRqUWZvb1haeFdJc2EtM25aNVhUeEdsM3V3dUJpOGl1SWpEQThHWFJabWo4QWo4ZWxYSEtNOS1LVkxIWXRXa0JPb0FyVGtubWsxRDRzY3d6VVdBcUdWWkhlVUstXzF2NHlhZW1UWWQtVDBETEczeWpXM3hnMA?oc=5",
-    "fonte": "UOL Economia",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
-    "data_envio": "2026-10-06 15:12:36",
-    "chave": "1e8b2351419dee31a424727f7c3f4dc0514b0d2260270b43f9d5a33f8ee568bf",
-    "titulo": "Ex-diretor do Banco Central, Renato Gomes assume presidência da ABBC - Vero Notícias",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1hxWFBKeFVwdlBDLTctRzZtLW90YzZBWlRTd3l0ejB2d2NMR3dVd2s5X2RCQXJVMTRtQWtZTmpYN0lQbS1VbWNaQzY2NXpqUll4RndfM3k0UDh3aWw1SU1RYjFLTnN3Vl96S3FBWnBhdkhNVlFwOU1EOVJ1b3pvVmNETDl2OWZaQ0xrelhvS0lVTFFLUXlJNWFXdU1RUkRxanZIbg?oc=5",
-    "fonte": "Vero Notícias",
-    "score": 10,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ]
-  },
-  {
     "data_envio": "2026-10-06 20:21:13",
     "chave": "61e35c8532f603e637506dfce24c39362c483c49e41347509d363bd95a2a0791",
     "titulo": "Dólar opera em queda, com cenário político e balança comercial no radar; Ibovespa recua - G1",
@@ -17237,6 +17207,40 @@
     ],
     "classes": [
       "Caixa / Reserva"
+    ]
+  },
+  {
+    "data_envio": "2026-12-19 22:08:57",
+    "chave": "6fc61881208a6b62aa3ba38b4430a63a86b60a9cfe68ee0f31f2509785444e8e",
+    "titulo": "Cadu Xavier promete um 2027 com 13º antes do Natal e IPCA aplicado aos salários em abril - Tribuna do Norte",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUlhFaU93UDhFNEpNd0hvYWJ6NS1FRE13bDRnMkVRTHhQbDRNRXctcGNpc3kyYmlTRVhrZUJyNllSQ0ZQdnhLRkRSaFlwd0ZCdk9MT0dMWXdkb0ZQLUN0cGpqWVExejN4U3pCZFNxc1J2SGZ3SmtFa1dIUUVXMWxPYTZqcVl6aTVyQXpIQVB1RWdEd01LRkJpbnhIcXliT0lGWkhDbGM3di1BOG8wblVpVF9zZy1PMnVzUUJWaDdYR2F4SzZWdEFV?oc=5",
+    "fonte": "Tribuna do Norte",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ]
+  },
+  {
+    "data_envio": "2026-12-19 22:08:57",
+    "chave": "00cac58988d42c78634de0758367df306978418f9fc750f4efa60cdb2f4e2f88",
+    "titulo": "Após falha, Starship pode fazer história com tentativa de captura dos dois estágios em uma mesma missão com manobra inédita; como assistir - CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaFhHNHpvOFM4a0VxQnV3S1VlaThWYjRINGZYdjRYNFVteVhvUG1NTmJYX0RncDJYdng4c09oNTU4dzhZYUJQd1BINDlSMTRQMUNzYlJIOFFUZ21tWV9hZGdXOXZ5WFlCUXJYV0p6SVJVRzhWUlJUTzFvY3pIM1liLTJpYkU1TWNZM21ZS0RYdWVFbzY1R08zR3VkYjJiaUlXOEZTcWFnaV9hMnBXODNxa2cyOUNpdUF3RGJXRS1qLURsbHVOYVl0OGZtUl9xNllzOHZvUjlpNDFjNDRyR1hXNHFxOGZFbVZYSExHZmlRb2t3MzMyTnNaUzh5YXJ4Si0yVmlEVQ?oc=5",
+    "fonte": "CNN Brasil",
+    "score": 9,
+    "tipo": "Risco / Atenção",
+    "ativos": [
+      "SPCX34"
+    ],
+    "classes": [
+      "Ativos Internacionais"
     ]
   }
 ]
