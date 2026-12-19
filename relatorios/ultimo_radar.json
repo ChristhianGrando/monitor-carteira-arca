@@ -1,59 +1,11 @@
 [
   {
-    "titulo": "Ibovespa descola da euforia de NY e fica estável na semana; dólar cai 1,6% no período - Exame",
-    "resumo": "Ibovespa descola da euforia de NY e fica estável na semana; dólar cai 1,6% no período Exame",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CSVBYT2JsaV9HdmR2RHdacXo3WUd3VkZhMWhiZktyajQ4cmwtVWlMd1JkLWJkZkpqM212SDEwMEstbnZET19EVVozRVh1Yl9wNGcyTml3ZTczcHBSbEVzcUFGTVpfNl9wWXdv?oc=5",
-    "fonte": "Exame",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "44906121ca6aa44a05d6d455db638b9e88b005a97b67811b4a2af48fc786cf10",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ],
-    "score": 11,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Fechamento (18/12) | Ibovespa fecha em alta leve de 0,02%, aos 165.061 pontos; dólar cai 0,31% - InvesTalk",
-    "resumo": "Fechamento (18/12) | Ibovespa fecha em alta leve de 0,02%, aos 165.061 pontos; dólar cai 0,31% InvesTalk",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZTUJFY21EX19ZNjd0RHYta0JPZGlmak9OczZNaERHVFZxbGJYdlRGcWNmRlVWUlJ5dmxhQ2pqMlNlZ0UwZFJINXY0ZWJ5RjhfTzFTeGgwa0pWQjFuRFZQWFp4a3IzcmNLWVhGSmxJcFhzQ2dzLVE?oc=5",
-    "fonte": "InvesTalk",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "c843b3de5b948f8b63125ed85e742dd611f6531ed491f12d60a4f0f0f83269b0",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ],
-    "score": 11,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "FII com vacância de 75% prevê ficar seis meses sem pagar dividendos - Fiis",
-    "resumo": "FII com vacância de 75% prevê ficar seis meses sem pagar dividendos Fiis",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIQWJQNWI0Mm9KYWE3U1k4aDNvWkN6U0piZ0QtZ01sem1PSURVQVRINVpPN1Bvel9CNTJsWlZBSGZTc3ZHNG03REhpVUNPOU1fUnE4TnE4MXI4UUJ3LWxiRzFTYTBZdkxvekdRU1RvbTR3azQtQ3dFUg?oc=5",
+    "titulo": "CPLG11: gestor explica como a venda de galpões elevou os dividendos - Fiis",
+    "resumo": "CPLG11: gestor explica como a venda de galpões elevou os dividendos Fiis",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VQnNKclhBQkxUWm1OMExyanVDbXdmWTEzbEhPbkN5WTFjUU9VaFpkZFlaSjgxa3pGRDA2dTRlMEZraC10TXNPamZhUVJOc1htNWJMY0s0RnliQTZNamVWUFFSNWcwTGhnQ2w4eGduNzNwdEIxT1F1emYxWnM?oc=5",
     "fonte": "Fiis",
     "consulta": "HGLG11 OR KNRI11 OR KNCR11 OR fundos imobiliários OR FIIs OR CRI",
-    "chave": "e3153e2d892213db50276f99713d606b3d56775c9b72f2529d0bb949fef9c873",
+    "chave": "923b26bb66a7a8091f957e30de7a0ac0a132cfc484c2f90f916d6e44ddeec1e3",
     "ativos": [
       "HGLG11",
       "KNRI11"
