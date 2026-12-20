@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 20/12/2026 16:21
+# Relatório da Carteira ARCA — 20/12/2026 23:58
 
 ## Carteira monitorada
 
@@ -13,91 +13,83 @@
 ## Resumo
 
 Notícias coletadas agora: 50.
-Notícias novas, ainda não enviadas antes: 21.
+Notícias novas, ainda não enviadas antes: 20.
 
-Foram selecionadas 10 notícias relevantes para este envio: 3 de alto impacto, 3 de médio impacto e 4 de baixo impacto.
+Foram selecionadas 9 notícias relevantes para este envio: 2 de alto impacto, 6 de médio impacto e 1 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Agenda de mercados: IPCA-15 e PIB dos EUA são destaque - Valor Econômico
+### 1. Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67 - Bora Investir
 
 - Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11, KNCR11, CDB 100% CDI
-- Fonte: Valor Econômico
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXpTWktFNGtfTXVUN0tBS2ZxdGVtRDh0ak5lOWxxX3h4XzFYakZWQzlLZk8wNklMU0FiR3ZlNUIxdVBQS1BFb2JxNlRIMWc0dDlId0Q5WGtFN015Nm01NHN6WTJoZTk4cmk0dzE5bW5RczBwNlRJYVZOVndNcm12aUxUdjRWc1Iybm9uVTZhVkRYX0t5S1NPaTdsaU50Qmh2MkJERzJJalhFb1VCenlrStIBvwFBVV95cUxPWUlKaVlXTFJHanh2SVZtQ0ZBRlZoWndRTTFxeDR1YjViQ2ZuTFRWUF9PWmI3dHI4cDNBbHBiTVRDUHlQQ2x1U2FFbFU4QzN1dHRkS25kRHFvUmkzdTBUWmw2YzUyVFg1bGZBaGVLZFA5R3BjQzdOdzFzUXFhWTZvWDBJeXczNURCUlJTQnFOaDZtd3ZwMi1YdS1HRm1CU3N1SUc2YzRXSjRpeDRDU0RCNVZKdGxNRS1FVU9EWWY0dw?oc=5
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: Bora Investir
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUEwQzBOeVFPU3Q0cVdsazhSUlc3Vmd0MHdnNklpcm1FMXVEVTBSeHMzMzlHUVdEUlpvcUYzU0NmMmVGSXRwV2xmaHlSRnVKRkFEZk5IVVItLVRDMFQ0V0lNRVJmVThJUUJfeW1GRUZCb0dNbEdvSWVJeHpGdUNybWJXNWNGWXIwSXNrSTI3eHRja2oyRFA4eGcwSjVqSUhWRWduS1lfWGwwZXVJMXhPa2xQRlFrazdOY0pqeWNDZXBrbjA?oc=5
 
-### 2. Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados - Money Times
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11, KNCR11, CDB 100% CDI
-- Fonte: Money Times
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN25KSFZnMWlSVkUwd0pPMWRLQ3dQMUFuQ25mN0x2V2dlb2JzX1hsb3ZUb01JSnJ2YmlSYUs2cUZBSU5xMVE1QlRkZklkdUxzMF9jTEt2bjc2ZTNUcUc1eEpJZHQzaGRBbHBDWnRWc0JLQ0xqaXN6NmgteTRhUlNmNU9pQU5BMF9TNkFSaDFELWl5elNCODFlLVFCa0ZrWHFlT2ptQk4zVW1pMEE0WEdyTTBnTkpRNXFUejdyd0pUQWhnSUk?oc=5
-
-### 3. IBGE atualiza cálculo do IPCA para 2027; veja o que entra e o que sai - Investidor10
+### 2. SpaceX adia voo de teste da Starship devido a falha na plataforma de lançamento - TradingView
 
 - Impacto: Alto
-- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
-- Fonte: Investidor10
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3RqWXZFVFlWd1g5UEwtdWFmalhqcHVYYjBpdk1jdEFUZS1oR2hoUlpmNURMSE9IbllqV04zOVVtUlp0U0JmbENVTzVoWGZDZXgxTkQzRVVyMVl3WkJlTkVFa29PN1NuLW9UNFhPZHFleVVKY0ZOZEhJSW56Mm9ZWE5JWFdWMkhkVmdrZkpGVGdaS2UwUjVZa2M1dmlIWHZlV3RMYUlkaGtQb09JWVpoZ1R6d9IBuAFBVV95cUxNYkxELXd4LVNTdFc0RTh0bWxWaUstYTFWekt3WlRDc2NCRXZIa1VIWHp3bzlENExGQTAzZS1fSm9XVFFVZWNpOU5XUGpZb19vYjFSZFh4WXJ0RFpXX2JoT2NpT181Vy1kV2hrOWlGS214Q0puRFgwTU1sNVJwYVpveV9FSDhtMGo4YTR5dm1hekhFN3JSbWwxdWp6WmJQaGloNU1RMVF3WE9fdzB4aVVTSkZlVTFKUUxq?oc=5
-
-### 4. SpaceX tentará novamente recuperação completa do foguete Starship - Folha de S.Paulo
-
-- Impacto: Médio
 - Ativos afetados: SPCX34
-- Fonte: Folha de S.Paulo
+- Fonte: TradingView
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZDV0ZnOVVUUWR5aDJ3WkZDejZyQkQ4YmhzRW5EN1RwTDNmc0wwaDdKbk43LURFQkJzYVZ3ME9kUW0wVzQwVFdTS0dsUFBxMEQyWDh1SkFPWVc1aTZmenVhNUxER05jd3kyT1hRVC1WdnBqcTkxSThXMlVxZzhsSGhvVk55bUF5U05MNmdvUVhrdl9OZklfbjFkeVlPY1FZUWRBaG55Zm5aTGlTM3VncDl5Rjk5SGhX?oc=5
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE1qRG8yZ0QtcHRUQlNyQ0R4V29ZUU9hT0FxUlVWbHVObU5FX0JndHZ2YThzT25IcVV0VXRxNTdYd0dMcHFuRlVfMS00Zjdfdi1WS3VZYmJnT0NsbUpoWUFRcU9SV08yaFpaQ0t0dVFRLW5jdVdwcHVB?oc=5
 
-### 5. SpaceX tenta recuperar os dois estágios do Starship pela 1ª vez - TV Sim Brasil
-
-- Impacto: Médio
-- Ativos afetados: SPCX34
-- Fonte: TV Sim Brasil
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQU2xUSTlhT2VYTUYzRlIzLWpCdDhTRkRoTXJmY1hRQnFZaW9QWEQyTlhFemtRbXl4b1hkODEycE1QMkpYWGhqTGRXdVRuSGJXU2ZkUTk5d2RaX1VBOFY1X0J0SnV6dzdCbFg2SVlBUWRsZjJDamhYREwwUkVRbjNCbDRnVWpxVk9BUTFhRkYzaG1GU2U5dWhzUzBqSndpTTI1TmVtM1M3NnNKQzA0b2gtWTdGbERjMEU?oc=5
-
-### 6. Programa e-Cidadania - Ideia Legislativa - Senado Federal
+### 3. S&P 500: média das metas vê 8.250 pontos em 2027 - ativovirtual.com.br
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: Senado Federal
+- Fonte: ativovirtual.com.br
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE5sZHo2WXphdFpxQlJaUTdnVmVrQnpyNl9laThDSFhGeHlBRDFuM3Bxd2JKTUVqNTJpVkNBN3lUTVVZX0paMDdtNkFoWDVtVWluSzlobU9IRDYzLXl6OTFHZzlIeDVSd0JlcE1sdnIySnZaeXdP?oc=5
+- Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxON0RiZ1NIM1JGY0FPa0Fmbm9LU2ViY1A4SlFteko1RlNFRUZ2cGlsMDNicDIxZlhvcGNOSU1EYTczTE42Umx1TU83YXBCZVpsZ083a2xITUFEd1JERnI1OUNrWVAxTEczNGR3ZkoyUzhCS25KVWt0WGdGS2pDVXBENW9Od2h0Q1RXUmFpUk5UM1FIbllzM3d3?oc=5
 
-### 7. Plano de Musk para 1 milhão de satélites pode reduzir dependência de recursos terrestres e abrir oportunidades para o Brasil, avaliam especialistas - CNN Brasil
+### 4. SpaceX cancela lançamento da Starship após vazamento de combustível - G1
 
-- Impacto: Baixo
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: G1
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzNNaVY2Y2lUSUJ6eHZVdjBSQzdFb0xjWENLTk9BRlM0VUVlNVZVU19WNmFmQmd6ck1ZampVaU0tV2xzVjVkVDNUN09FT1FYdmZyaUwzYWsybU1HUnU1aWxWaUZWMEN6UlZZcXE0LVl2a0dnWVBGSmZ3UGVZODZfVWJZa2ZGanpUcmtoNl81RGgwMU9QRTIyWW81RDcwVE8zckV0Q1o4b294V09SbUNpVklIRm84WXpMSkxn0gHKAUFVX3lxTE1iQ0RpZWNkVUltRndtTnFZVzgzMmtnanJMbDZaNnRCcVhqSWFSeVdOWEc4TmxlUTdrN2V4S3NoZFdITUZLT2R0aXJfSFgzSEJzcjJ1YXM1azVONUliUzdYSlBBaVd4WmdWMi1ZdlJwQmp2MXhXSHk3YXByY1l2WG4xZnZyQkhkZEg0R0xqamt3aW1oOEJsT3IwTlNvV2lkVjZ3S2MxQklSdmMzQnVvTE1STlJIdUQ3ejl1blpvS2xNQUk5Y3pVWlh2dVE?oc=5
+
+### 5. SpaceX leva Starship ao limite no 16º voo; entenda o que deu errado no teste anterior e o que muda na nova missão - CNN Brasil
+
+- Impacto: Médio
 - Ativos afetados: SPCX34
 - Fonte: CNN Brasil
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMikgJBVV95cUxOZDZtTXhpTW5MTlBMdUZuQ1EyVEVZckcxMU9UUWZ6bWR2akd3VGRpWDB4eFhBQU53V2FPQnJGN3FkVHZBenM1ejBGYWVxdTdENG0yMmdsMlNLODNvOTRRMDRpMEV0Uk5YY3R3M1h1S2RrWnI4Mmp6NEJPMndMVHdXS1pUOTUzbHZsNmRkcUVHOXdxXzdieHkzX1hpLVEzNnd1MExvZzUtNm1sQ054N0RKbFR1THlYMmxFZUlGbnNza1Z5WTFQRjcyNFU3dW5DX0VKQndWRTI0U1k2S0QxWHJfMkExRWxlSHVBQXd2SUphTnJwbHMyWHJocXAxNC0xbXNqUll2ZUhUY1pJWC05M0pQNW5B?oc=5
+- Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMnF0a1F1VmhmSndOcGVNRmZsSGtidU81ZDRwc2JkUGQ2bWJ4Mjk2NmlQa2NIQWw5YVc3OW1pN01DSFljaHJ3aVVMZnBfMnc4cVNqUWd0bFNYdWREWXh2ckVxeGhQQUNFSWsteEFsWkFHa3FkemxEbkJTb1RSRGJteWMxNHJIMlJSUThCR2hzTFhMSFpGZ2JZY1k3bENjM3c4NzhFOURnbzNaLTEyS0tSY2V2czhWVThfc0ZuU081S3hISFpfUG9vTDJLVGNxbEF4RUV6ZjRLdldlV3lIWVkyUmRtQnFUT1ZVZUhZ?oc=5
 
-### 8. Rebalanceamento de índice internacional afeta FIIs HGLG11 e HGRU11 - Suno - Investimentos Inteligentes
+### 6. SpaceX interrompe lançamento da Starship após detectar vazamento em foguete - Metrópoles
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: Metrópoles
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUpyMnhXOHNMZzFCcnZFT0tueTUtRUp6cndZdTllNE9Ha1otUm1SUzREdVFsWVByZ3ZZbnNMMDU2Q1VJelowa3dVcmdmY0kwLW5lSnBpVmsxU2t5NENxbm5Oc1FxTjEtM21iRGF0c09NUzN0TVFnNGFyLUI5b3k2ejFoNDBTZlZCcU5aNGthdG9jSEdydEFTYzJHREkxbXdudnBKUmhDTXBpUFVa?oc=5
+
+### 7. SpaceX adia lançamento da Starship por vazamento durante abastecimento - Poder360
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: Poder360
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcExVX1BmWldNTnVuVko1bzBXSmRQdXFlZmRkU05WT1l0ZTNfajRtWlZNRktmcHFIN19ORWJvSGladVM0cC1Kb0FjRFd0aXFndGtKcUZhR2NrdEdQQWEzbElaY1lBTGtvUjNJWmJXRXlBVE9XdXBpc2xqR0NHaG96NnpZVjdSQ0VPaTNqUGhzZFJPMWhwUHBmcHpaQ2hycVFUUUxuWkNMdXFyMGRWZXhyRG52UkNmNUI5TVhr?oc=5
+
+### 8. A SpaceX se prepara para lançar um novo voo de teste da Starship, o maior foguete já lançado - Times Brasil | CNBC
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: Times Brasil | CNBC
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUHltRC13dlZrM2VLbTdDS0hyWFlhTEJ4elNaWDlGUWhUcUt6WmJUV3hIU1JBX3JXZ0xTV0c4VXVDREhwRUVkZ282WFZ5OGlUdnh4eTRuYldaQVRIc1Jyekw1NUNVSGR4QjNzMDY1Um9iZlMydGhnajR0eGRMRFhwT0ZWMVJvaTRqRi1VaDM0My1NaVlOTXJqUVlDMy16YldtTFAtaWhUUm51X2R5M2ZVWGRhUDVLUGY0WHZaRFVudkJfeDhZX2d2ek1Ocjd2dHRJdGRhbXhRVlE4ajZVaG95N0p3aDFNbnRyOW9iZy04YVRhZ2c?oc=5
+
+### 9. SpaceX adia novo lançamento do maior foguete do mundo após vazamento de combustível - VEJA
 
 - Impacto: Baixo
-- Ativos afetados: HGLG11
-- Fonte: Suno - Investimentos Inteligentes
-- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
-- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQZl90RlFRdENZd1k4bmJzV2poRUZucU1LTHVRTE5rdUVlNUVqeUlkTkhlS3hpZEZqQXhCTDBYdW5IVHVWRDFPd1d2UlBkX1BjNnpNVFNfWFpFa3kxemp5RUx0WDFZZnZwVy1XOTROT2ZEUktyOFBmVmY0Mk93bnV6Y0c2WW5qR2xDTWljalN4YWZOT03SAZgBQVVfeXFMTmFmdGo0MU1RU1R5V1JzalpTeTZYWUUzZnRBT0JDbFp4YWEwRHg2aUNaSzdVOFdwdTA1S1YtQ3I0WmNsTUVrUnZqM0FfZVRGbWRrRHpQeFE1ZEdmUHhZRzF4emdCWEYzemtUaHdkZUZ4QldkSnJVSHEyeTR3UDRzc2lnaE1GTjdBUDYtb19xUHRsVFFOVFBkZGU?oc=5
-
-### 9. SPGM11 lança emissão de R$ 28,6 mi para projeto logístico - Fiis
-
-- Impacto: Baixo
-- Ativos afetados: HGLG11
-- Fonte: Fiis
-- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
-- Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxNS00xbC1QbTZrUGVUY3BEZXdBd2pKdEZ2aHB2aVozSVE1UDMyYWxBWENTMjNxNlFSeWZ5ZzBDRTRtUnFnemQwZHRQZ0I2RWVRUExmLVRpS1AtWmZPNm1ucnBQUzJwQW5lYjVZY1BTMVJpa2RnbFJ1aUZjUVlWZVpnZzNBRjVxUTQ?oc=5
-
-### 10. Banco Central piora projeções e espera cumprir meta apenas em 2028 - Valor Econômico
-
-- Impacto: Baixo
-- Ativos afetados: CDB 100% CDI
-- Fonte: Valor Econômico
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeERsR3J6enB4cEMxbjZMcmh4NVZQYXNPV0hqSjF5X1dfUklEbFU3bWVnYlFtbXNQNHlKWmt5NWRTc25CLS1PR1pJa3VFazNzT1ZfZTdDWENqRC1FcXZzZkJZZW5lQ2l3RklKVTRKNjZnZENUNVdxUng4cTNpSk5BUDc1UVJscm1WWDNxcnI0Q1YwRlREX3VnY01faVZjcEZOUTZ1MkVQWjg3ZHNYdTJsTWtXR1VGTllheW5Ia1g3R0hVUdIB0AFBVV95cUxOT1NvUDI2clVzcm1oS0xwVExtbjFNbTUwTGYzUXFtQnB4STZONVdoQXR6LXBZM3RVc3VVYlVYb0xJQjZkdGZlOGdjbFJpYW9VZkpVVWh3YmlZdkpHLVZtUVlGM2RtOHl2X25aMGdpWjd3UDItSzZiSU9GNFlOQ3Zmc3h4ek52eGVrdkVHZlBqel9xMmlXMnhxZWdfS3Jod3ZUcWJuV1BHaTFUY0tGOVNaTzhDdEN0bGJkZXdmTzktU1hWaUg2dHVkQmZBNm9jZkpk?oc=5
+- Ativos afetados: SPCX34
+- Fonte: VEJA
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQTmJfWkdMSGZUQjBkX0E0TkhaT3Z3eEZ3LWRoMU13OURjMVNzZnIzWm1YblJkaW1zRm54UkNTV3VEcXA1WW5jN1E1UkNlUkZpYms1RUZMc0ZFZU96QV9PNlNqRG9PM0pvbG9yemRodUFuOEhIRml5X01qeTFtMU5BTzBtb3hwUElMN1lzUzJyMXkwNzlmQ19wZGszR0t3QWNJS1VNUlBxVWc3cXltN2pnV3RsYjF3MUE0U3c?oc=5
 
 ## Conclusão para o próximo aporte
 
