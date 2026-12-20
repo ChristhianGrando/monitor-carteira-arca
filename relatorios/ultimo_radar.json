@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "titulo": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque - Valor Econômico",
+    "resumo": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXpTWktFNGtfTXVUN0tBS2ZxdGVtRDh0ak5lOWxxX3h4XzFYakZWQzlLZk8wNklMU0FiR3ZlNUIxdVBQS1BFb2JxNlRIMWc0dDlId0Q5WGtFN015Nm01NHN6WTJoZTk4cmk0dzE5bW5RczBwNlRJYVZOVndNcm12aUxUdjRWc1Iybm9uVTZhVkRYX0t5S1NPaTdsaU50Qmh2MkJERzJJalhFb1VCenlrStIBvwFBVV95cUxPWUlKaVlXTFJHanh2SVZtQ0ZBRlZoWndRTTFxeDR1YjViQ2ZuTFRWUF9PWmI3dHI4cDNBbHBiTVRDUHlQQ2x1U2FFbFU4QzN1dHRkS25kRHFvUmkzdTBUWmw2YzUyVFg1bGZBaGVLZFA5R3BjQzdOdzFzUXFhWTZvWDBJeXczNURCUlJTQnFOaDZtd3ZwMi1YdS1HRm1CU3N1SUc2YzRXSjRpeDRDU0RCNVZKdGxNRS1FVU9EWWY0dw?oc=5",
+    "fonte": "Valor Econômico",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "6eb5e6edb2b85f8f9f326aeb0f81fbf91c57f867e88800e578c60febe8013af1",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 13,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  }
+]

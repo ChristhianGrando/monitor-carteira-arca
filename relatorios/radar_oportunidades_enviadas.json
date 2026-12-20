@@ -1,23 +1,6 @@
 [
   {
     "data_envio": "2026-10-06 20:21:13",
-    "chave": "61e35c8532f603e637506dfce24c39362c483c49e41347509d363bd95a2a0791",
-    "titulo": "Dólar opera em queda, com cenário político e balança comercial no radar; Ibovespa recua - G1",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44N0lESXlXc1lfdml1Sk9aM2dKMFRDU2FzQllETXRYdkZ4NFRlNVRlbWNYdmFjLS1EZ1hfX0FYVmlfNE5mR3FvRl9ZVjhkc1VneFI4VmQ5YTlGVE9fanRDTW5JVTJfUE5icWNGWFljbV9LdmVnTVRPZNIBhwFBVV95cUxPNW80UHpBYUxUUnNhOGVTOER4X29VTHI4MGtSTm8yUkVCT0I5RWlTbjFkaEpMSjRMQXpLaldFcmRIdDduZTRvNHVjcElLWERDazNOR0VDNWpFWFZWRFNsSFdQVVl5MFNrVFZGVGxoMlQ5QVhpQWRNSmZlVktCZy1UbGNIbVlTU2s?oc=5",
-    "fonte": "G1",
-    "score": 11,
-    "tipo": "Oportunidade de estudo",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ]
-  },
-  {
-    "data_envio": "2026-10-06 20:21:13",
     "chave": "096110db58e56b2fe343f42ffdd32cb2ab21a027d216ad51114ba843e299b3b8",
     "titulo": "Ibovespa passa por realização de lucros após rali eleitoral; dólar cai - CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFY4WHRSUEM3Qm5FYWdDZ0Y0bUpRVlUzQnZLc3pJSFluaTJiZXNRU3QtTjlHenZXazI3elRSc1hNVUd3Ymo1aUNreVRiNm9NcmowZkowSFg3d1JpQ2JLSFdpSGIxa2JVRVozcjVwV1NRcGRSY1RhVFJXZ2lDRnZ0cW9ZSmZWOXJ2R05aZWVrYmtnRk1aRkVKaTRvcUNZajRSM1Zn?oc=5",
@@ -17241,6 +17224,27 @@
     ],
     "classes": [
       "Ativos Internacionais"
+    ]
+  },
+  {
+    "data_envio": "2026-12-20 13:19:41",
+    "chave": "6eb5e6edb2b85f8f9f326aeb0f81fbf91c57f867e88800e578c60febe8013af1",
+    "titulo": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque - Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXpTWktFNGtfTXVUN0tBS2ZxdGVtRDh0ak5lOWxxX3h4XzFYakZWQzlLZk8wNklMU0FiR3ZlNUIxdVBQS1BFb2JxNlRIMWc0dDlId0Q5WGtFN015Nm01NHN6WTJoZTk4cmk0dzE5bW5RczBwNlRJYVZOVndNcm12aUxUdjRWc1Iybm9uVTZhVkRYX0t5S1NPaTdsaU50Qmh2MkJERzJJalhFb1VCenlrStIBvwFBVV95cUxPWUlKaVlXTFJHanh2SVZtQ0ZBRlZoWndRTTFxeDR1YjViQ2ZuTFRWUF9PWmI3dHI4cDNBbHBiTVRDUHlQQ2x1U2FFbFU4QzN1dHRkS25kRHFvUmkzdTBUWmw2YzUyVFg1bGZBaGVLZFA5R3BjQzdOdzFzUXFhWTZvWDBJeXczNURCUlJTQnFOaDZtd3ZwMi1YdS1HRm1CU3N1SUc2YzRXSjRpeDRDU0RCNVZKdGxNRS1FVU9EWWY0dw?oc=5",
+    "fonte": "Valor Econômico",
+    "score": 13,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
     ]
   }
 ]
