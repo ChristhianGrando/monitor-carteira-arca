@@ -1,11 +1,11 @@
 [
   {
-    "titulo": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque - Valor Econômico",
-    "resumo": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque Valor Econômico",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXpTWktFNGtfTXVUN0tBS2ZxdGVtRDh0ak5lOWxxX3h4XzFYakZWQzlLZk8wNklMU0FiR3ZlNUIxdVBQS1BFb2JxNlRIMWc0dDlId0Q5WGtFN015Nm01NHN6WTJoZTk4cmk0dzE5bW5RczBwNlRJYVZOVndNcm12aUxUdjRWc1Iybm9uVTZhVkRYX0t5S1NPaTdsaU50Qmh2MkJERzJJalhFb1VCenlrStIBvwFBVV95cUxPWUlKaVlXTFJHanh2SVZtQ0ZBRlZoWndRTTFxeDR1YjViQ2ZuTFRWUF9PWmI3dHI4cDNBbHBiTVRDUHlQQ2x1U2FFbFU4QzN1dHRkS25kRHFvUmkzdTBUWmw2YzUyVFg1bGZBaGVLZFA5R3BjQzdOdzFzUXFhWTZvWDBJeXczNURCUlJTQnFOaDZtd3ZwMi1YdS1HRm1CU3N1SUc2YzRXSjRpeDRDU0RCNVZKdGxNRS1FVU9EWWY0dw?oc=5",
-    "fonte": "Valor Econômico",
+    "titulo": "Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados - Money Times",
+    "resumo": "Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados Money Times",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN25KSFZnMWlSVkUwd0pPMWRLQ3dQMUFuQ25mN0x2V2dlb2JzX1hsb3ZUb01JSnJ2YmlSYUs2cUZBSU5xMVE1QlRkZklkdUxzMF9jTEt2bjc2ZTNUcUc1eEpJZHQzaGRBbHBDWnRWc0JLQ0xqaXN6NmgteTRhUlNmNU9pQU5BMF9TNkFSaDFELWl5elNCODFlLVFCa0ZrWHFlT2ptQk4zVW1pMEE0WEdyTTBnTkpRNXFUejdyd0pUQWhnSUk?oc=5",
+    "fonte": "Money Times",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "6eb5e6edb2b85f8f9f326aeb0f81fbf91c57f867e88800e578c60febe8013af1",
+    "chave": "ef5606d67a27cdfaa96f01cb0f8c5c7d727464f437d03198e4de800a6575d3f3",
     "ativos": [
       "IBOB11",
       "WRLD11",
@@ -25,6 +25,56 @@
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
     "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "IBGE atualiza cálculo do IPCA para 2027; veja o que entra e o que sai - Investidor10",
+    "resumo": "IBGE atualiza cálculo do IPCA para 2027; veja o que entra e o que sai Investidor10",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3RqWXZFVFlWd1g5UEwtdWFmalhqcHVYYjBpdk1jdEFUZS1oR2hoUlpmNURMSE9IbllqV04zOVVtUlp0U0JmbENVTzVoWGZDZXgxTkQzRVVyMVl3WkJlTkVFa29PN1NuLW9UNFhPZHFleVVKY0ZOZEhJSW56Mm9ZWE5JWFdWMkhkVmdrZkpGVGdaS2UwUjVZa2M1dmlIWHZlV3RMYUlkaGtQb09JWVpoZ1R6d9IBuAFBVV95cUxNYkxELXd4LVNTdFc0RTh0bWxWaUstYTFWekt3WlRDc2NCRXZIa1VIWHp3bzlENExGQTAzZS1fSm9XVFFVZWNpOU5XUGpZb19vYjFSZFh4WXJ0RFpXX2JoT2NpT181Vy1kV2hrOWlGS214Q0puRFgwTU1sNVJwYVpveV9FSDhtMGo4YTR5dm1hekhFN3JSbWwxdWp6WmJQaGloNU1RMVF3WE9fdzB4aVVTSkZlVTFKUUxq?oc=5",
+    "fonte": "Investidor10",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "eb71fc8a9582549198d4d84b2c0ba225b22afeb6ec51073198b57dd2f2355f08",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67 - Bora Investir",
+    "resumo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67 Bora Investir",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUEwQzBOeVFPU3Q0cVdsazhSUlc3Vmd0MHdnNklpcm1FMXVEVTBSeHMzMzlHUVdEUlpvcUYzU0NmMmVGSXRwV2xmaHlSRnVKRkFEZk5IVVItLVRDMFQ0V0lNRVJmVThJUUJfeW1GRUZCb0dNbEdvSWVJeHpGdUNybWJXNWNGWXIwSXNrSTI3eHRja2oyRFA4eGcwSjVqSUhWRWduS1lfWGwwZXVJMXhPa2xQRlFrazdOY0pqeWNDZXBrbjA?oc=5",
+    "fonte": "Bora Investir",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "2a112b7cb3a276ef997f704d8062ceacffbd5c27cf952ea9703f435406184059",
+    "ativos": [
+      "IBOB11",
+      "WRLD11"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil"
+    ],
+    "score": 11,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar"
+    ],
+    "tipo": "Oportunidade de estudo",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
