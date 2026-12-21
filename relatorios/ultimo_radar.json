@@ -1,11 +1,65 @@
 [
   {
-    "titulo": "Preço da ceia sobe 7,7% em 2026, supera IPCA e filé-mignon é o vilão - Sapicuá",
-    "resumo": "Preço da ceia sobe 7,7% em 2026, supera IPCA e filé-mignon é o vilão Sapicuá",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkU2ckZqemlmdjVMekZQYjJJSlBBQWtKOHBkVnNuMkxUeXcyVnVJMi1kVWRHY3lld2R6YXBkWGxZVHhmcE5wSmgxMUtzNlk3RlVmUGZPd09VNFlVNGQzZ2NBd3FNWjN1Q2VnVmQtbHdVZ0xiTjJxdV9WX3RpNElMSjlGeFBPTU9BdDBINXFfVjNZdlBScHVB?oc=5",
-    "fonte": "Sapicuá",
+    "titulo": "Em semana mais curta, PCE nos EUA e IPCA-15 no Brasil concentram atenções - XP Investimentos",
+    "resumo": "Em semana mais curta, PCE nos EUA e IPCA-15 no Brasil concentram atenções XP Investimentos",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2RRVmRtVDFOT0VfeWl1bUdYN2ZfVEdnVHN3RHJTSzBMdUk0bWx0THo4VG1nbnFFTmRjdS1jSkNMak1OOWpUUGFucHU2aEJfVVNVcy1jc1NVYWVjNmNUUHFwdHhycHV3cmVmOVgzY2piOVZBYm44VncxUHlONktuMkVKNVJzQ2huWWktME5MMEptX3Y2bktwOUtKN2RjVmdaTC1raEJEX0cyM0NCQzdlSndVRllOQQ?oc=5",
+    "fonte": "XP Investimentos",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "ce78b5aa3136f0c274117cb989d9bbf17a8a0d0f051f4a516ffba1ea2f46014b",
+    "chave": "5a711bc798d01bd58c8a30f4be212586f3a293a2c306ca4788ee3cda34530488",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 13,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar - InfoMoney",
+    "resumo": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzhqYUFEdnlnaUthek5Zd1MxM25xel82NmRjWWZ6cThCUC10UXAwVGxKdTBLVjFEWkU0MHk1MlZ0Yy1TdEZYeThNdWt6S2dPZjJCbXVpcXhiVlFYUmFmTTR6NTZXcUNZQjBSdEtqVm1lZEF0NjVXRWUxTVNwQzhNbXRaS0ZXWkdBSWEyQ0JrNGhJQ1F4RkNFZ3BCR2dyR2F2aFVEa2YwVEU2QW5YMmNzR9IBtgFBVV95cUxNeHdoMWVaeG5hTF9vU1czM0xaS2FkTjA0RElrR2FweXFLV0FycFpmRkljWmV4SXdPR0NBUmF3SzBVUzJNZWpiTWdXSks5eWdhUHhKbmdhcnYzZ2p3SjdKaGJNOGJFTjFTS05vRDZDOG9Qak1zbHFoM25xTERpcE5WRmFrM1dlVnF6bnJYMDdIS2pXSEdMRmJaemh4X1Q3Ni01YlhJRU5mcGVwSE9LWkd2S3dqbFZuQQ?oc=5",
+    "fonte": "InfoMoney",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "b04d38d67cc70692275d89b4188c30d2f2785fba6e17b6fe0f839a63328aae19",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Selic a 13,75% e juro real perto de 8,5%: quais os melhores ETFs de renda fixa? - Suno - Investimentos Inteligentes",
+    "resumo": "Selic a 13,75% e juro real perto de 8,5%: quais os melhores ETFs de renda fixa? Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUF9HZ0VmcHpvTEpLZFlnTzJOdDZ6QllfazJ5U2hySkd6RFUxRUl1anB5dkMyYkRMRnA5V3VFX2Jmbjk1bmlpWDZpaDNMT3JudldPeXgzWlNIR2cwQmphak5vTG5NS01CRGdiMGQ4ZGhyWVBqMlZ5cFhTR2czblRWdzNkSnfSAYoBQVVfeXFMTmNLVGtPMW04U0ExQ1htaUZVRThzQURod251QXFxSllZUFBDNWJ5bW5INTdfU1cwTEVXMDU2aG5UTlZWM2FhRnFIeGZXSGZ2c183RldkbXVHRWJSNU9iV1JuQ3JmQXZqSzRaZTFLcm5taEplSGMwMWZycXV1dFgxWk9MWFJXTjJuV2ZR?oc=5",
+    "fonte": "Suno - Investimentos Inteligentes",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "8a6167b9932d2c17c6354cc5d5f811db7b3ab25e94680e7c6eaac8bc24329a9a",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -26,24 +80,55 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Ibovespa abre semana de Natal de olho no Focus e sob risco de maior volatilidade - Estadão",
-    "resumo": "Ibovespa abre semana de Natal de olho no Focus e sob risco de maior volatilidade Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3lwbXZLUkV4WXV2aDJOMzdwMXJQVFBub0RGUWpXb2M4dDlrT1NUd3FmNFg5YlJCQXdzQ0I2Y3Q5SDcxcmpJMkkydU94RUlCU1c1dTFqY2pydzZTMFZmdU1mcFNWSmc2aE55dGJJd2ZJUDVzR18ya0QtYW10TkF3NGNvUWdYZy1PX0FGYjExQ0d0N19jNDh5NFh1VVB6dG9CX1htMnN4cUV0aU5wZUg4NWhyMmFUNVh2WTNVNjVjalNRXzlYRU9ud1p6ZWNOdGE3ZlFvM3JR0gHbAUFVX3lxTE9hOWM5bE0zQk9EcUdlX2NSWTNvQ2J3eGYzNU90S29sS0gtZ1BrYThVWmZFUDBVck5fZXlYUjdQdEkxYmZqTV9ZT1p3b1RvUGltWTYyLUQxNklPMGxMa2ZtV1Jpa013d0dLSmhyX1BienVZX2c4cHBJOFJxcXJuQ2wwcm9GdTJ4RG1LWDhDbGpPV0x3ZXZxOUNZMTJ1eVdfdHJaNEdZd0ppWHlLY1dJdXJLTkYxalo1VDBhR3RXZ3VVRzdpcWVqYVdwNkxIZEFXU2FTT1V2YjJGajl4SQ?oc=5",
-    "fonte": "Estadão",
+    "titulo": "Mercados hoje: IPCA-15 e Reforma Tributária são destaques em semana mais curta - Bora Investir",
+    "resumo": "Mercados hoje: IPCA-15 e Reforma Tributária são destaques em semana mais curta Bora Investir",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMlpyNllCc3V2MUozNmlFc1Vla090cjBrMURRTnplTTRDbExFcmdpLWJlcFg5aUY3NFNoMXhJUHBmLThMWVZIa0ctSWxCMVFXZHFTb1NpUWVfSGJnbEdCTnhlWWc5Mm5OeHRkT2hjMVNNR0tzZnRxNmFWUTJCbEthUXhSMUY2T3ZBTlllMjlhRzBfZ2pxXzQtSVMxQ3pjVk4zSmZHeDlBdmswMDdod09fbTBINENXTjhUMnBmRTdGOHdyR19i?oc=5",
+    "fonte": "Bora Investir",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "bb8951515dc69de0ec6af3e07526601e13238f860e20a9e7125f66b4a6882326",
+    "chave": "5c87a981f9e072fd3430d361160fd948a23d02345d030a4f074f6c2295c70439",
     "ativos": [
-      "IBOB11"
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil"
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
     ],
-    "score": 9,
+    "score": 12,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta"
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Risco / Atenção",
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Ibovespa sobe com reforma tributária e inflação dos EUA no radar; dólar oscila - CNN Brasil",
+    "resumo": "Ibovespa sobe com reforma tributária e inflação dos EUA no radar; dólar oscila CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckZldEQ2SnhWLVEzS3R0cmxJSVo1amRoNHg3R05tNEhPYldYbkJxV1dOY1M2VWdYTGU5QTh1UGhFSDVRVDIwTlRMakpnWjFCVmtBMVdrLU1EeDlGZzdhT2dtNDktMlNvZ0VWaFBYbE9MMVg3ekJvWDBTTTdJcHZXcmhNWmx5SDdSSVJoMXAzUmhRVi1YY2xsdjdKN0JOU0hLZzBVNWJR?oc=5",
+    "fonte": "CNN Brasil",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "1010c03bf91ee877b740e666a23e75c0a96e55cb84523bc3d50a1a2d6cb9329c",
+    "ativos": [
+      "IBOB11",
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Ações Brasil",
+      "Caixa / Reserva"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
