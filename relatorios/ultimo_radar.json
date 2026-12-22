@@ -1,115 +1,101 @@
 [
   {
-    "titulo": "Dólar hoje sobe a R$ 5,667 antes do IPCA-15 e do PCE - ISTOÉ DINHEIRO",
-    "resumo": "Dólar hoje sobe a R$ 5,667 antes do IPCA-15 e do PCE ISTOÉ DINHEIRO",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVelBWMFNzWXN5QkNybU1ySEJUdlNmcl9PaTNwektvd0JGZmRtUWtpb2cyN1JWQnk4amRlWFJMcGhfVk45RDQ3LTg0MWZFMnR1dVZBUm5fM2tCUGVoUEhpaTl0YjhwX0NGdjluWDM5dw?oc=5",
-    "fonte": "ISTOÉ DINHEIRO",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "c26c84f580575046350b9b9552d7d9c6b0bb4e04760a305829cbe6568f137b42",
+    "titulo": "Banco Central e Fazenda nas mãos de banqueiros é compromisso com ajuste fiscal. E os juros seguem nas alturas! - Auditoria Cidadã da Dívida",
+    "resumo": "Banco Central e Fazenda nas mãos de banqueiros é compromisso com ajuste fiscal. E os juros seguem nas alturas! Auditoria Cidadã da Dívida",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWF5Z1BjcXl2MktuUkU1S3VFQU9TcHY0bk9rUmF1NHFSdDQ0UXBRNG0yOVY5bFp6MllZbjNYWXRVQmgzVzdvQXVzVnVyazU1RFh0SWNuLVVmVFdLbVVJajFocWNmQ0RJQy15bU81SjFFRXVwRU9YREMxTl9ObmlsTThnb0FZenVTc1VpWTBCemhEbVlGdXNBVEw5VkhDdjBvMlJQN3EzbWx2YzJHN0FXYnZveGRmbTZpbWg5YUV6ak1VWUpsY1hWdjcxZUJlSTR1X1ctazNDYm9WaEt5N3U0RGhqZw?oc=5",
+    "fonte": "Auditoria Cidadã da Dívida",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "aa61f2f64b6d5c4d93d8e355c76daa0bc0b153a920845999ab210b1afe4eea53",
     "ativos": [
       "IBOB11",
-      "WRLD11",
-      "KNCR11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 13,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos - Exame",
-    "resumo": "Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos Exame",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTExd01XOHFFUTEzMV9RbmlKYzZ2UzRTbndMVW9XQkI1cm1USzZvMkpyY2ZGdXpuWG5zYTliaEk5bVpNRGZTbmdlT1BNVlVFTnlNWWdSRWg2REtnWWNyZ0RpUWlweXBQQ0Vhd2c5RlNMSEhtUVl0ZnpYQWZiQjZEZHNSdEU5VS1zYVc5aWNaa3dvQVpIclpybnN4LVdocUhWSmxBcFJPV2JyeDdXZE02NFdQdXN1UXhaNnRpU1paWVJlc0JZMzlTVw?oc=5",
-    "fonte": "Exame",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "6b8c1973fd49f284fc1c72bebdbb9dc95bbdd90f4158d1248fed233316de9f72",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar - Portal do Agronegócio",
-    "resumo": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar Portal do Agronegócio",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXlWZHFEcno4QkVJRVF0VEJCU2FhbFFuMlN1SU50ellPbi1xdndKckVfYXBrc2E5T3huSzhMZXh6QUdzZ0VydHA2T3ZTTnF3a2s3LUZRc1hnak41VTJMTy13ZDRrc2o1cUhRX2Y5SVNmeThaRmhKdVNHZnotdDBQdnN3c2RJRG5BTGhjZnVaWXNTeklTZkN4V1lHMEVWZUtyRXhuaFBPWTlpQlNjajhvZWJRWXV2XzBQOW1lQWYyZnhFUXBVcHp4ekNoTWp5aWwyd1BpcEloaUdaLXpwOGxqNHhCdG5MOWFscHA4?oc=5",
-    "fonte": "Portal do Agronegócio",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "46e68f5460a53d5f02f86e156a52d3d2935d5cd6e4a894063198e6e5595de4ad",
-    "ativos": [
-      "IBOB11",
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
       "Ações Brasil",
       "Caixa / Reserva"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,65 - Estadão",
-    "resumo": "Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,65 Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3RBQVdjamN5UHE0RGhORTJxU0JvY2Vsa3E4VVliX19MYllmbXF5dERjWFIxV1llSkVPdWlTb0hjOEt5Nm1UZW9lQnRGQkhXc3pYU01TTGctX3Vkc243NmJRd0gxendFSS1kOFZfWXg5ZlIxeEhKcGxPVFlSNE9nSmRtQkExNjBEcEt2N2RYQmM5MFBVVi1nbFZZU1pzVVU4REpqYzNSVXBnVUhzSHB2TWtzWG1XMDV3V0xucDZJLW9MSGE2Tk9SV3dfOElwaXhaZl9xSGZscFM0QmNlVTlsZmU1TkdqQdIB6wFBVV95cUxOMEdfV2c1enUwNTB3d2hreGhwUDhfb2w1VF9fY3A1RWY4YWVOTUVNSTV5eWFCakVqeVB4aURtRzhCNUhBRGhXdnV3dU8tTEtyQnZuOE1YcG42N1FBTWpUdTY0N0lHYTBVRFdxbG5Wb1Jfb0RSY2dBUnFCYXV1MnVzRGRjOHpaRUpnbC00NGhyVHpITzF0LVRLMTVKQnJtOGp3bkJuLTdsSG9NbHNUenlZdE5zR0ZWRW9PYnNFbFFWMVF3TDVxWjdXWmlhWWpoOU02b3BSWWlxZTlkWVE4NnFGa0JYZU93VXNqYmNJ?oc=5",
-    "fonte": "Estadão",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "3c7ca450b7f2256ea17012b2280db2c29ae4874989fcdd3850d43e50016cd927",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
     ],
     "score": 11,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Oportunidade de estudo",
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Banco Central reduz pela metade previsão de crescimento do Brasil em 2027 - Gente Seguradora",
-    "resumo": "Banco Central reduz pela metade previsão de crescimento do Brasil em 2027 Gente Seguradora",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWJSQ29faDFibTAtY0VZeFZZVlhPTUFuaDhfZVF3Nk1od3lYdHlzLXAzaFJEMjI0cWJBX3I1UTIzOE9hNlV2RHYxMDU1azBOMzFwSlB3Z3Z4U1VIUy1RZ01rOE5YOTR5OVN4cjliZG9ScS1Od29yb0puZUpEaDNMNE4yVWQ4MUpwVkJZazFscHYxa3RXLUVkVUZPOEx0aDVpcnN5RjBmYVA?oc=5",
-    "fonte": "Gente Seguradora",
+    "titulo": "Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon - O GLOBO",
+    "resumo": "Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVhCVXduVmR4b3QyZEhzbnZnSkdKcmVmbEIyXzNDcEdQODI2UHlqbnVGQnA3NFBHTW5TaG9uME0yOVpfQmVzRzh6V29QZkJCNmNhU244d1JSdl9xSklPOHl6OU1ublFRbmZIVVlmMkc2cWR5dDRWUXRJdGgyaUoyRENqa1FSR2lodWY3cXd3Zzd1UUFGYmdUREU4aC1RV01wcGJYb0o2Q29ZejhDZDlOLUZKVUExb1R2SlpvamVhTmVOZUpyQXNOcV9DUjRsUdIB3AFBVV95cUxQRzRXUW9QVldsNTRKSGdYM3FvUWxoSHhVUVJGejlzcWFXS3d6R1pDY0h2bWxoTkJzczhkdTVXNmpJbFRpNUFxWnJBMW9vTXBUcnQxNzdaRDZXSEJSUTdiVVJva1dxemlva1BEazRpb3lfd01JaW9EQ1VkSVR4dHJmV3pfR0VKNUNZRTlJcG1Xa1IwcGhETjg2OFMxa0pDTHBJOEdfM3k4ZVVhRjZzTTJDbjhQVEROYmpoRDNzeW1tZ1VvMEh0SXNSOWJ3QW91eW02VlE2MTdpdFJtUGNM?oc=5",
+    "fonte": "O GLOBO",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "c1d5af7a18c2bbe970709f49e27654d17d78a41d37e566fde0cb5cc7dd37d705",
+    "chave": "9159e658cd53cce4d47bdb1b79a14626fd1bfcebfe228763b24d0a607254ee06",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7% - Portal do Agronegócio",
+    "resumo": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7% Portal do Agronegócio",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOeHRDZnVYdWRoelZlWjkyOTNGU1pBS0trOWdKQmdVTFc2WWtMQlNzQ29VbDNjSjVTSDNJZGlmbzBxMHJ5RFhfSGM5ek52N2pKUi1iZy1OSW1adHhKdE5RcFpxZFRhQ0VTN21ucUN2cnJYNUxDM3kxWG11YjNYODJFLUpuNzBrZzBZZGlJUGY5dlJxSHV1QTBDTnJjOXJmeW40QklNM1VwRmJEZ3gxRFFUMzVTVS1zNU5CdnZyRGtJTDBzZ05QM0FhN3pmYXpjVUxkQzFsWWlWblFEbG41RHJDeHdIRmtQeDFtT1dXUW5ySTFXV09UR1ItRkVRZFBDQ3dfOWhYbVEwMzZmc1Q2SW1wUGhKa3VWNmZFMkZMaw?oc=5",
+    "fonte": "Portal do Agronegócio",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "d40ea91314928283811391f3e9b8d94dc9473d5019cd1d311386878133f25ad8",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central passa a exigir autenticação multifator de cooperativas de crédito no SisbacenWeb - MundoCoop",
+    "resumo": "Banco Central passa a exigir autenticação multifator de cooperativas de crédito no SisbacenWeb MundoCoop",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWmZ6anFYZDFaQmQxT3VwY212NnI5Z3cySzRNS2lCXzEyUmRlSEFSNTVjdUJRUUlCQ1FsclM2cjdDNkVOZWk3U2p5U3BrcThiTDlUVGJwdWtzS3R5XzUxMUtzZGFuNnk4Mkdta0ktTDZCUTd1bkY4azgxX09HS2ZOSS1MemprNWpuclhNQzVEQkpWZmRZWmtBMXZVVk5GOWpqNFFFTHlXaUlzeGY4SmhyeUZXNjNKNFBfNmdkSVpGSHNqV2xLUEJlYUZxQlRCNFRNVE12Ng?oc=5",
+    "fonte": "MundoCoop",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "88e245d50be62e21a55f45ee576a7894d10e9685c1168e40fa11df5660a8c305",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central limita transferências de dinheiro recebido à noite e em feriados a partir de março de 2027 - ADVFN",
+    "resumo": "Banco Central limita transferências de dinheiro recebido à noite e em feriados a partir de março de 2027 ADVFN",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPem80R0dadjVTREk2ajZNTTVYc1I5TFZYdXoxc1hxTl9mZU43ejJvdjdjWmhWR3REVGdBc0Z3WnZ3Ty10czdxVmV1czQteUhLUndJdGkyY1oxVGNXRDMzR2VvS1hxamVCLUhfOVM5Yk9tRVQ4Rld3NVp0VTZVOU1YT3IzOVllb1lqdkdjaVlERjczRUZtcklLelY4ZWVlQm56U1VSYjg4ZmZqeEJFVm43STNFRWNqM1M5UDgzZnFpT292bXFQNS11SDhuaHFGT0ROWnJzdTM0Zw?oc=5",
+    "fonte": "ADVFN",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "172947ad40af9b21a65a3ef3e184cc82c16d61f4a43908ebdcfc4b6baa5ba86e",
     "ativos": [
       "CDB 100% CDI"
     ],
