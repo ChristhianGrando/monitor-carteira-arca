@@ -1,108 +1,11 @@
 [
   {
-    "titulo": "Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65 - Money Times",
-    "resumo": "Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65 Money Times",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94SWw3MG5yM1ZVaWZicG5jdWhaOWUzM3lGbVFidk55OGdJYWhuaHM3aXZkaU0wWG5fUTBEWURtV2tmZW0xVHd0UVdheU0yYkRiTjFnTTJ0YjdmVXdHMEVXZGVuMA?oc=5",
-    "fonte": "Money Times",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "7584130891855421963e25e7f0ac953084e7ec4e65b413d76e4aaaa755187386",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ],
-    "score": 15,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "tem linguagem de risco/queda/alerta",
-      "envolve macroeconomia/juros/dólar"
-    ],
-    "tipo": "Risco / Atenção",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Dólar fecha em leve queda e Ibovespa sobe 1,50% - Agrolink",
-    "resumo": "Dólar fecha em leve queda e Ibovespa sobe 1,50% Agrolink",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLUtQWVRVc3l3dkFoNllZVlhrQWxFUU5ya0ZjbC1sTGpINnBPSUphb3FlZDRZQ1RGc0EwQnpwLXdHX0hLejloaEpTOExYUzFoSnlRU3pJZjUxYXI1c0ZRLWNOZTBOdGJKWVdDbkxoRUJZMU1zYnhNSkJWUFoyNHltYThTeFJJdFdKUUpWeEVWNXExQlhOcXlWUXJScVI?oc=5",
-    "fonte": "Agrolink",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "ec7c833be30298e84de65ccccc2f07b03fe536f174a703c5e6e8882e25af775c",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ],
-    "score": 11,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "CMN e Banco Central endurecem regras para bancos, exigem sede física e estabelecem prazo para início das operações - Seu Dinheiro",
-    "resumo": "CMN e Banco Central endurecem regras para bancos, exigem sede física e estabelecem prazo para início das operações Seu Dinheiro",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTzFaR0hTV3c1OThnOVB5UmhiVmtLTHpwN3Z4NVI5ZE5ObVJEMGZYeDM4V1JOc2N3akVfU3FxamFMLVYyQnFJRFZXWWx2QVdaaHdGeDlpYnFsNV9QWE9IdWsyN21qTm5LX0JYZTQ2eEJxMXVRbkhVemJNZWs4QUtzWjVEWGo3LWdpbWxjOHNwNDVTWTM1Q1luMmstVWNvV1J2SFJtdlFCUmpwY2xtRXAwMUdyNWY2TWVUa3VXUGZsOVN2OUJZTm5MMUVJQ1FsdlJVaWJhWDdoSHdDQQ?oc=5",
-    "fonte": "Seu Dinheiro",
+    "titulo": "Funcionários do banco central da Coreia do Sul rejeitam trocar Seul por cidade a 145 quilômetros - Valor Econômico",
+    "resumo": "Funcionários do banco central da Coreia do Sul rejeitam trocar Seul por cidade a 145 quilômetros Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTnF3REZiemlWOWNocFh6VGdIRWJUdnM2d21oN2VvQl9DX3ZPcS1DdU5VOUp5OXlsejdCMHlBY2dsa3JqRUE2QUZSVFN1emRxU08tMjFlZGJFZ1pBTFZvd0RaZWlha2FweDV1VWtaQkFIdjJFdUNWQkJrRjVoN284MDNIYWFQclBSM0FMWWZTRUNVendMaGU3NUNwUS1FNEd0b184ZjFFeTM5cnJraTV2aXdKNENIcWc5U25EYUYxbTh6UXpIUnoyMUNIWUg5QXUwaDlSbm5QV0NNUEFiMld6UVpaMUNvbTDSAfYBQVVfeXFMTUNjX2djTElvNEp0SEZEQzVFS0h3OU5lWjFaNVc0TFBJSFhVdlQ5bVE1bXp4RFVDa09SSWVWek5GaTFqTXlsLXYxWUpFSENlczlxZkVSRGZVSndpRHZyUFRTY25yZzBQZ183cnJ6TUM5Wjhhd1RTbGFpQV9lWUw4bndtUUhyRm9wMjhTTVdCcG9kRi1Cc25ycjYwOWFDZUxfbTFZOUQ3TDJHOUpJbTZHWUVoMTZ4eURvU092RV9QdWx6NXkyZFJiVXN6Z1JUMTVHbE14UXk1d29VLWxLdG43UkNxcFZXc1VOeGNLUXoyM1R6ano5Ymx3?oc=5",
+    "fonte": "Valor Econômico",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "3595132fe6767184cc530b3904ef41c80acaba6715b82da2c8130fc3074bbb5f",
-    "ativos": [
-      "IBOB11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva"
-    ],
-    "score": 11,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "DEPOIMENTO | Ex-diretor do Banco Central diz à PF que Vorcaro o ‘emparedou’⁣ ⁣ Renato Brito Gomes relatou detalhes de telefonema do então diretor de Fiscalização do Banco Central Paulo Sérgio Neves de Souza que incluiu na conversa um outro exec - Instagram",
-    "resumo": "DEPOIMENTO | Ex-diretor do Banco Central diz à PF que Vorcaro o ‘emparedou’⁣ ⁣ Renato Brito Gomes relatou detalhes de telefonema do então diretor de Fiscalização do Banco Central Paulo Sérgio Neves de Souza que incluiu na conversa um outro exec Instagram",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xU1RuaFJUbC0zOHJNSFA2eldGOXRrdTkwN2EwYk94dzR0VzVGM2ZubG8yUnh2NFV1aUpramFyY2xPckVaYWEyNnNieVFDa2xvLXNIazVB?oc=5",
-    "fonte": "Instagram",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "0cfaf77f9ad4c1f1bf9a882714f2fda36bdb0cfa369c6bdb13bfd46f9f03633d",
-    "ativos": [
-      "IBOB11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva"
-    ],
-    "score": 11,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros - Agência Brasil",
-    "resumo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2NtU1gyeGhSRmx2OC1DSGJaanlkMmtkMmZfYXFyaGRaSUdIcWt2Nm5udlExTTNBQ3NSQkZtNnM2Y1JQWVVpZFIwUm9TaHdXRGVKVlhNRzNvVC11blBtM2I5am9TYk95Yjk4bmw3ZXk4ZEUyZmJmV0lqNGZtVGxUQS1McXZUcnBScWJMMlFkSnBveFNtNExfTXN0VnJzUEs2X3BaVEY5WjA4YWI0Nnlvb05obkNPbGNHRVdOdXQxaWd5QQ?oc=5",
-    "fonte": "Agência Brasil",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "d5770bcda98bf89603f0d6a52a71b0077b4d9f63a818dabe0cbbd6300643e7d9",
+    "chave": "d92f2699cc12cd1c2e8e22812175ccdc5be2ed94c0ebaaff3b6d3d2011e62713",
     "ativos": [
       "CDB 100% CDI"
     ],
@@ -116,6 +19,49 @@
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
     "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "População deve reservar dinheiro vivo contra ameaça hacker, diz supervisora do Banco Central Europeu - UOL Economia",
+    "resumo": "População deve reservar dinheiro vivo contra ameaça hacker, diz supervisora do Banco Central Europeu UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ3RmM3VwalFDazBFdkR1dFJDMEpXcDYwcWVvVUliVlI5dXQ0Y0hIX3d0UGxzenBFRUJjRWxJVGQtc0lRdlY3czZ6Q0RZMEM0dzFDdU8xakFLUG12Ui1xV3dPSXFITXFnZENJNnNtZ09DMTRBUEJKRWYwSUhZTEktWWlqcERmU3RvSi1hTllsa19DNXFyR2JHYnhURTR6VEtJb0hWanRnQmtLSlBrcUxGZVNHamIxZWpJY0xIa2VFOUM2T3hhNHR6QzJYZzB6MnJZWnRNSDZSUXYzZTl2OVlQMW5VS01CcjNHRGU5ZVhOMA?oc=5",
+    "fonte": "UOL Economia",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "96b3049af9ecf7e1018cdecd7a62ebcb325ff594f808d08709503d52d7e9f192",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "SpaceX realiza novo lançamento da Starship após falha no abastecimento - Times Brasil | CNBC",
+    "resumo": "SpaceX realiza novo lançamento da Starship após falha no abastecimento Times Brasil | CNBC",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMml0VHZDV3g0LVNYUWw0ODRNTGh6YjAweTB5NlZiU2l1b1FGa3EzSDJQRzduRzhUMmo1c2dJZ25GeXlTczhKbmZhQWVBQXlBT2FodEJRM1pGcWFTTTViNGkwU0pBTlo4c0poa1RmQ3p4MEpOVVByRjduSG1HWFJKMHU5QTIzb2JfTDVuZW9xblJmWDllMDNmZTRLMFdEVzBDdmlIRk5KOGprOHoyemQ3aE1KTW8ybHZTc1Riblc5RHhlZkc3bTNJcGRCYW9wdmhpZVF6cGZxckFrVXNDczRkdWJSbGtSbjBIVC10TTNiUQ?oc=5",
+    "fonte": "Times Brasil | CNBC",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "chave": "93d9668a03c934e8c4f2d22b3792304adf6825f7d9570643e8d2b263d088c387",
+    "ativos": [
+      "SPCX34"
+    ],
+    "classes": [
+      "Ativos Internacionais"
+    ],
+    "score": 9,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de risco/queda/alerta"
+    ],
+    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
