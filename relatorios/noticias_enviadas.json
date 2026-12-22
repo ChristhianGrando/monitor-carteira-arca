@@ -1,190 +1,5 @@
 [
   {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "Ibovespa hoje: IPCA-15 de novembro traz alívio de curto prazo e PIB dos EUA mostra economia resiliente; veja destaques desta quinta (26) - Empiricus",
-    "titulo_norm": "ibovespa hoje ipca 15 de novembro traz alívio de curto prazo e pib dos eua mostra economia resiliente veja destaques desta quinta 26 empiricus",
-    "fonte": "Empiricus",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbjRHOFdsMWhQZnJoN3ZRd0c4VlNoZXhuTVd6YmdqbVdNenJXdzR5Ykp0UFMycTc1NlRFaVp0LTNsNHIwTm5tVW8wdXUzWkI5b3VPZ19FZXNnVDFaQ3laR3BsTDRCVkRJdW9JREoyYURZV0NhZ2pPYzVPQUthcGMtNlFDbml3YXFlOTVRMnhrZml3RDRlSXZObHA3clhlRkhWeGZoTDlDSW1YQ0hxOE9qTmN3dW5GZGRKQ3dLbTYxMUtsZG1UTkFvZjJmMk9DX1h3U0EzZnBtazZMb2FjQWpRRzEyN1AwNVB0UTdYVVhUVW5wcTB3SVFJNzRfZmxFR3JtM2pxdzJyN2JUM1J0MEREMTFZVmRWeVBl?oc=5",
-    "impacto": "Alto",
-    "ativos_afetados": [
-      "IBOB11",
-      "WRLD11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "IPCA-15 sobe menos que o esperado em novembro, mas inflação anual avança a 4,64% - Bloomberg Línea Brasil",
-    "titulo_norm": "ipca 15 sobe menos que o esperado em novembro mas inflação anual avança a 4 64 bloomberg línea brasil",
-    "fonte": "Bloomberg Línea Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODlNaGlVZUtCUHhabE1FQmFPSURaQ0J2WGV6N1Rxd0hCNTcxcG55Q0JDc2lyMXpaVk1TN0F4aWxTZkNzMVFTUXJKdlJsODhqNjQxNDZUaUl6d1g0d052emFpcjRWWmFWMnVBN1RUeGpydUdJRmpxVHg4Sng3RU1BMkZGS1NUWHd5em82cW91cEVZR3RmeENwM2RiYjdqcnF6eU4yRUpQMTQzTWZVdnlFUTVscU5ERmRJNjhn0gHPAUFVX3lxTE52YmsyU05SVDFsN0FzaHBMNDF1aFN4ZHhvYzdrUl96Wm9aQ0xoYUxiTWo3amNGdndZRWxqNWVwOFZqcVNLTHBQWXUxNFZ6Tlo0NkcyTzlDaGxGU1NXZ09GWVhMZ3dLZ3JLME53SGZqLU1NUDdfUGZoZFZoSEZWeFlRempSdEhTWlVGSHM1Y1ZrN2ZlV3BFNUtnUWh4ZFptTUdDUHNsVi1MNGZMUGtCSHBlRkEzVHpNZ3BTRkxmbm5uM0l0bHpTX2E3eGw4ekFFWQ?oc=5",
-    "impacto": "Alto",
-    "ativos_afetados": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "Black Friday freia inflação e IPCA-15 fica abaixo do esperado - Safra",
-    "titulo_norm": "black friday freia inflação e ipca 15 fica abaixo do esperado safra",
-    "fonte": "Safra",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNzh4UXBOZDdDTVgybXNCeGJ1Q19neTNCNlBiOEVFME5mX1ZHTHRYT0JrRzBsSUMwVHdDUTBXdTZNR2pOZU5kNTNuYnc2eEhZdTdMMTVVSTJEbDdMeHVtV3JkaE54N1djVHhla2lyXzZCV1Vtc1hINDBSM09rbWM?oc=5",
-    "impacto": "Alto",
-    "ativos_afetados": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "Diferentemente dos ciclos anteriores, o corte da Selic em 2026 não reduziu o juro médio das famílias - Fundação Getulio Vargas",
-    "titulo_norm": "diferentemente dos ciclos anteriores o corte da selic em 2026 não reduziu o juro médio das famílias fundação getulio vargas",
-    "fonte": "Fundação Getulio Vargas",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzNWQzFWZW9FSkhELWN3Qm8wZFNvWElxZGxXY2dzZFFMS1gxd2ZrS2poaXhsdktrbks2bUNrUmJZSXlHNnZSbTlqbEF5WmdrTHN5Z1pyNUMzM3ozeGJmY3pSbFZkT1lKT1ZJNXJIYjV6NHdLVHp3a3NUU2duMno2Q0FiMlk4em1YUXRoR2EyS2F6NHdxSWJYX0JFampmUzUyOHVwNFlJMERpcmU1WGU2MTRxZk9odFVKVjIxelA4Zw?oc=5",
-    "impacto": "Alto",
-    "ativos_afetados": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe 4% com notícias sobre Fazenda; Bradesco dispara 7% - InfoMoney",
-    "titulo_norm": "ibovespa hoje ao vivo bolsa sobe 4 com notícias sobre fazenda bradesco dispara 7 infomoney",
-    "fonte": "InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUWM2dXVvZ0wxN0NqQlUtd3pZdldSSW52alRseG5RdTRKcm9rX3h6My1oeTlPOVIzY0JfMzdJejVGeDdtMzZIalR4UXpjTlJBRVk5MVhOdEdTOEplRHkyNEJGakNOVDNNMXVXVXJtOHBuNUd3RndoYklhc0hGbjFIWGFTWGsxamhtVXY2bWdBdw?oc=5",
-    "impacto": "Médio",
-    "ativos_afetados": [
-      "IBOB11"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "Bolsa De Valores Ibovespa - Defensoria Pública do Rio de Janeiro",
-    "titulo_norm": "bolsa de valores ibovespa defensoria pública do rio de janeiro",
-    "fonte": "Defensoria Pública do Rio de Janeiro",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRVDdlNms4SXczSWdKRGN4SEZMa0c5cUlodVdxWklOcUR6WWhWZnlfZzlrYXVYVHN3bkFkZmNnb1hCWkoyaEFBWWd3dEtQeDRLYldZX1l6d1NkRHdac0FzTUh2N19KZ3FWSV8yeV9QMA?oc=5",
-    "impacto": "Médio",
-    "ativos_afetados": [
-      "IBOB11"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "A Anthropic não deve entrar no S&P 500 tão cedo. Veja por quê - BeInCrypto",
-    "titulo_norm": "a anthropic não deve entrar no s p 500 tão cedo veja por quê beincrypto",
-    "fonte": "BeInCrypto",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5QjRPQVBKMVhUQ1FEd181Zm9kdWZsM0NyUmdQMXVqSFBCRHVEUnA0UGZRY1dzR3hzMnRZOUZmTDlOelRieUZBbkhvaUUxTXVsbnVNZm9iaUJNallLeDdBTDVSWFJLLUFOb1U0eXlKZ04?oc=5",
-    "impacto": "Médio",
-    "ativos_afetados": [
-      "WRLD11"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "S&P 500: Onda de vendas volátil e rotação de investimentos – Deutsche Bank - www.tmgm.com",
-    "titulo_norm": "s p 500 onda de vendas volátil e rotação de investimentos deutsche bank www tmgm com",
-    "fonte": "www.tmgm.com",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbE5YeUhSNlc2bUVianp5MlMzb0F1SFRDMzNIQ1A0NEZYeUZkdzg3M3NaWWc4RWM0Mkg4WUpoUFFTTnIwYjdGVFpHUHdoTGIxdHhGMG9xTTV4bENpS0ZtaGtKd3NxaG84Q3lGN29RdHBJMFZ4aHlfUV9RbllXSlNQZ2UxR2dvMUgxWUZpb01wWDdDcnl6QnItUWl0TjFVRWVEOXdja250am02b1NaWll1ODUzOVI0dTNLc2VHOTA2bw?oc=5",
-    "impacto": "Médio",
-    "ativos_afetados": [
-      "WRLD11"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "Musk dobra a aposta e promete doar duas ações da SpaceX para cada criança dos EUA - G1",
-    "titulo_norm": "musk dobra a aposta e promete doar duas ações da spacex para cada criança dos eua g1",
-    "fonte": "G1",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0IxeXF6MmNtVWE0MGw1TFZ3dGkyUWRzR1ZDWFN6aVlwaVVGbFE0ZDl3c2c5VHo4RFhTcnVQV2tDNXpxZ1hCSWlCSmZjeVljZXFiRnFFTURZQzFpLVk4aXRaMGEwUGVmX0hkZ1BPbHpLQjRXQnBydFE2WjRIc3VXc3Vhb0p5ckY4MHZmY0Uzcjc1OGtsNnlCVmhVaEVJNmtRdG5CRGJyaHJZVmNtMFBhbFhnNjI0b19EQTlsRExxbFg2SGdoWHJkZ2Uxb3Q2SnhGMUHSAeABQVVfeXFMTk92MlVFcjBFdnZVamlrdGd4VmtGQ1V6UEdsTlVLNkNwQTV0SV9GOXFiY1gyb3FVc3RJa1VFUUh1U1FINW9JUEFzbk5qRjg4XzYzR2NXRzVIWFFMcFRjM242c0IydnVGemUyYVRuRG1wU3VKMmxHVTRJRTVmZ2JFMnlQYWMtSS1hRlhsQmlhMVdRcWIzMHRoaE81NlhTOFZSc3hpTGxGY2owY2UtUU9kdlhXVXAzLTd3M2Q5bmJYeE5zOUxfVUFhNVYxdXRhUGZaY2x4d3ZQMGl4eFVlbDBDaWQ?oc=5",
-    "impacto": "Médio",
-    "ativos_afetados": [
-      "WRLD11",
-      "SPCX34",
-      "KNCR11"
-    ]
-  },
-  {
-    "data_envio": "2026-11-26 20:34:29",
-    "titulo": "Musk promete 2 ações da SpaceX para crianças nos EUA - ISTOÉ DINHEIRO",
-    "titulo_norm": "musk promete 2 ações da spacex para crianças nos eua istoé dinheiro",
-    "fonte": "ISTOÉ DINHEIRO",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0dDJ0c0hFLTBKNWszVzl6WXR1R3ZwR29UX2ZyVDVqTk5JcE84WlJnOFJPdmFOdExBY05Mam82NkhmN01OMXFMNTVCME13ZEJZcVJVcEQ1RWZ4SDFLQkI5MHdUbUhfNjNNRWx2aU5XMA?oc=5",
-    "impacto": "Médio",
-    "ativos_afetados": [
-      "WRLD11",
-      "SPCX34",
-      "KNCR11"
-    ]
-  },
-  {
-    "data_envio": "2026-11-27 03:18:50",
-    "titulo": "Dólar cai a R$ 5,74, e Ibovespa sobe mais de 6% com IPCA e 'efeito Trabuco' - UOL Economia",
-    "titulo_norm": "dólar cai a r 5 74 e ibovespa sobe mais de 6 com ipca e efeito trabuco uol economia",
-    "fonte": "UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDZBcmQtcGVfOXRtVzVRQU5qbEpjeHFRYVZqbWpOc05wWGtwb3g5T1hzSElYODUwYlM3MHp3XzN6VFZadGxVblgxcGlGekk0MmtobGVSd0dpMlhiaXVibnY5eDVpVXVqY0c4OVF2VXBISkNWUWY1ME5HNzZmeTdkSkpMTVdNLU9RNXo0SktIZkF2MTJaTnVnLXR0cUFjQ0g2VlBzZnlBcU9ZVGtWeUpxYi1fY0prR1dwVllZ?oc=5",
-    "impacto": "Alto",
-    "ativos_afetados": [
-      "IBOB11",
-      "WRLD11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ]
-  },
-  {
-    "data_envio": "2026-11-27 03:18:50",
-    "titulo": "Ibovespa B3 sobe 6%, com IPCA-15 e Ministério da Fazenda no radar; dólar cai a R$ 5,74 - Bora Investir",
-    "titulo_norm": "ibovespa b3 sobe 6 com ipca 15 e ministério da fazenda no radar dólar cai a r 5 74 bora investir",
-    "fonte": "Bora Investir",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXl1R0NiSDliSVUxSVVrNl9XbzZpSFRUOTlqb0pQRFg2emFnVUp1RmxpaWlDZUs0TnJmbkhrdFo0ZlhoTW5JWlQ4WnlRZkJHNmladDZhTU9IWXkzOEdlcENKNWw0YldyVDJMUktqUWhYSUQtWl9Nc3lPVWM5X2VVbUJoV1E0YkZKMWZIY1dBd2RJczNUR0k1cTRrT0NmaFVoSDNqZFlFOHhxR09MS0ZyeDRfZHhpRlJycm8yOFBrUHlDNDF5cGVPNTV3?oc=5",
-    "impacto": "Alto",
-    "ativos_afetados": [
-      "IBOB11",
-      "WRLD11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ]
-  },
-  {
-    "data_envio": "2026-11-27 03:18:50",
-    "titulo": "Dólar cai pela quarta vez consecutiva e Ibovespa dispara mais de 5% - Agrolink",
-    "titulo_norm": "dólar cai pela quarta vez consecutiva e ibovespa dispara mais de 5 agrolink",
-    "fonte": "Agrolink",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaXNDY2NuQ2RvTkdPeE0xVWdvYWtqbVN5c2RiTTNlLUhOdTFEWnROQjROMzNCNlNBTVZ0SDJvWGEweTZsVnY4Rmd2N3RaZ1FKOFFFVzRmWHI2RGk5NmVHZTVNMzBKaTczQUJwX0FwVVo1VGJhVHFSMkhDWl85R0xQTE5Ma2JBckNac0xLamI4THp6U1FKWjhsMlRFbkppd0V0U2JSaVBIenMtOTU3dEVSUWtOUmxQZW8?oc=5",
-    "impacto": "Alto",
-    "ativos_afetados": [
-      "IBOB11",
-      "WRLD11"
-    ]
-  },
-  {
-    "data_envio": "2026-11-27 03:18:50",
-    "titulo": "Ibovespa dispara 6% com convite a Trabuco para a Fazenda e tem segunda maior alta desde 2021 - G1",
-    "titulo_norm": "ibovespa dispara 6 com convite a trabuco para a fazenda e tem segunda maior alta desde 2021 g1",
-    "fonte": "G1",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEtyMHQwcHZZWWR4RUhXVHE3R3BsVGFvOWVBX19BbXVuTUlJWG5SZFZmbHJHejZnWmdVX2tKZjNXQ25HZmlnOEpsaFZUUC1nMHNUdkZXOS10N2RQVXpJemFscGoxQ0NLOFp5ZW92VFBSemtGc2xkcE9GTWtVaVJYUVdSU1Z6X1BvQ0FOamdn0gGcAUFVX3lxTFBKd3NpX3h6Sk5icjFYMjUwQlpfMnQxSi1ZcnBkU2tTbk9pMDRPZ2lpclZiUzN6XzJBcUtRM2tTdldQSGE4OElWSlM5SFotMkRCSWd2TUFyZEdZT1h6Sy1fRWtDU2NFSVhNREVmZ0oycThpdDlWdGNLaXhpcTFpalhSSW5jeHhWQjNPQ0diTUo5Y2xkUXp4aVBvYjZQTQ?oc=5",
-    "impacto": "Médio",
-    "ativos_afetados": [
-      "IBOB11"
-    ]
-  },
-  {
-    "data_envio": "2026-11-27 03:18:50",
-    "titulo": "Ibovespa tem 2ª maior alta diária desde 2021; 4 ações sobem mais de 50% no mês - InfoMoney",
-    "titulo_norm": "ibovespa tem 2 maior alta diária desde 2021 4 ações sobem mais de 50 no mês infomoney",
-    "fonte": "InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVBXSzJ2cW5OSGp4ZG1YN2h3aW55SUsxcjhSQTN5b0x4RjdYTFF4eEJ2T19aTUhETDhhM050aWlBWVM2dFNvMHluNWVsTWV3U1k2Ym5WdTdJTmgzTlBGNWNQY3FDQlBvTGxOVmF5VnpadmJSTzZ3NHROVk1BTUNzT21uNDRVTmxicUhNQjVzX0JMMjVWYlBXa2dzYXV5RURCN3ZQRE9ZOU1rUi1FNDZBMlVjMGVOQdIBuwFBVV95cUxOdVZKNmRsM0paNXo2M2Z0dmdQdkVHa0FFZDRIZmFGWjJKTV84WGpTVzh3cC1nNVhlaUVJSGhtcklnVERJcVlmaUMxajhWZElCOEtSbnY3NFpfbjhGMUUzQUFTcGJIVGQ2MmZrZ1F2VVZKTHRiZm80TFZ1ZXRKWVhJbUV4cGtrLXRwLXMwQWVCejc2WmIzaUp4MEFOZGREUFBxeWtkMHVLZHpMUzNpRV9OU01pNkF3azV0dllF?oc=5",
-    "impacto": "Médio",
-    "ativos_afetados": [
-      "IBOB11"
-    ]
-  },
-  {
     "data_envio": "2026-11-27 03:18:50",
     "titulo": "Thanksgiving e Black Friday: como o feriado afeta o S&P 500? - EBC Financial Group",
     "titulo_norm": "thanksgiving e black friday como o feriado afeta o s p 500 ebc financial group",
@@ -5794,6 +5609,177 @@
     "titulo_norm": "vídeo spacex captura propulsor da starship pela primeira vez no 16 voo de teste cnn brasil",
     "fonte": "CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGJXWnZCVWhvUTcwdGFzeFo3NTBmU012RVVYLUNwOFJDS1l4QnlsZ2dGNmk0Ul9sZEFZTHE0eVNJMkJ0MTVST3VzbVBlZkhsWDlMaDZaUzBqRVlQdXo5T1JmZE5OODBoTDRtQ2FIdXBLeFlVNGl0ZTVieUlQMTFyZDRBckYzLU5uWVlob2Fpa2RtR005b19IZGpHclNlS19lMXp4SXVIUlVWNm9xRThZblRVYnQzZw?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "SPCX34"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos - Exame",
+    "titulo_norm": "onde investir em 2027 btg pactual vê selic travada em 13 75 e lista ações títulos e criptos exame",
+    "fonte": "Exame",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTExd01XOHFFUTEzMV9RbmlKYzZ2UzRTbndMVW9XQkI1cm1USzZvMkpyY2ZGdXpuWG5zYTliaEk5bVpNRGZTbmdlT1BNVlVFTnlNWWdSRWg2REtnWWNyZ0RpUWlweXBQQ0Vhd2c5RlNMSEhtUVl0ZnpYQWZiQjZEZHNSdEU5VS1zYVc5aWNaa3dvQVpIclpybnN4LVdocUhWSmxBcFJPV2JyeDdXZE02NFdQdXN1UXhaNnRpU1paWVJlc0JZMzlTVw?oc=5",
+    "impacto": "Alto",
+    "ativos_afetados": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Dólar hoje sobe a R$ 5,667 antes do IPCA-15 e do PCE - ISTOÉ DINHEIRO",
+    "titulo_norm": "dólar hoje sobe a r 5 667 antes do ipca 15 e do pce istoé dinheiro",
+    "fonte": "ISTOÉ DINHEIRO",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVelBWMFNzWXN5QkNybU1ySEJUdlNmcl9PaTNwektvd0JGZmRtUWtpb2cyN1JWQnk4amRlWFJMcGhfVk45RDQ3LTg0MWZFMnR1dVZBUm5fM2tCUGVoUEhpaTl0YjhwX0NGdjluWDM5dw?oc=5",
+    "impacto": "Alto",
+    "ativos_afetados": [
+      "IBOB11",
+      "WRLD11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027 - Brasil de Fato",
+    "titulo_norm": "por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027 brasil de fato",
+    "fonte": "Brasil de Fato",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWmh6MGFzUE9hMU8wM2dmeXAxOWtnckI1bm5ES0hSNWs4N2hVdVptU2dWRGs4TVdqYTZuQl9JNTJkc1N5SnBQcXM2ZmZEbEVHQ1h6Znc5aUpOTjRUeWptZ2NvNENpcldqU0xpMHA4ZURrYmtJYjFEYnlxZUN6NnQxczJReXMtRlZSTm5PbmZITEFwSURYS2RUSGZKTGhqa01Zd19QS0M3ZFNPXzIwWkJYSkYtNjBuZEd2QWp6V3RXWnpfX3J4T1lFLTU4NldIejFnMWRaaG92V2lVcXRTRVU4?oc=5",
+    "impacto": "Alto",
+    "ativos_afetados": [
+      "CDB 100% CDI"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Ata: Banco Central da Austrália vê inflação persistente e mantém juros em 4,85% - ADVFN",
+    "titulo_norm": "ata banco central da austrália vê inflação persistente e mantém juros em 4 85 advfn",
+    "fonte": "ADVFN",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWnVLZ3laNmo5cW1NT0NJdk5DM1ZhVmNUcFdWbGkyYTJaMFZoUFYxNEhEOGlJRmZieWRJMGwxUVB6RERMSXFKaU5OMGM0Q0ViZTJLX050X3NCUk42cFZPNkhjLTdaNGpGODVFRUNBVmFqSkR2ZmZPZjUtZ2ZTMVE2dEhtZ1RhbEhMQ3l5dkg1NmgtdzR4eWVEMmRyNG4yLWx4U2Z4NC1VempHNFpLZWNhLWRGTQ?oc=5",
+    "impacto": "Alto",
+    "ativos_afetados": [
+      "CDB 100% CDI"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Ibovespa entra em território de sobrevenda: histórico aponta alta de até 13%, diz BBA - InfoMoney",
+    "titulo_norm": "ibovespa entra em território de sobrevenda histórico aponta alta de até 13 diz bba infomoney",
+    "fonte": "InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaFJYSnk2eXRvZkRsbVV6Y3J0OE12ZU0wUWxIbDV2Nmp3VlVldkRFWTVDVy1DLXdqWWFGVTRZYTQ3czJ4T2Jsd19STjg3a3JNNVdJdWd6aVVlNmFSTmdxTXl2cDVZRU9kaGFIbFVvZ3psRTh4bWcwazZzcnl3U29QQUxKRGoxN1AxclFOdklWR0ZVeHFQaGJtMEUxVEtpVjBKeW9MWmJSSGZ4TWtPM0lYd3A2WXh5VDNBZGRkYmdB0gHDAUFVX3lxTFBWRjg5SzBoeEladHJ0THRlR0l5TU1iMktFM3hZOEY3elNQVkdVaGRNVDAxVzJObm4zNlFrQTNnTjFXN2ZrNmhzbi1IZEF5NEszMTUxM3lSb1Vzb0ViRjhtaVEtM1RMc3AzSDh5Yk52QzZHdVc1M3lFcjNPcDlaenMyUlVIM1V1NzgyaURXa2M5cnlRTklvU1U3cGhrYjBkcDBIYnhhd3VVUl9MUXM4dHNUbG1aRHcyUW1YOEt4V3hIdkpwOA?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "IBOB11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA - Money Times",
+    "titulo_norm": "ibovespa entra em zona de venda excessiva nas contas do itaú bba money times",
+    "fonte": "Money Times",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHJOV1lRYlVUd1V1MlJ3QmtjVTh5UXhsMGRwa29NRERIdERvc0pSZC1oMk92VUYzN25CYTMwQmRJZXVQNm9NVkdKOFk5NnBmZEgtejhDMzkyUHZtaEJ4ck4yWllwMm92VWdZd3JpVzdDOVhNSFhFM2JfNi1aMGU5SFVUTjMyTzhkMWJOamZwWUlPajhrVWdDb1JNeGJfc3YyUmc?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "IBOB11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA - Estadão",
+    "titulo_norm": "ibovespa atinge patamar que antecedeu fortes altas no passado aponta itaú bba estadão",
+    "fonte": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2lGQnFCSkdXNU42Zl9NdjhaZVVBa3FtMzRYR2YwdXlfNUV5OWhqekd6a3h3ckhwTGRDckQyLXNiOHdKWFk1X0ZfUG56QzZKcDZXa2lxOGVmanh4Uk41TkFidlVnSlZkOFlySXNkVVZhal9Ed3FtVTZaRk9jZm02emFkVk9SaU83UmxaZjNvV3lyYm5sWnZLcFFZS1ZCWnZBTmpZSDJmRUlVbXZrTUFIeFhJQXRld3EyV1lzS0lNczhDZnFtaEhmQ1lmRUFzblZKSGI1UGU0WVVOM0hm?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "IBOB11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "As 10 maiores altas do Ibovespa em 2026 x preço-alvo, recomendações e revisões para 2027 - XP",
+    "titulo_norm": "as 10 maiores altas do ibovespa em 2026 x preço alvo recomendações e revisões para 2027 xp",
+    "fonte": "XP",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSFJOYzhkQVBFWHg2LTQtMlNJY25nclFnaXRIUWlvNUhFLW1qdVNpcWZzM1IwQ3dzbGowWmt4aW5GZFB5Q2lFUWUzaW1JOE5mcG8zUG5XVkJpbF8yTEYtYVdoZHJpMlhNQXgydkFWSS0yUHhTX0VWMzd5cFZaZ1FXdFlZeGljRUhzdnEwS1ZLTUF6N0stYi03X2RsYk1BTmRKRzlXUVFxeEJ5aWlUbHpJMXcxcldsdGNxY3ozNnVVMHJGS00waEFmWlpXWjZWcDRTeURqYS1uOWhkZzJY?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "IBOB11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Ibovespa abre em queda com Brasília e notícias corporativas no radar - trademap.com.br",
+    "titulo_norm": "ibovespa abre em queda com brasília e notícias corporativas no radar trademap com br",
+    "fonte": "trademap.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lM3NvQU5CTUgtR1pDQV80djZnOGdpX1J5LWRKbXpYTkwydVdqM21BcFMzaXZHUVJGREttd05PMVZhV01CMnR0UElMZ1NRNkY4azlyWUd5MXA?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "IBOB11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Aporte mensal no Ibovespa mesmo com pouco dinheiro: veja como fazer - Suno - Investimentos Inteligentes",
+    "titulo_norm": "aporte mensal no ibovespa mesmo com pouco dinheiro veja como fazer suno investimentos inteligentes",
+    "fonte": "Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxVMVdhVkpDMU5xbnJMdk9fdzZWZEV4NWlxbmhRaVRXcjJSVW5pWkpuMERENk4xWHAteEs1WS11SEdfOVc4RWVRY2Q1Qi11dmFLTV95SE1WTHF4eTZXVl9uZzhYLUhWZmF3VXZHVDl4cHdXanFoV19rU2JJbzdIVjZYUmE3YU5O0gGOAUFVX3lxTFBSejVVVkdUWlhkMWh4aU5JSU1LWEhKZlFFeHRqUVgwYzktTWJtTDNIM1owME1uSzJCcGs2eUpVQXZ5d1ktbnYtT2gtckFlbnltUFd2c3NLVHhFQnY3MUJSbWY1bFFmNHg4b19IdEV2OWVPZmw0eDZYWkpxWGZiTDhJbXdiUGhJRGRobE1CWnc?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "IBOB11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "Cenário para investimentos em 2027: renda fixa, bolsa e dólar - Safra",
+    "titulo_norm": "cenário para investimentos em 2027 renda fixa bolsa e dólar safra",
+    "fonte": "Safra",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamh1a1FuOGlrZENMd01fWFY0M0M5MjZSS0VRYUpRdlEzdWVBUk1CM1BzSUh4SFY3Rkt1MGp5aUxNOUEzRlZTOXNvaHpCZDFTbUNoVW1XcG83Y2g4T0FVWUVMMDAyTlBFZXJRWVlxbnp5RUZkUFJ3QW5CckZLZWdSckRDQmkxNzNRbXc?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "IBOB11",
+      "WRLD11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "S&P 500 e Nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips - UOL Economia",
+    "titulo_norm": "s p 500 e nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips uol economia",
+    "fonte": "UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYnYxRkRUeXh5TjlUZGppYW9KZkRGeEtxOHpyT1AtUE05TWxpQ1hEYlB4RmpVNHl1QUpsVGZWN3VncUpiQlRQdlV3NENiTTJPTlRmOFgwNk53TWpqZExQRHVXbXZuNVlBZHBMYXNKbTVnemNPZDl6NXVyM3huMVlYUkpGajB6TGhuVU93X0kxcmc2MXMxWTVqcGZ5QnhCNmZhQU5xMnZMckpNWExUZTNpSFJTMkVZLW1ORm1tQUlDUkNIbW01ODNVVUNtZGJsbFFVTm5iQ0JiWThVMmV4VExxeVdR?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "WRLD11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "S&P 500 e Nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips - TradingView",
+    "titulo_norm": "s p 500 e nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips tradingview",
+    "fonte": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52STBMbXdPSnp3ckc4cTRlYm1aTDNyeE9ROFdyUERvX0t1MmtzVVozWHNtVm4wVk1rdUI5Qy1CdElsQnBVOWJvOE1GNVZibmlITzZIYmdieGM5aXQtMFpKa1N6ajVrOVFMUExyOW56TjdIYkFNaklN?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "WRLD11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "S&P 500 e Nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "titulo_norm": "s p 500 e nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips por reuters investing com brasil finanças câmbio e investimentos",
+    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdGJXTzFZNUVCWmlQdW9VbEZwWm9wc1AxdzhZanhRaUxoTS1xNHBubFhhbkhqelFzdDdKMnhrVTBCQXUyRW03am5lYVByN3V4MVRLdi1NRmVYMl90OUEwVzlNa2NzUkhkN1FZU2otX1NseUpRRUtKSDN3S0M2WFRGZDJKV0xoX1NIcThtaFJ1cllzUjdlZm92SGxJWVJuZjFfaHlrUERTZENLR2hHbVdiMzhkRnl1S25RNjl5MEk4UkV5U1hyV2ZDMU9mM2M5Ry1EUGotOXBkTzdGQnp2?oc=5",
+    "impacto": "Médio",
+    "ativos_afetados": [
+      "WRLD11"
+    ]
+  },
+  {
+    "data_envio": "2026-12-22 18:22:10",
+    "titulo": "VÍDEO: foguete Starship, de Elon Musk, é visto de cidades da Bahia - G1",
+    "titulo_norm": "vídeo foguete starship de elon musk é visto de cidades da bahia g1",
+    "fonte": "G1",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTVWVmZWd3YzY2FLUllnQ1RGalRmYmFfWFZGRU5OT2J0Q0g1cU90bldlQ2xiRFlOa0JadFp3S2U3dXpySzhMd1VqZUloS0w0ZG5zNHdIRVdWbG1xRmZhcmxIZmlsN2RmOXZ1MmtXa0VYQ2UyTzlpb2Q0VmpGVHNQMGlERERkX0oyd2xUT1VXTFlGWGNn0gGjAUFVX3lxTE9PYkFIa2kyWVZFa01NS3ZEVW1jakM4b2U0MGl2bDFSQldlTVh6aWJpZzJnMnN2T1NxdWVGTXBtcnBiT0VKSy1Jd0V4X3NlSlZYLVRhTDVXb3d0RzJkWG1abFMtMHBzSzZVQ25adXJrTmItOG1tNFRTTXV6Zl9WT3U1Wm5CWEd2LXBVUHZIRVBDdTI3OXFCRXdNbHUwWEFOMmRPQ1U?oc=5",
     "impacto": "Médio",
     "ativos_afetados": [
       "SPCX34"
