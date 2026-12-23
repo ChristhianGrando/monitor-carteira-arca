@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 22/12/2026 18:22
+# Relatório da Carteira ARCA — 23/12/2026 00:49
 
 ## Carteira monitorada
 
@@ -15,129 +15,129 @@
 Notícias coletadas agora: 49.
 Notícias novas, ainda não enviadas antes: 39.
 
-Foram selecionadas 15 notícias relevantes para este envio: 4 de alto impacto, 11 de médio impacto e 0 de baixo impacto.
+Foram selecionadas 15 notícias relevantes para este envio: 2 de alto impacto, 13 de médio impacto e 0 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos - Exame
+### 1. Ibovespa fecha com baixa, após quatro sessões de altas; dólar fica negativo - InfoMoney
 
 - Impacto: Alto
-- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
-- Fonte: Exame
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTExd01XOHFFUTEzMV9RbmlKYzZ2UzRTbndMVW9XQkI1cm1USzZvMkpyY2ZGdXpuWG5zYTliaEk5bVpNRGZTbmdlT1BNVlVFTnlNWWdSRWg2REtnWWNyZ0RpUWlweXBQQ0Vhd2c5RlNMSEhtUVl0ZnpYQWZiQjZEZHNSdEU5VS1zYVc5aWNaa3dvQVpIclpybnN4LVdocUhWSmxBcFJPV2JyeDdXZE02NFdQdXN1UXhaNnRpU1paWVJlc0JZMzlTVw?oc=5
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: InfoMoney
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQbHJ0dUIzVkxVTzVQRFVMaVBlSnpxRmkwMUhjMjJSZ2pDWU5vTkFxcDJMWHg0TV9WMWwwUlM2SzU1M3ZQNDI4WlBzNW9RaUY2SDhoWDJobXBsN2hSZWhvSExORVZaemkwZzVjR3FHY2VEUjB1cHVFLUlmZUJQa2t5aUZ2VGRmV25RQklsSy1CSQ?oc=5
 
-### 2. Dólar hoje sobe a R$ 5,667 antes do IPCA-15 e do PCE - ISTOÉ DINHEIRO
+### 2. Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65 - Money Times
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, WRLD11, KNCR11, CDB 100% CDI
-- Fonte: ISTOÉ DINHEIRO
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMib0FVX3lxTFBVelBWMFNzWXN5QkNybU1ySEJUdlNmcl9PaTNwektvd0JGZmRtUWtpb2cyN1JWQnk4amRlWFJMcGhfVk45RDQ3LTg0MWZFMnR1dVZBUm5fM2tCUGVoUEhpaTl0YjhwX0NGdjluWDM5dw?oc=5
-
-### 3. Por que corte de juros e revisão da meta de inflação são prioritárias para economia brasileira em 2027 - Brasil de Fato
-
-- Impacto: Alto
-- Ativos afetados: CDB 100% CDI
-- Fonte: Brasil de Fato
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWmh6MGFzUE9hMU8wM2dmeXAxOWtnckI1bm5ES0hSNWs4N2hVdVptU2dWRGs4TVdqYTZuQl9JNTJkc1N5SnBQcXM2ZmZEbEVHQ1h6Znc5aUpOTjRUeWptZ2NvNENpcldqU0xpMHA4ZURrYmtJYjFEYnlxZUN6NnQxczJReXMtRlZSTm5PbmZITEFwSURYS2RUSGZKTGhqa01Zd19QS0M3ZFNPXzIwWkJYSkYtNjBuZEd2QWp6V3RXWnpfX3J4T1lFLTU4NldIejFnMWRaaG92V2lVcXRTRVU4?oc=5
-
-### 4. Ata: Banco Central da Austrália vê inflação persistente e mantém juros em 4,85% - ADVFN
-
-- Impacto: Alto
-- Ativos afetados: CDB 100% CDI
-- Fonte: ADVFN
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQWnVLZ3laNmo5cW1NT0NJdk5DM1ZhVmNUcFdWbGkyYTJaMFZoUFYxNEhEOGlJRmZieWRJMGwxUVB6RERMSXFKaU5OMGM0Q0ViZTJLX050X3NCUk42cFZPNkhjLTdaNGpGODVFRUNBVmFqSkR2ZmZPZjUtZ2ZTMVE2dEhtZ1RhbEhMQ3l5dkg1NmgtdzR4eWVEMmRyNG4yLWx4U2Z4NC1VempHNFpLZWNhLWRGTQ?oc=5
-
-### 5. Ibovespa entra em território de sobrevenda: histórico aponta alta de até 13%, diz BBA - InfoMoney
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: InfoMoney
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPaFJYSnk2eXRvZkRsbVV6Y3J0OE12ZU0wUWxIbDV2Nmp3VlVldkRFWTVDVy1DLXdqWWFGVTRZYTQ3czJ4T2Jsd19STjg3a3JNNVdJdWd6aVVlNmFSTmdxTXl2cDVZRU9kaGFIbFVvZ3psRTh4bWcwazZzcnl3U29QQUxKRGoxN1AxclFOdklWR0ZVeHFQaGJtMEUxVEtpVjBKeW9MWmJSSGZ4TWtPM0lYd3A2WXh5VDNBZGRkYmdB0gHDAUFVX3lxTFBWRjg5SzBoeEladHJ0THRlR0l5TU1iMktFM3hZOEY3elNQVkdVaGRNVDAxVzJObm4zNlFrQTNnTjFXN2ZrNmhzbi1IZEF5NEszMTUxM3lSb1Vzb0ViRjhtaVEtM1RMc3AzSDh5Yk52QzZHdVc1M3lFcjNPcDlaenMyUlVIM1V1NzgyaURXa2M5cnlRTklvU1U3cGhrYjBkcDBIYnhhd3VVUl9MUXM4dHNUbG1aRHcyUW1YOEt4V3hIdkpwOA?oc=5
-
-### 6. Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA - Money Times
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
 - Fonte: Money Times
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHJOV1lRYlVUd1V1MlJ3QmtjVTh5UXhsMGRwa29NRERIdERvc0pSZC1oMk92VUYzN25CYTMwQmRJZXVQNm9NVkdKOFk5NnBmZEgtejhDMzkyUHZtaEJ4ck4yWllwMm92VWdZd3JpVzdDOVhNSFhFM2JfNi1aMGU5SFVUTjMyTzhkMWJOamZwWUlPajhrVWdDb1JNeGJfc3YyUmc?oc=5
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5
 
-### 7. Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA - Estadão
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: Estadão
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2lGQnFCSkdXNU42Zl9NdjhaZVVBa3FtMzRYR2YwdXlfNUV5OWhqekd6a3h3ckhwTGRDckQyLXNiOHdKWFk1X0ZfUG56QzZKcDZXa2lxOGVmanh4Uk41TkFidlVnSlZkOFlySXNkVVZhal9Ed3FtVTZaRk9jZm02emFkVk9SaU83UmxaZjNvV3lyYm5sWnZLcFFZS1ZCWnZBTmpZSDJmRUlVbXZrTUFIeFhJQXRld3EyV1lzS0lNczhDZnFtaEhmQ1lmRUFzblZKSGI1UGU0WVVOM0hm?oc=5
-
-### 8. As 10 maiores altas do Ibovespa em 2026 x preço-alvo, recomendações e revisões para 2027 - XP
+### 3. Ibovespa fecha em queda contaminado por Wall Street - Forbes Brasil
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: XP
+- Fonte: Forbes Brasil
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSFJOYzhkQVBFWHg2LTQtMlNJY25nclFnaXRIUWlvNUhFLW1qdVNpcWZzM1IwQ3dzbGowWmt4aW5GZFB5Q2lFUWUzaW1JOE5mcG8zUG5XVkJpbF8yTEYtYVdoZHJpMlhNQXgydkFWSS0yUHhTX0VWMzd5cFZaZ1FXdFlZeGljRUhzdnEwS1ZLTUF6N0stYi03X2RsYk1BTmRKRzlXUVFxeEJ5aWlUbHpJMXcxcldsdGNxY3ozNnVVMHJGS00waEFmWlpXWjZWcDRTeURqYS1uOWhkZzJY?oc=5
+- Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxOenhPdnF2a0NtWUlpVTVMbWZOVEJIVW1CQzBvRE00T01PZk1TUS1SY3VWeUtjNFlDRFJKUXVFcm5vN1UxMFpBdnlfUE5BVE96RWYwcXAteTkxMkFRbnpVWEJveWFKdm00RzZxT3FoR2RNOHZGaGlTem9FRXJJam5IVE9ybXItSklRYWN3aWtxNll3Zw?oc=5
 
-### 9. Ibovespa abre em queda com Brasília e notícias corporativas no radar - trademap.com.br
+### 4. Lucro por ação do Ibovespa em 2026 cai para 21.193 pontos - Safra
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: trademap.com.br
+- Fonte: Safra
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lM3NvQU5CTUgtR1pDQV80djZnOGdpX1J5LWRKbXpYTkwydVdqM21BcFMzaXZHUVJGREttd05PMVZhV01CMnR0UElMZ1NRNkY4azlyWUd5MXA?oc=5
+- Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1kenpqbUZ4dEF5OFZKOUVNVHFWTnAySTVub2tUZHUzSVNhOWs1UjE1V2piQmJ1dzV5Q1ZRajBPczRVZWdaOE9HY2lKUEVub3NJZnF3MmdWa1pyT2VQR05CU2Yxd2F1Y09SSnk3b0lVLXJ6dw?oc=5
 
-### 10. Aporte mensal no Ibovespa mesmo com pouco dinheiro: veja como fazer - Suno - Investimentos Inteligentes
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: Suno - Investimentos Inteligentes
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxVMVdhVkpDMU5xbnJMdk9fdzZWZEV4NWlxbmhRaVRXcjJSVW5pWkpuMERENk4xWHAteEs1WS11SEdfOVc4RWVRY2Q1Qi11dmFLTV95SE1WTHF4eTZXVl9uZzhYLUhWZmF3VXZHVDl4cHdXanFoV19rU2JJbzdIVjZYUmE3YU5O0gGOAUFVX3lxTFBSejVVVkdUWlhkMWh4aU5JSU1LWEhKZlFFeHRqUVgwYzktTWJtTDNIM1owME1uSzJCcGs2eUpVQXZ5d1ktbnYtT2gtckFlbnltUFd2c3NLVHhFQnY3MUJSbWY1bFFmNHg4b19IdEV2OWVPZmw0eDZYWkpxWGZiTDhJbXdiUGhJRGRobE1CWnc?oc=5
-
-### 11. Cenário para investimentos em 2027: renda fixa, bolsa e dólar - Safra
+### 5. Ibovespa recua com incertezas fiscais e restrições à exportação de chips pelos EUA - TradeMap
 
 - Impacto: Médio
 - Ativos afetados: IBOB11, WRLD11
-- Fonte: Safra
+- Fonte: TradeMap
 - Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPamh1a1FuOGlrZENMd01fWFY0M0M5MjZSS0VRYUpRdlEzdWVBUk1CM1BzSUh4SFY3Rkt1MGp5aUxNOUEzRlZTOXNvaHpCZDFTbUNoVW1XcG83Y2g4T0FVWUVMMDAyTlBFZXJRWVlxbnp5RUZkUFJ3QW5CckZLZWdSckRDQmkxNzNRbXc?oc=5
+- Link: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKV0FjeU9pZjFwZlBlcmNfUWxHRWhZY3Y1UkJoamlvNFZOc25wXy1HRW54RVdCOTRtWDN2amNjNkJlRkhLZlE0NFVGV3U5UDhvOUk2TmhCUnk?oc=5
 
-### 12. S&P 500 e Nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips - UOL Economia
+### 6. Ibovespa fecha em queda contaminado por Wall Street - UOL Economia
+
+- Impacto: Médio
+- Ativos afetados: IBOB11
+- Fonte: UOL Economia
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPOVRJb2oweVV0dmdmb3U3RFdaUmhINVR5THo4WWszRHgzUGw1ZGNxT3VubDVLdHJnblNqMURGRFpRbDAwYS1JS0NRRERMeDUzTkJBR2JDR09ia0wzazdpelA2RHNTQkxqdGo5WXdXUURUcnVhRElIeTFxLWlNSHJjcHdYUVljbW1IUnNhdWkyd1hGaXFIWks0ODFsZjJKY2VjVGIwMlVhOVk3MXhwemhOUg?oc=5
+
+### 7. S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia - UOL Economia
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
 - Fonte: UOL Economia
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYnYxRkRUeXh5TjlUZGppYW9KZkRGeEtxOHpyT1AtUE05TWxpQ1hEYlB4RmpVNHl1QUpsVGZWN3VncUpiQlRQdlV3NENiTTJPTlRmOFgwNk53TWpqZExQRHVXbXZuNVlBZHBMYXNKbTVnemNPZDl6NXVyM3huMVlYUkpGajB6TGhuVU93X0kxcmc2MXMxWTVqcGZ5QnhCNmZhQU5xMnZMckpNWExUZTNpSFJTMkVZLW1ORm1tQUlDUkNIbW01ODNVVUNtZGJsbFFVTm5iQ0JiWThVMmV4VExxeVdR?oc=5
+- Link: https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRU85am13bEkyU19mbDJ6UG1DQ1AtU1Z5akJqT1NkdTUwMGlncXd3akZLSWVxYzQ2RWtmcDM4THRnWkxpZkxwR2QxTTR6el9rbk0xdW9KQ3V5LVN0NWUzSDhQMDJyMjlxOXR6ejZ4ZllidlVkLWU2MC1UVEFmeWZ1MHh2enNyZE9lbkJwX25PZUIxLVFXN2xER2VYb0UwRkdrVXlWRGppc21ibGZWNGpaQ092bXV6UVBINHlSZ0NzZTJsUFgyU2QtZklCei1aTmstSmNVSC1FeUhkZGdQMHZOdzhxUWNDMktpV3NRajl5c1VRZ1h5N1hGU3Y3OHJ5Ry1Ba3h3ejJqNEZNVGM?oc=5
 
-### 13. S&P 500 e Nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips - TradingView
+### 8. S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia - TradingView
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
 - Fonte: TradingView
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE52STBMbXdPSnp3ckc4cTRlYm1aTDNyeE9ROFdyUERvX0t1MmtzVVozWHNtVm4wVk1rdUI5Qy1CdElsQnBVOWJvOE1GNVZibmlITzZIYmdieGM5aXQtMFpKa1N6ajVrOVFMUExyOW56TjdIYkFNaklN?oc=5
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTFBCUmdDSV9WTFhxS0dILWx1WHVSZDd4TVZRcVJfZ1FwQ2FRUHpOZGlkQWM4aER5SUsyeHh2TVllY084WUNlQzBCbW5id2JxNFpRZ0laeW5qVkQ5RTJ2eXc4UTliQ0RCRjBqbHh3Um1DUUpYOFJ2R2pj?oc=5
 
-### 14. S&P 500 e Nasdaq abrem em baixa após projeto de lei sobre controle de exportação de chips Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos
+### 9. Dow Jones hoje fecha perto da estabilidade e Nasdaq cai 1,1% com restrições a chips - Estadão
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos
+- Fonte: Estadão
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdGJXTzFZNUVCWmlQdW9VbEZwWm9wc1AxdzhZanhRaUxoTS1xNHBubFhhbkhqelFzdDdKMnhrVTBCQXUyRW03am5lYVByN3V4MVRLdi1NRmVYMl90OUEwVzlNa2NzUkhkN1FZU2otX1NseUpRRUtKSDN3S0M2WFRGZDJKV0xoX1NIcThtaFJ1cllzUjdlZm92SGxJWVJuZjFfaHlrUERTZENLR2hHbVdiMzhkRnl1S25RNjl5MEk4UkV5U1hyV2ZDMU9mM2M5Ry1EUGotOXBkTzdGQnp2?oc=5
+- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa2tGTkstS1lHRDZlZzA0c1ItTjdQNFFvR1pYM0lCaUVFV29VUUYwMThuOS1SNXpIaEpIczd3ekRaN2JmbDJzMlI0Ul9MT0ZyRFcxdlZ6ZVRKVWF3UW5neF9tVmMyRHZKdkR6RGp3cVU0YjlHSTVnMk1VT0IzTzREVTJUeHNldnJvVktxNzNEdEYwbnM1SFlGVjFSc20wNGMxSmNsaEJaRWdiaVd4VW1pSTNVMEdUZnN4MU5Ldnk0VGtSVkY4ZlNDS0duUlVNckUzRjRpbm9kdFHSAd4BQVVfeXFMT1ZuSk8wMktmQVpVdlBxa3FraWZfZjZMNENxOGMyTHdKVGtBQl9DUVZJQlM1d3Vkcmc0WVRrSGMyYTA1bjJSY1RwNUlmWkNoYjEzeUNUVngweHJGMWF3WDRYWU1QVlZ3bXhHUEREeWRqTlE2Zy1qYm9CUlV6T0NuQzlzbkVjVDFRdm1kV25XX0ZaLXRVVFdvclBKVzQxMTVGTUlEU0JTR1Bnd1dqZUxZTEtoa2dxdVZEemJYSy00ay0yZmJjeXNmN0FfRWt4d3JaM2hYMkdiT2JlS2ZQQnJn?oc=5
 
-### 15. VÍDEO: foguete Starship, de Elon Musk, é visto de cidades da Bahia - G1
+### 10. Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital - G1
 
 - Impacto: Médio
 - Ativos afetados: SPCX34
 - Fonte: G1
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTVWVmZWd3YzY2FLUllnQ1RGalRmYmFfWFZGRU5OT2J0Q0g1cU90bldlQ2xiRFlOa0JadFp3S2U3dXpySzhMd1VqZUloS0w0ZG5zNHdIRVdWbG1xRmZhcmxIZmlsN2RmOXZ1MmtXa0VYQ2UyTzlpb2Q0VmpGVHNQMGlERERkX0oyd2xUT1VXTFlGWGNn0gGjAUFVX3lxTE9PYkFIa2kyWVZFa01NS3ZEVW1jakM4b2U0MGl2bDFSQldlTVh6aWJpZzJnMnN2T1NxdWVGTXBtcnBiT0VKSy1Jd0V4X3NlSlZYLVRhTDVXb3d0RzJkWG1abFMtMHBzSzZVQ25adXJrTmItOG1tNFRTTXV6Zl9WT3U1Wm5CWEd2LXBVUHZIRVBDdTI3OXFCRXdNbHUwWEFOMmRPQ1U?oc=5
+- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDFLeGtLNG40aDYxWG9PdmMzMUNEdllrSDdCS1lTT1JJM2JmTzhtOTVBX1JBQ2U1X0pOMTZaZUROa05aUjdvZl9FeEtJdE9jUHR2dG9YRHdvdU5YSEFsUHB4d1FNaE92aXJBaW5WT3lMT3ZPemJJRWQ4YmF6Q3VlZy13cDktbzZEbkJEenNVVlIzMnFSWjE2a3pSUS1VbHRfY0hsSGFwN2dXZ3VPaHRwekI3YmfSAcMBQVVfeXFMUFVLQmVUTmtwNVFTT0ZoU0VoMVJBRGxwMVBvZkNDRmNnVlBCYU5zSEhHR2hMOHRNX3ZDaWlrY1NQYkMyVkxva05CNlJuVDgyN1NIWnZlVExfMmdSbjR3enRMYzdoOXBVQWF4WUFnSENFNUhYa09ndThPSVhkd1BDWEEzY29teThZdHNIN1JLSjJFXzZMRE9fcGdaWHBVNENUUFdWTDg0Wldabkhnd1Mtcmp2dVQyR0RVRzQtLUd1V1N0eEkw?oc=5
+
+### 11. Vídeo: SpaceX captura nave Starship após retorno à Terra e faz história no 16º voo - CNN Brasil
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: CNN Brasil
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ0FVOTJpY1ZzTjFUbTV5UzlEYmNiZ2owR0UxS0lWU2RnNG5jYlByU2g2eFlsSHRfcU1FNUxCYk9yajFBRjJ3X1k0V0wzbGhSenpNSmI1NHh3MW0zeVlmOGRwZnJBQ294ekZVZDZxVGotSFczdWtCSTlxRmN3NENMNXB4MGh1THFfcHoxOHMwdGxrcWZOSzJianJVQlJYSmc2VWtqUWRnRGRDU3d5VWNMckdXOVB5WEFmUUhKcE0ycXk?oc=5
+
+### 12. Pela 1ª vez, SpaceX alcança recuperação completa do megafoguete Starship - Folha de S.Paulo
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: Folha de S.Paulo
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcUh2cktFX2l4a1JHVWcxdzQyU2FGSUNiOFNMVWFvZlY2Z1N2MDU4UkVuRURIZFRPY1hYUWZpSTNmMndhVExjWkRPTnRPRDc3Z3k2dDRkTlZjemRtWTcxNktKVW93Zm5rSzBZRTdpMVRpQzg2MTV3ejlVbjR2OXdPM09aUURocW1jaEVmNm15cW9rVHJibDdKSmcyQTB1TTZmZk4tSGhkdzlwRmYyUExGX25jR1A0MFZOQ0xMRWJRWGE?oc=5
+
+### 13. SpaceX Lança Starship para Realizar a Primeira Recuperação Completa de Espaçonave - Forbes Brasil
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: Forbes Brasil
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTW94My1UMVZ6NG9iSXJUOE1Da1dxamtTSVlUQTFJY0ZvQ25qRVpxV1g1MDNZTVdWU3JOV2JUZFpKc05Na2VUS1pZV3JVM2xPOEpHSy1TMzZTUVZCRGhYOW9aWGhndjdFV0RiS1owdC10ZlZ1SkRES3hoZ2FSUEdPMjNsU25nbnB6djRmTy1wcWJFN0VQX2x4aUw2RU5SaTM5Ym9LbXpmVU1mckFZV3JzN0JiMDh2WjBrTUY0dnVwVGtpQQ?oc=5
+
+### 14. SpaceX recupera o foguete Starship na íntegra em uma missão histórica - Bloomberg Línea Brasil
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: Bloomberg Línea Brasil
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmpvWHJnWjBuT1NCNi1JT3NWMGk0LV9VeHEybXk0Y1hENXhhU1RQR2lOT1hkQTFocjd0Zl9PVlh3RjhNN1VFNjZPaTh0T1ZTYmZCUkczR1lsMFdjOEpTd1Izc0k1Mm9KZW5kbE9PMzRLMjdrMU85NmI2OE4tdlAzY1AwLVBwRDhrMGx6RXllRUhoa2drMDZ0RG9UWW1YTnI5Wmd5Rzk5R2dIQWNDYkZZQTNiVVhaQjdYYWfSAc4BQVVfeXFMTTk2RWFIUzk4MDNxX3RfWUktNjk4RG1kbFJWc2lsbVZ0NlNLQ2FfQnFRUHVNTjJqV0J1ZWViVVdnYUoxQURHWlBVMnBTdjlDOEZ3eUJpYzhHSFMwS0M0c0hkV1lyT3haYVpzQ2JCYVY0Sy00VHRXMUtPSlJEQzBHQ08tSjUxUFpwLXNqTXlSd0JvdEZRMFd6OUFrbjEtRnB0dTZSajlIWU81UU1NU0x2T3BnZVFrUmVCNFhQX28zb0M4Q2xqcTF4QlNOUzNUVXc?oc=5
+
+### 15. Foguete Starship da SpaceX cruza céu do Nordeste e intriga moradores Vídeo - Metrópoles
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: Metrópoles
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxOa2swYlJRRnFaSzBaVFVrZUlTMXBEWkJyejg2SEdLUTQzUnRTeTlWMUtWaG9XX3hSeEcwV2hBQXRzLXUzS1Jyd0NDd0NtR0ZpdFN3SzNEcjExSHd1eHhrYVR3RWZBVEc0Skg1S0lNWEF2YW1lMVJwMHlFZFNFM2RDbEx3dlhhNUZ4LVNGdENzVEVyVER3NGdrQlQ3b21VRmU4SThESA?oc=5
 
 ## Conclusão para o próximo aporte
 
