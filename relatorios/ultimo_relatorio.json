@@ -1,22 +1,65 @@
 [
   {
-    "titulo": "Ibovespa fecha com baixa, após quatro sessões de altas; dólar fica negativo - InfoMoney",
-    "resumo": "Ibovespa fecha com baixa, após quatro sessões de altas; dólar fica negativo InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbHJ0dUIzVkxVTzVQRFVMaVBlSnpxRmkwMUhjMjJSZ2pDWU5vTkFxcDJMWHg0TV9WMWwwUlM2SzU1M3ZQNDI4WlBzNW9RaUY2SDhoWDJobXBsN2hSZWhvSExORVZaemkwZzVjR3FHY2VEUjB1cHVFLUlmZUJQa2t5aUZ2VGRmV25RQklsSy1CSQ?oc=5",
+    "titulo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e fecha 2026 acima do teto da meta - G1",
+    "resumo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e fecha 2026 acima do teto da meta G1",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNemozaGZyUTFwYlJXNDZ6NGZoNzRrWVp2cUhoVTJuZVNHQ0NueW9xNVc4UUFqQnB3MHBJWGNSamNWeFN2V2JNMExab0lHMGlTaTBRMnM0WVVJMEFYMW1HQ0hnY3p5LV8yemlmVkx5Z0ZOYWVsQ0stQlBkTXNSUVFPbXBmaDBlNkp5NlZ4OUtvbWdZNi11dnFhMC0tbmZVSUthVmlfUElhY2RVY2Z5Y0HSAbwBQVVfeXFMTzRvOHNCZkh1VHBvdlhsV3JMUThORzBrM0JEclFGZzZDMGhTLXYzME5TbHY1bUl1UUEyTU50TENoNFVUNXdPZUs4QnBCTTJYMkRIM2lNTkliZlZqMXpEa1dzMUs3SE9xZ1lkeDU4MUdGNWU4bEZQc2lZd2tKS3MteVU3cmxfRE44Z1o4dzhERmNla0pUQmFxOWkzbzRCVFFVdGhDcWJ1b0RrdC1wOVo0S0hoMG14a2lPd2s3REs?oc=5",
+    "fonte": "G1",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e avança 5,08% em 2026 - InfoMoney",
+    "resumo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e avança 5,08% em 2026 InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFMyajE3SjlrMFhSNmViZDRJUlc2VDFKVzlCN0l1U2FlbGtwU1lhc1ZKR0FsSEFmSnM1YXZKSWdqU29nb1JIMERnZDhLdFdPUVUzaG9fU1JLWXJ5bEltRzFYQ2VzTzgxUEJJM01VT0N0anBCS0cwdWdkbExsb0VUckJVNWdSekFoYmp4Z2dR0gGTAUFVX3lxTE90OWUwRnBXWjFRUkxEajJDc1hEVHhpb01oRGRINUcydWdmRTJJOUN2c1FYcXhaSkl3WDhqd2lPVjhYNzl5QnV6SUdiRjktejBxaUsxNFlEQTBZWjZiWC1yVnJYZHp4bUxJTU9GcmF2SmNwbzRueFJLakNkSjhrT0dFbXYzUFY2dU9Ob1JBUU04dEsyVQ?oc=5",
     "fonte": "InfoMoney",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11",
-      "WRLD11"
+      "KNCR11",
+      "CDB 100% CDI"
     ],
     "impacto": "Alto",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65 - Money Times",
-    "resumo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65 Money Times",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5",
-    "fonte": "Money Times",
+    "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta - Brasil de Fato",
+    "resumo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta Brasil de Fato",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOFBCTlhDRHZubWpBakhtS1AybFVWQVN0MlhtUVFpanhfdEktUE0zN0I2cUNobVFsSTkxWUYtejRVeFFwN3ZvMl90dTRqMTRQTVhEdWFPVFUtOVRyU3JxMGpYQkVSQVg1NkotMEFsMVNVSXBxQjE1aGpZdWx1ekpzdG5QbENseDBMNEpIWGxwbVNHWVV4Vm9UVzJjOUw2V2o5V0ZVZnN0Qk1NaUhtcEExWFZ5dzY?oc=5",
+    "fonte": "Brasil de Fato",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "IPCA-15 acelera em dezembro e fecha 2026 com alta de 5,08%, a maior desde 2022 - Folha de S.Paulo",
+    "resumo": "IPCA-15 acelera em dezembro e fecha 2026 com alta de 5,08%, a maior desde 2022 Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRThVcmZKOU4tejlSWXhKQ0JrZmdSNmdWcDlhNjItd2VFZ2RKeEhlY192VTQ4ZDNhTmZpYndfa2xzeVpPQ0FfMVlCdEU4QkxGS0EyemlCMC1WaXpuVmtFZUZvZE9rbU5KWURJNVhBMmZfOFltalJQM0NQNi1WUEFGb0dITk1vbHE1eEJiSEZtaWRDcFZmbEQ2YTJwd3hYSjEzazFTZ0M2eU9faXZGS1hobzd2SV9YeW1hR2M2V1RCR3NDaFp4c0E?oc=5",
+    "fonte": "Folha de S.Paulo",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "Mercados hoje: IPCA-15 no Brasil e inflação nos EUA estão no radar - Bora Investir",
+    "resumo": "Mercados hoje: IPCA-15 no Brasil e inflação nos EUA estão no radar Bora Investir",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSG5jVUtjYk5Ibm1QNDJoYkpMZndwcGdiVW43WGJISWVwVjQ1NEN3VTZkNnJYckFMc3ZTS2pkWjJ6Vk1VRm5yS3ZTYUlLNzhTNHpJcHFUZ2RjZk5KMHJXR3pIVUl6ZlJyakZGenI5bjNqaXd0X185UVRpbFFsZkd3WGI3LWJGUnJ0OVJ3Qks3WkZBck5iSnBwNGMxSWdzNFp5aEowMHk5b0o3UkhyM1lweTNlT3k?oc=5",
+    "fonte": "Bora Investir",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11",
@@ -28,95 +71,101 @@
     "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Ibovespa fecha em queda contaminado por Wall Street - Forbes Brasil",
-    "resumo": "Ibovespa fecha em queda contaminado por Wall Street Forbes Brasil",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOenhPdnF2a0NtWUlpVTVMbWZOVEJIVW1CQzBvRE00T01PZk1TUS1SY3VWeUtjNFlDRFJKUXVFcm5vN1UxMFpBdnlfUE5BVE96RWYwcXAteTkxMkFRbnpVWEJveWFKdm00RzZxT3FoR2RNOHZGaGlTem9FRXJJam5IVE9ybXItSklRYWN3aWtxNll3Zw?oc=5",
-    "fonte": "Forbes Brasil",
-    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
-    "afetados": [
-      "IBOB11"
-    ],
-    "impacto": "Médio",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV"
-  },
-  {
-    "titulo": "Lucro por ação do Ibovespa em 2026 cai para 21.193 pontos - Safra",
-    "resumo": "Lucro por ação do Ibovespa em 2026 cai para 21.193 pontos Safra",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kenpqbUZ4dEF5OFZKOUVNVHFWTnAySTVub2tUZHUzSVNhOWs1UjE1V2piQmJ1dzV5Q1ZRajBPczRVZWdaOE9HY2lKUEVub3NJZnF3MmdWa1pyT2VQR05CU2Yxd2F1Y09SSnk3b0lVLXJ6dw?oc=5",
-    "fonte": "Safra",
-    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
-    "afetados": [
-      "IBOB11"
-    ],
-    "impacto": "Médio",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV"
-  },
-  {
-    "titulo": "Ibovespa recua com incertezas fiscais e restrições à exportação de chips pelos EUA - TradeMap",
-    "resumo": "Ibovespa recua com incertezas fiscais e restrições à exportação de chips pelos EUA TradeMap",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKV0FjeU9pZjFwZlBlcmNfUWxHRWhZY3Y1UkJoamlvNFZOc25wXy1HRW54RVdCOTRtWDN2amNjNkJlRkhLZlE0NFVGV3U5UDhvOUk2TmhCUnk?oc=5",
-    "fonte": "TradeMap",
+    "titulo": "Mercados hoje: PCE e IPCA-15 em foco - XP",
+    "resumo": "Mercados hoje: PCE e IPCA-15 em foco XP",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNEFjaU9KRXlpZkZIRUZJbzZLZTk3bjEzRDQwbks0aDJYQVdTY1RJU1FKNUpyMEJXd1pXMVgwWVY2a0Q2bnF6RU5yQU9LSG1JYVJSVEhoUFF2U3BnRV9mMGhfNlpRN3RLZmNzdzV5ZG1ZRDdvTlJlMW5qblpmejNZbS1PSlI?oc=5",
+    "fonte": "XP",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
       "IBOB11",
-      "WRLD11"
+      "KNCR11",
+      "CDB 100% CDI"
     ],
-    "impacto": "Médio",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar"
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Ibovespa fecha em queda contaminado por Wall Street - UOL Economia",
-    "resumo": "Ibovespa fecha em queda contaminado por Wall Street UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOVRJb2oweVV0dmdmb3U3RFdaUmhINVR5THo4WWszRHgzUGw1ZGNxT3VubDVLdHJnblNqMURGRFpRbDAwYS1JS0NRRERMeDUzTkJBR2JDR09ia0wzazdpelA2RHNTQkxqdGo5WXdXUURUcnVhRElIeTFxLWlNSHJjcHdYUVljbW1IUnNhdWkyd1hGaXFIWks0ODFsZjJKY2VjVGIwMlVhOVk3MXhwemhOUg?oc=5",
-    "fonte": "UOL Economia",
+    "titulo": "IPCA-15 de dezembro sobe 0,67% e fecha 2026 em 5,08% - Safra",
+    "resumo": "IPCA-15 de dezembro sobe 0,67% e fecha 2026 em 5,08% Safra",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2FDMW9NbmpVNDRYanc2Z3FNRVFydDZLaTZMQjJMZFhnNDNTZ3ZxX1JZRW11TGN0QkhSdEo3d1RvLXQ1NnVCWEFqOGhMeWNwYTRjTU5PVFh2RUlXTU05UXFkeHk2UkVVVm5HcG9UZDNkc3FKal9uMldGTUw0NEV6a2xGakpYc28?oc=5",
+    "fonte": "Safra",
     "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
-      "IBOB11"
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
     ],
-    "impacto": "Médio",
-    "explicacao": "pode mexer com bolsa brasileira/IBOV"
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia - UOL Economia",
-    "resumo": "S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRU85am13bEkyU19mbDJ6UG1DQ1AtU1Z5akJqT1NkdTUwMGlncXd3akZLSWVxYzQ2RWtmcDM4THRnWkxpZkxwR2QxTTR6el9rbk0xdW9KQ3V5LVN0NWUzSDhQMDJyMjlxOXR6ejZ4ZllidlVkLWU2MC1UVEFmeWZ1MHh2enNyZE9lbkJwX25PZUIxLVFXN2xER2VYb0UwRkdrVXlWRGppc21ibGZWNGpaQ092bXV6UVBINHlSZ0NzZTJsUFgyU2QtZklCei1aTmstSmNVSC1FeUhkZGdQMHZOdzhxUWNDMktpV3NRajl5c1VRZ1h5N1hGU3Y3OHJ5Ry1Ba3h3ejJqNEZNVGM?oc=5",
-    "fonte": "UOL Economia",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "titulo": "Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas - Estadão",
+    "resumo": "Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
+    "fonte": "Estadão",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
     "afetados": [
-      "WRLD11"
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
     ],
-    "impacto": "Médio",
-    "explicacao": "pode afetar exposição global e dólar"
+    "impacto": "Alto",
+    "explicacao": "pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia - TradingView",
-    "resumo": "S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia TradingView",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCUmdDSV9WTFhxS0dILWx1WHVSZDd4TVZRcVJfZ1FwQ2FRUHpOZGlkQWM4aER5SUsyeHh2TVllY084WUNlQzBCbW5id2JxNFpRZ0laeW5qVkQ5RTJ2eXc4UTliQ0RCRjBqbHh3Um1DUUpYOFJ2R2pj?oc=5",
+    "titulo": "S&P 500 deve ter abertura moderada após dados sobre a inflação; preocupações com a IA persistem - TradingView",
+    "resumo": "S&P 500 deve ter abertura moderada após dados sobre a inflação; preocupações com a IA persistem TradingView",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WRzl1NkVCQzRzbFZJajEtVFEyeXh3U2VQYUhZdncwX1VzMjF0M1NjR2RwN2ZHZldhSmtlZXljZ3dTdTFxandxX2p1OW0zR0oxQUxyTThiTUhCc3cxM3lyN0M0V3NGNVk4VlQ2VDd3OEl1ckEzVnFJ?oc=5",
     "fonte": "TradingView",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
-      "WRLD11"
+      "WRLD11",
+      "CDB 100% CDI"
     ],
-    "impacto": "Médio",
-    "explicacao": "pode afetar exposição global e dólar"
+    "impacto": "Alto",
+    "explicacao": "pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Dow Jones hoje fecha perto da estabilidade e Nasdaq cai 1,1% com restrições a chips - Estadão",
-    "resumo": "Dow Jones hoje fecha perto da estabilidade e Nasdaq cai 1,1% com restrições a chips Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa2tGTkstS1lHRDZlZzA0c1ItTjdQNFFvR1pYM0lCaUVFV29VUUYwMThuOS1SNXpIaEpIczd3ekRaN2JmbDJzMlI0Ul9MT0ZyRFcxdlZ6ZVRKVWF3UW5neF9tVmMyRHZKdkR6RGp3cVU0YjlHSTVnMk1VT0IzTzREVTJUeHNldnJvVktxNzNEdEYwbnM1SFlGVjFSc20wNGMxSmNsaEJaRWdiaVd4VW1pSTNVMEdUZnN4MU5Ldnk0VGtSVkY4ZlNDS0duUlVNckUzRjRpbm9kdFHSAd4BQVVfeXFMT1ZuSk8wMktmQVpVdlBxa3FraWZfZjZMNENxOGMyTHdKVGtBQl9DUVZJQlM1d3Vkcmc0WVRrSGMyYTA1bjJSY1RwNUlmWkNoYjEzeUNUVngweHJGMWF3WDRYWU1QVlZ3bXhHUEREeWRqTlE2Zy1qYm9CUlV6T0NuQzlzbkVjVDFRdm1kV25XX0ZaLXRVVFdvclBKVzQxMTVGTUlEU0JTR1Bnd1dqZUxZTEtoa2dxdVZEemJYSy00ay0yZmJjeXNmN0FfRWt4d3JaM2hYMkdiT2JlS2ZQQnJn?oc=5",
-    "fonte": "Estadão",
+    "titulo": "O S&P 500 vai subir em 2027? Histórico e o Fed discordam - BeInCrypto",
+    "resumo": "O S&P 500 vai subir em 2027? Histórico e o Fed discordam BeInCrypto",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uUDN3ekV1dWlVUW04cEZ5MWtqX1hjeGw2azdweWJvdUE4RnRsaXJ6cUxvTEx3QTAzSmdSMEliUkEzUjNyaG9IYXROTHVVeHlKSnFRdnRQeTA5SEVzbk93Rms1UTc4VlpwbkRmbUJB?oc=5",
+    "fonte": "BeInCrypto",
     "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
     "afetados": [
       "WRLD11"
     ],
-    "impacto": "Médio",
+    "impacto": "Alto",
     "explicacao": "pode afetar exposição global e dólar"
   },
   {
-    "titulo": "Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital - G1",
-    "resumo": "Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital G1",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDFLeGtLNG40aDYxWG9PdmMzMUNEdllrSDdCS1lTT1JJM2JmTzhtOTVBX1JBQ2U1X0pOMTZaZUROa05aUjdvZl9FeEtJdE9jUHR2dG9YRHdvdU5YSEFsUHB4d1FNaE92aXJBaW5WT3lMT3ZPemJJRWQ4YmF6Q3VlZy13cDktbzZEbkJEenNVVlIzMnFSWjE2a3pSUS1VbHRfY0hsSGFwN2dXZ3VPaHRwekI3YmfSAcMBQVVfeXFMUFVLQmVUTmtwNVFTT0ZoU0VoMVJBRGxwMVBvZkNDRmNnVlBCYU5zSEhHR2hMOHRNX3ZDaWlrY1NQYkMyVkxva05CNlJuVDgyN1NIWnZlVExfMmdSbjR3enRMYzdoOXBVQWF4WUFnSENFNUhYa09ndThPSVhkd1BDWEEzY29teThZdHNIN1JLSjJFXzZMRE9fcGdaWHBVNENUUFdWTDg0Wldabkhnd1Mtcmp2dVQyR0RVRzQtLUd1V1N0eEkw?oc=5",
-    "fonte": "G1",
+    "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08% - Agência Brasil",
+    "resumo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08% Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOakd5NGs1VGxwUnFWV1BXbFkyYXBESXVkOHVTeVdiNjduaE9mQ2dsT1lPUDZ5YXNVbmFKcll1TkFsaWpKRWVkMl9EUHdjX0pKMXJ2emVCYno0bHhUM19OQ190OWp4YTU0Q3dwXzlpRjU3SHpfS05ncEtoeEo5NXg4WU81a2sta0tpUVNPVG8tM2lNTnNsLXJ1T056d3ZKaEc0cDZ3LQ?oc=5",
+    "fonte": "Agência Brasil",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "CDB 100% CDI"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "Focus - Relatório de Mercado - Banco Central do Brasil",
+    "resumo": "Focus - Relatório de Mercado Banco Central do Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNHZHNHRJV2lLSC1xR3FKb1BhbjN5dmZlN21NTGQzY2ZxSWpVWFJTQkk4blNhUWtPU1E3cGd1Mm5kWGl1UEdCVS15eVlCbFotU2c?oc=5",
+    "fonte": "Banco Central do Brasil",
+    "consulta": "IBOB11 OR Ibovespa OR Selic OR Copom OR IPCA",
+    "afetados": [
+      "CDB 100% CDI"
+    ],
+    "impacto": "Médio",
+    "explicacao": "pode afetar a rentabilidade do caixa/CDI"
+  },
+  {
+    "titulo": "SpaceX faz história ao recuperar os dois estágios da Starship em uma única missão - Exame",
+    "resumo": "SpaceX faz história ao recuperar os dois estágios da Starship em uma única missão Exame",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVFdSOGM5a2pVUkhNYmdnVmN5Q0M2cWR1WGZYRU10elo1Y0RwWmFLdklNei1MQndmLUR2Y3h6MV9YUlNJODVUQkcwcTcyYXg2NDBLREZtRjBHa1dZTzdQV0JiaDVLSzJkMDl4WXVHbzJxd1pESG9rNVpTWVhmOVdXMHBSS0FoUEVHcmFXVzBmcFNFSm1mYnNmQXIzbl9fOU5oMEsxeHBXOHNNZkhDU3VyLQ?oc=5",
+    "fonte": "Exame",
     "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
     "afetados": [
       "SPCX34"
@@ -125,63 +174,27 @@
     "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
   },
   {
-    "titulo": "Vídeo: SpaceX captura nave Starship após retorno à Terra e faz história no 16º voo - CNN Brasil",
-    "resumo": "Vídeo: SpaceX captura nave Starship após retorno à Terra e faz história no 16º voo CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ0FVOTJpY1ZzTjFUbTV5UzlEYmNiZ2owR0UxS0lWU2RnNG5jYlByU2g2eFlsSHRfcU1FNUxCYk9yajFBRjJ3X1k0V0wzbGhSenpNSmI1NHh3MW0zeVlmOGRwZnJBQ294ekZVZDZxVGotSFczdWtCSTlxRmN3NENMNXB4MGh1THFfcHoxOHMwdGxrcWZOSzJianJVQlJYSmc2VWtqUWRnRGRDU3d5VWNMckdXOVB5WEFmUUhKcE0ycXk?oc=5",
-    "fonte": "CNN Brasil",
-    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "titulo": "Falhas expõem dados de 471 mil chaves Pix, diz Banco Central - Poder360",
+    "resumo": "Falhas expõem dados de 471 mil chaves Pix, diz Banco Central Poder360",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWhjU3pTbWtuZDZvUVZ4Z2RPRnJ5ajdSSjhjWVFEcVRyeWdoTzFFQUVjdkhaMkJzZnQyN0ktQTJXaC10Q1N1Z18zdW42aklGUzFKblgyVnJoZ3dsY1hzdURrdmx4V19HZXBKYVZVVVFWN2hnVlFjeXM4RndhZEtwNzcwZER5VHl1bzdmeWd0V0xwc3Bld0Q1UE80SENUN0dCSU1ZQ09n?oc=5",
+    "fonte": "Poder360",
+    "consulta": "CDI OR Selic OR IPCA OR Banco Central OR Copom",
     "afetados": [
-      "SPCX34"
+      "CDB 100% CDI"
     ],
     "impacto": "Médio",
-    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
+    "explicacao": "pode afetar a rentabilidade do caixa/CDI"
   },
   {
-    "titulo": "Pela 1ª vez, SpaceX alcança recuperação completa do megafoguete Starship - Folha de S.Paulo",
-    "resumo": "Pela 1ª vez, SpaceX alcança recuperação completa do megafoguete Starship Folha de S.Paulo",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcUh2cktFX2l4a1JHVWcxdzQyU2FGSUNiOFNMVWFvZlY2Z1N2MDU4UkVuRURIZFRPY1hYUWZpSTNmMndhVExjWkRPTnRPRDc3Z3k2dDRkTlZjemRtWTcxNktKVW93Zm5rSzBZRTdpMVRpQzg2MTV3ejlVbjR2OXdPM09aUURocW1jaEVmNm15cW9rVHJibDdKSmcyQTB1TTZmZk4tSGhkdzlwRmYyUExGX25jR1A0MFZOQ0xMRWJRWGE?oc=5",
-    "fonte": "Folha de S.Paulo",
-    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
-    "afetados": [
-      "SPCX34"
-    ],
-    "impacto": "Médio",
-    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
-  },
-  {
-    "titulo": "SpaceX Lança Starship para Realizar a Primeira Recuperação Completa de Espaçonave - Forbes Brasil",
-    "resumo": "SpaceX Lança Starship para Realizar a Primeira Recuperação Completa de Espaçonave Forbes Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTW94My1UMVZ6NG9iSXJUOE1Da1dxamtTSVlUQTFJY0ZvQ25qRVpxV1g1MDNZTVdWU3JOV2JUZFpKc05Na2VUS1pZV3JVM2xPOEpHSy1TMzZTUVZCRGhYOW9aWGhndjdFV0RiS1owdC10ZlZ1SkRES3hoZ2FSUEdPMjNsU25nbnB6djRmTy1wcWJFN0VQX2x4aUw2RU5SaTM5Ym9LbXpmVU1mckFZV3JzN0JiMDh2WjBrTUY0dnVwVGtpQQ?oc=5",
+    "titulo": "Como a Relação entre Elon Musk e Jensen Huang Rendeu Descontos e Prioridade À SpaceX em Compra de R$ 1,4 Trilhão em Chips Nvidia - Forbes Brasil",
+    "resumo": "Como a Relação entre Elon Musk e Jensen Huang Rendeu Descontos e Prioridade À SpaceX em Compra de R$ 1,4 Trilhão em Chips Nvidia Forbes Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xR2xRMUpDUDlsOTlYdXNIeURmNE1YNTZBVEpHV1NhZUctV01pSDdhdVoyUnBfZFgxSjhmS2wzV3BDLVdvcUltMlc2bk9fbTA1R1kteEpXbnBYM0NrNGhNYjBXb1AydUlGZzBSSE9icmFIa1kzcnJEUEp3?oc=5",
     "fonte": "Forbes Brasil",
     "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
     "afetados": [
       "SPCX34"
     ],
-    "impacto": "Médio",
-    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
-  },
-  {
-    "titulo": "SpaceX recupera o foguete Starship na íntegra em uma missão histórica - Bloomberg Línea Brasil",
-    "resumo": "SpaceX recupera o foguete Starship na íntegra em uma missão histórica Bloomberg Línea Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmpvWHJnWjBuT1NCNi1JT3NWMGk0LV9VeHEybXk0Y1hENXhhU1RQR2lOT1hkQTFocjd0Zl9PVlh3RjhNN1VFNjZPaTh0T1ZTYmZCUkczR1lsMFdjOEpTd1Izc0k1Mm9KZW5kbE9PMzRLMjdrMU85NmI2OE4tdlAzY1AwLVBwRDhrMGx6RXllRUhoa2drMDZ0RG9UWW1YTnI5Wmd5Rzk5R2dIQWNDYkZZQTNiVVhaQjdYYWfSAc4BQVVfeXFMTTk2RWFIUzk4MDNxX3RfWUktNjk4RG1kbFJWc2lsbVZ0NlNLQ2FfQnFRUHVNTjJqV0J1ZWViVVdnYUoxQURHWlBVMnBTdjlDOEZ3eUJpYzhHSFMwS0M0c0hkV1lyT3haYVpzQ2JCYVY0Sy00VHRXMUtPSlJEQzBHQ08tSjUxUFpwLXNqTXlSd0JvdEZRMFd6OUFrbjEtRnB0dTZSajlIWU81UU1NU0x2T3BnZVFrUmVCNFhQX28zb0M4Q2xqcTF4QlNOUzNUVXc?oc=5",
-    "fonte": "Bloomberg Línea Brasil",
-    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
-    "afetados": [
-      "SPCX34"
-    ],
-    "impacto": "Médio",
-    "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
-  },
-  {
-    "titulo": "Foguete Starship da SpaceX cruza céu do Nordeste e intriga moradores Vídeo - Metrópoles",
-    "resumo": "Foguete Starship da SpaceX cruza céu do Nordeste e intriga moradores Vídeo Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa2swYlJRRnFaSzBaVFVrZUlTMXBEWkJyejg2SEdLUTQzUnRTeTlWMUtWaG9XX3hSeEcwV2hBQXRzLXUzS1Jyd0NDd0NtR0ZpdFN3SzNEcjExSHd1eHhrYVR3RWZBVEc0Skg1S0lNWEF2YW1lMVJwMHlFZFNFM2RDbEx3dlhhNUZ4LVNGdENzVEVyVER3NGdrQlQ3b21VRmU4SThESA?oc=5",
-    "fonte": "Metrópoles",
-    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
-    "afetados": [
-      "SPCX34"
-    ],
-    "impacto": "Médio",
+    "impacto": "Baixo",
     "explicacao": "pode afetar SpaceX/BDR e tecnologia internacional"
   }
 ]
