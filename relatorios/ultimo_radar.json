@@ -1,63 +1,11 @@
 [
   {
-    "titulo": "Ibovespa B3 sobe 0,63%, com anúncio de equipe econômica e dados de inflação; dólar cai a R$ 5,64 - Bora Investir",
-    "resumo": "Ibovespa B3 sobe 0,63%, com anúncio de equipe econômica e dados de inflação; dólar cai a R$ 5,64 Bora Investir",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVjR0N0Z1S29qYkxTZlJlcnAxaFJPcmEwcTMtS0JhVlNzQktvS3VKM2xvNjhCcmU3Y3BqVUpmR3NtVmlySENhOTZrdWd6aVl6TlR5Sk1BQjQteThGa2IwTnB4YUphMDduMzIwMFFHWlJwU3JkRTBxMHRvdXhIX1M0Znp2Y2VQS2xMZ0stTnVkUEJKenBLZFQxd29zT0xoUFJVeE1wZlNDMVljVFJUZHMwQUgySlR5UEFHc1RpN1lhV25MMGpOVF9IMEh4dExObDhiUV9BOU1B?oc=5",
-    "fonte": "Bora Investir",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "c8f342c22e7a132f7e85d3c7bf0409f92a57e07ca9f9304262229a29b14c0bc6",
-    "ativos": [
-      "IBOB11",
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil",
-      "Caixa / Reserva"
-    ],
-    "score": 15,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo - InfoMoney",
-    "resumo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORDlFV1FNVm9ZWTZWT1hfLXlnYVdFd2lyVXF5YldwQnBMM05OODZIT2I1cG1hRTl6UjYyZFVSc0U0UVNjVi1TRnNiOThaNkRoODhFWUFzOVQ0c3E1a3loLUQxUm90amxvRS1DRkJjUXpsWkpLQnVyR0U5UUJfWHBfbGdwQ0pmdDZUUTUtTFNGX05VWGMwUjRRNFFZSC0wampLUzlXVThhQzN4cGJGS3Z4OXpIZ05WQ0xQTjRaRkRaTHnSAcYBQVVfeXFMUGM4dkxfbndfX0plbmN6UnpXeTRGNjNLX2pDOUc1V2NEbDlVNEg5aUg5VVVQZ2VTLXBlY3NHcEJQSlBsOE1yWFRRZmF1bjM0T0F5eU4wWkwxNnpxV3V5TEZDYlR4NWJYQk9nTVQyNXgzbEUzWnI0REd6QmJlclU0b25sM0lzc0ZCcllZRUt0RHJoRnhKYjBtUFNVaGYtcjlXSVZXSWhEaE5wNEhEQVhHUmJzcDFCd2loY1BZT3ktZW5zd2VSYkVR?oc=5",
+    "titulo": "IPCA-15 anualizado é o mais alto em 4 anos e pressão deve continuar em 2027 - InfoMoney",
+    "resumo": "IPCA-15 anualizado é o mais alto em 4 anos e pressão deve continuar em 2027 InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTzNFUVV5N3hsLWN2Q1ZMaHdTTGI0bmFuN2NteFZDc0lxZWJtSjB2R3Iwb21sYVlZQzZkOC1pMmRibDltbEtxT0p6VUNxY0FWVFVVRDd6cUVWM092aV9Nd3U3eXoxVDZ6NDh6ZkJDaXluQ1pzcG4zdHFfM2JsV1VxUHlDNTVNV2tHSFNnYkJnTXg1czd3ckphQlNMNzhGWE5ET1dhU0t2cWRZbXpfOEs1d0hWV3XSAboBQVVfeXFMTWtRN2tLdEk3aVNDUVdod2xrUkdUbE0wVElkNXlSckhLaUhnZUZtSURvWE5VM3d6ckRiZGhNel9IRHdYTFU4N2FsMjgxOEIxT1RZTUIxeUlaLWdGNGxvR0c2ZXFaVUFxbkpHdWxWNk1SR2dsNTBLSHRqeWZ1Y3J4WWYzTkZPVkFFeGlsVFFtWXhkQmZIc2R5UExXRTBoU3lzQ2U1el94T1RJLU9vcXVERzBKSzJEQjIwOTdR?oc=5",
     "fonte": "InfoMoney",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "3d451da88ad8bc2f456a3a2135dcd8016654279c7d690ce06fb24644f4792bf1",
-    "ativos": [
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Caixa / Reserva"
-    ],
-    "score": 14,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Mercados hoje: PCE e IPCA-15 em foco - XP Investimentos",
-    "resumo": "Mercados hoje: PCE e IPCA-15 em foco XP Investimentos",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNEFjaU9KRXlpZkZIRUZJbzZLZTk3bjEzRDQwbks0aDJYQVdTY1RJU1FKNUpyMEJXd1pXMVgwWVY2a0Q2bnF6RU5yQU9LSG1JYVJSVEhoUFF2U3BnRV9mMGhfNlpRN3RLZmNzdzV5ZG1ZRDdvTlJlMW5qblpmejNZbS1PSlI?oc=5",
-    "fonte": "XP Investimentos",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "32e5b12b43357e1fad98fa1cfa66adeba854e2fcf5d2c350657654d66bbe6b65",
+    "chave": "647e6a48fdbf4f2413aa95fedbcc27c0610b85e78f535c2bbb2e31af0a2f1dd9",
     "ativos": [
       "IBOB11",
       "KNCR11",
@@ -78,21 +26,23 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "S&P 500 deve ter abertura moderada após dados sobre a inflação; preocupações com a IA persistem - TradingView",
-    "resumo": "S&P 500 deve ter abertura moderada após dados sobre a inflação; preocupações com a IA persistem TradingView",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WRzl1NkVCQzRzbFZJajEtVFEyeXh3U2VQYUhZdncwX1VzMjF0M1NjR2RwN2ZHZldhSmtlZXljZ3dTdTFxandxX2p1OW0zR0oxQUxyTThiTUhCc3cxM3lyN0M0V3NGNVk4VlQ2VDd3OEl1ckEzVnFJ?oc=5",
-    "fonte": "TradingView",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "e30c835286128e20c4ce9fe581cba31c1c8f9fe81fc16d45c6a0bc7207db2a52",
+    "titulo": "Ibovespa tem valorização de 0,63% com IPCA-15, índices americanos e equipe econômica de Trabuco - VEJA",
+    "resumo": "Ibovespa tem valorização de 0,63% com IPCA-15, índices americanos e equipe econômica de Trabuco VEJA",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkZEN0ZwVU9BSml3X2FZNXBVMnRFTjZOYWxfaXhIdlBkYUwtbTViNnpiMUNuNHpYSDE2SGtfd2dEQkFSdEgzSDNvSUktcGZxVWY1UE1nWmlJRnlWOWhfc1l1c1NiWlhmQmJ5Q2dXM0l6RUU2eW9oOHpTSF93TExVM1R1UGRlalJ0bmVEcjNBN0ppMnp2eGFCeG1kRzdwUmF4SnR1NWVOU1o2Mk1CM1pkRnBva3VJYjQ2enZvZWhpQmRnb25nRUdr?oc=5",
+    "fonte": "VEJA",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "4785e652d20a101b37fa6133792fc9c98393b7f3d5f88a5349294610de12a8e0",
     "ativos": [
-      "WRLD11",
+      "IBOB11",
+      "KNCR11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ativos Internacionais",
-      "Caixa / Reserva"
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
     ],
-    "score": 11,
+    "score": 12,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
@@ -102,27 +52,69 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64 - Money Times",
-    "resumo": "Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64 Money Times",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xb0Rka2FxN3FYU2xTc0QxSzdDSUpGejZ3UmJTUlNpbEJVaHN0QWI3MGEwd2tvNHNyRldEOEJzTC15OGlkaEFXTjZGNjJybDBsN3pRQnZ3WjRVUnlsZjc5dXNfVQ?oc=5",
-    "fonte": "Money Times",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "25542d7e3ce8c837a16670b19da5b6b755bb342f2c3fb36f1bb2b719a6834256",
+    "titulo": "Governo sul-coreano anuncia transferência do banco central para fora de Seul - Valor Econômico",
+    "resumo": "Governo sul-coreano anuncia transferência do banco central para fora de Seul Valor Econômico",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnlKV0JMZHh5OXphM2J5aWczd3F0MnJqVktfbEhuM3hzdTlwbWtaY1VTMGhYWlh4NkU0cE40MFVua1ZqcUVfS3lVaUtzTzdKTi1zWC00bjBvT3YtZ0tVT3FjUkpwTU50Sm1xZEhpZGlOdVZ3U1JwNHprbXhfOWplbFdSM3RBSEtObU1kTFkzYWlvbm1QMzhTVGVIZkZzZXh4azg4d2l0NTA3aWw1ekVmOVA2dElqMnhjVWVOS2NIbWNoQlQxcHRINlF6MTlGd9IB3AFBVV95cUxPQXhybHBNWEpkdzJsb2RQT016MzRQZDM5Y2xhVUFpa1M0NFdoTXZkSFlTbk5uY3VDcmNnN1R0NGdjZVBtRTRnQ2RNUDJfenZudXNUWTdWdFIxRkQtOGZYQmlQT2dGYVdFMjgzcEl6QXdxanV5cnoxUzc3cVZfRnRjWHYwLWUwLUV4cm5YeVZ2aWxydUlsSnl1dW5ja1ZlRFloM3BQNDY1eTJlbDRQVFJ3X09SWlgwN0p5TkZiTkZYSzctMzEyNVBNV3VIc3g5azlDWXpBZFgzd2Q2ZDBh?oc=5",
+    "fonte": "Valor Econômico",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "cd54ef900f479eb50fee89a1b77fc0f0c6dce4e0f692cf88da2e98ff2b684c16",
     "ativos": [
-      "IBOB11",
-      "WRLD11"
+      "CDB 100% CDI"
     ],
     "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
+      "Caixa / Reserva"
     ],
-    "score": 11,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Oportunidade de estudo",
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central e APPA firmam parceria para implantação do novo Museu de Valores - Banco Central do Brasil",
+    "resumo": "Banco Central e APPA firmam parceria para implantação do novo Museu de Valores Banco Central do Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kcTBnV1hGa0YzMkNpdy1LTDdMYXFBMmxVMTRnOE04dlpKNUdLZWRMODlaRW90Q3oyQVNmaU00RFp0bmFKY2wwSURuZVFnR0pWNG9oTk9fX1RPU3Bpckt2RQ?oc=5",
+    "fonte": "Banco Central do Brasil",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "eaae4e56363e7b0a88ebf117aadefb28df15446b6cfdb20d44952102f9a027c1",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Os desafios do Banco Central diante de um 2027 de incertezas - Jornal do Comércio",
+    "resumo": "Os desafios do Banco Central diante de um 2027 de incertezas Jornal do Comércio",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXp6bTlRa2g0RnpicUc1SngyRTlKSExMZHBFcHhsUi1HLUJ3a21JOGNvaXJsODRhNXVldkJERGRCUjhxclktd0U0TWMtSVM4SnFDdV9xZlpVb2FEUWVKUFhNV0JqUHF3Q2kzVGlCNjc2bEZsMDdWNm5tSnByYnpjQ1Z0ME9fNkktSi1wY0JGOEkxbEQ2WWN0RlpLamRQYTRKUWc3eWVsYWlnUjNfTUllSHRTZ2xtRjBENDZWSzdlYw?oc=5",
+    "fonte": "Jornal do Comércio",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "dc1fc71ff510b1218bc52246d63b43daa7ccc61da3bf22f4a4def0d242d84737",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
