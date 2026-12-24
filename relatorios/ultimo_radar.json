@@ -1,80 +1,50 @@
 [
   {
-    "titulo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real - UOL Economia",
-    "resumo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real UOL Economia",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnMzVTNlZ1pIaVZabExxa2daVUd1bXloZ3E5RVlrZjBuTkY0Ul9IRTFiRWV3dDhNVnVHM2xjeWhRQXVGVVF3ZldCejFaamU4NEw5NFhpcGtReVhJQUM4SmxncDhzTmxNQk5VS3FnWlRTeXhMLTAtbmJqeTBIMFp0d1lB?oc=5",
+    "titulo": "Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros - InfoMoney",
+    "resumo": "Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZYkhGejdNMkNxWE16SDJ1WDI2UDVaWENWMGpQMXZOT2ZxdjkxZ0djeXpSWkpDdFZjT2p5ZTRTaGZJTlpHWGJXWFV3dlFUTEVDVHhYM2czV0N2aHhzLWFaWjlzb0F6aXFtWU5MVnY5TDVkak83aE1oRklYQdIBgAFBVV95cUxPb3hNemtQVXlNdERhTlRnMkowekR2QmlQVEFPS2VBcTlZRmMxWHN3b3lnc0ZJRm5VTkphdEplZ0tqRF9vZTFHM21lcFU0ZmxnaHFJMnBTcmZIQVVYOGdMWl9admNlVU80NGpVbjZUcWpsMHJYTFpRczl0LVJBMjdobw?oc=5",
+    "fonte": "InfoMoney",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "e55334f6a023cdf3683111ef6ce942d220f2a82ce9045efa48a5f553ae6440fb",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 15,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Oportunidade de estudo",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia - UOL Economia",
+    "resumo": "S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRU85am13bEkyU19mbDJ6UG1DQ1AtU1Z5akJqT1NkdTUwMGlncXd3akZLSWVxYzQ2RWtmcDM4THRnWkxpZkxwR2QxTTR6el9rbk0xdW9KQ3V5LVN0NWUzSDhQMDJyMjlxOXR6ejZ4ZllidlVkLWU2MC1UVEFmeWZ1MHh2enNyZE9lbkJwX25PZUIxLVFXN2xER2VYb0UwRkdrVXlWRGppc21ibGZWNGpaQ092bXV6UVBINHlSZ0NzZTJsUFgyU2QtZklCei1aTmstSmNVSC1FeUhkZGdQMHZOdzhxUWNDMktpV3NRajl5c1VRZ1h5N1hGU3Y3OHJ5Ry1Ba3h3ejJqNEZNVGM?oc=5",
     "fonte": "UOL Economia",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "5d386eece1e7d0caac4290081248d54ff6428b6497406c8688b6f67588cf6d2b",
+    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "chave": "67d2a2d6d73703899fcb9efdee17a3d094c932faabd891f214015ebfc4736a3e",
     "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
+      "WRLD11"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Ativos Internacionais"
     ],
-    "score": 12,
+    "score": 9,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "tem linguagem de risco/queda/alerta"
     ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1 - Valor Econômico",
-    "resumo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1 Valor Econômico",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5",
-    "fonte": "Valor Econômico",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "e1b473c2a08a65ac4423a526a29d70cfe26d07f4105171db6cf9cbb0197a6422",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "IPCA-15 encerra 2026 com alta de 5,08%, após aceleração em dezembro - Portal Agro2",
-    "resumo": "IPCA-15 encerra 2026 com alta de 5,08%, após aceleração em dezembro Portal Agro2",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGNqZTJwX093S2ozaHVZNERBN3A2T094bFFNcXQyOWF3SkRwNEZBTEF1bVF3LTVNeEo0YXZrUHhpbHFfUEdLSUV2NFkzeVZnajVjMFhpekpMa0d2Y2ljOXRJemY4Q2FMR0N2S3dnLXR2eWg5eWRsNVAtRDRkZkRUblAwcHVWd2lYZ3YzLTVEYm5pT2FibWEwc2xFeHRYcFE?oc=5",
-    "fonte": "Portal Agro2",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "80de9de5fb023b7350f445d6911e2514953dbc12554675f8ebf071f8c2564e9d",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
+    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
