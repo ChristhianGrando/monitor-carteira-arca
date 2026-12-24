@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 24/12/2026 00:57
+# Relatório da Carteira ARCA — 24/12/2026 17:57
 
 ## Carteira monitorada
 
@@ -12,116 +12,124 @@
 
 ## Resumo
 
-Notícias coletadas agora: 49.
-Notícias novas, ainda não enviadas antes: 26.
+Notícias coletadas agora: 50.
+Notícias novas, ainda não enviadas antes: 27.
 
-Foram selecionadas 13 notícias relevantes para este envio: 3 de alto impacto, 1 de médio impacto e 9 de baixo impacto.
+Foram selecionadas 14 notícias relevantes para este envio: 4 de alto impacto, 5 de médio impacto e 5 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Ibovespa B3 sobe 0,63%, com anúncio de equipe econômica e dados de inflação; dólar cai a R$ 5,64 - Bora Investir
+### 1. Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real - UOL Economia
 
 - Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11, CDB 100% CDI
-- Fonte: Bora Investir
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVjR0N0Z1S29qYkxTZlJlcnAxaFJPcmEwcTMtS0JhVlNzQktvS3VKM2xvNjhCcmU3Y3BqVUpmR3NtVmlySENhOTZrdWd6aVl6TlR5Sk1BQjQteThGa2IwTnB4YUphMDduMzIwMFFHWlJwU3JkRTBxMHRvdXhIX1M0Znp2Y2VQS2xMZ0stTnVkUEJKenBLZFQxd29zT0xoUFJVeE1wZlNDMVljVFJUZHMwQUgySlR5UEFHc1RpN1lhV25MMGpOVF9IMEh4dExObDhiUV9BOU1B?oc=5
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: UOL Economia
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnMzVTNlZ1pIaVZabExxa2daVUd1bXloZ3E5RVlrZjBuTkY0Ul9IRTFiRWV3dDhNVnVHM2xjeWhRQXVGVVF3ZldCejFaamU4NEw5NFhpcGtReVhJQUM4SmxncDhzTmxNQk5VS3FnWlRTeXhMLTAtbmJqeTBIMFp0d1lB?oc=5
 
-### 2. Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo - InfoMoney
+### 2. IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1 - Valor Econômico
 
 - Impacto: Alto
-- Ativos afetados: WRLD11, CDB 100% CDI
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: Valor Econômico
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5
+
+### 3. IPCA-15 anualizado é o mais alto em 4 anos e pressão deve continuar em 2027 - InfoMoney
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
 - Fonte: InfoMoney
-- Explicação: pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxORDlFV1FNVm9ZWTZWT1hfLXlnYVdFd2lyVXF5YldwQnBMM05OODZIT2I1cG1hRTl6UjYyZFVSc0U0UVNjVi1TRnNiOThaNkRoODhFWUFzOVQ0c3E1a3loLUQxUm90amxvRS1DRkJjUXpsWkpLQnVyR0U5UUJfWHBfbGdwQ0pmdDZUUTUtTFNGX05VWGMwUjRRNFFZSC0wampLUzlXVThhQzN4cGJGS3Z4OXpIZ05WQ0xQTjRaRkRaTHnSAcYBQVVfeXFMUGM4dkxfbndfX0plbmN6UnpXeTRGNjNLX2pDOUc1V2NEbDlVNEg5aUg5VVVQZ2VTLXBlY3NHcEJQSlBsOE1yWFRRZmF1bjM0T0F5eU4wWkwxNnpxV3V5TEZDYlR4NWJYQk9nTVQyNXgzbEUzWnI0REd6QmJlclU0b25sM0lzc0ZCcllZRUt0RHJoRnhKYjBtUFNVaGYtcjlXSVZXSWhEaE5wNEhEQVhHUmJzcDFCd2loY1BZT3ktZW5zd2VSYkVR?oc=5
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQTzNFUVV5N3hsLWN2Q1ZMaHdTTGI0bmFuN2NteFZDc0lxZWJtSjB2R3Iwb21sYVlZQzZkOC1pMmRibDltbEtxT0p6VUNxY0FWVFVVRDd6cUVWM092aV9Nd3U3eXoxVDZ6NDh6ZkJDaXluQ1pzcG4zdHFfM2JsV1VxUHlDNTVNV2tHSFNnYkJnTXg1czd3ckphQlNMNzhGWE5ET1dhU0t2cWRZbXpfOEs1d0hWV3XSAboBQVVfeXFMTWtRN2tLdEk3aVNDUVdod2xrUkdUbE0wVElkNXlSckhLaUhnZUZtSURvWE5VM3d6ckRiZGhNel9IRHdYTFU4N2FsMjgxOEIxT1RZTUIxeUlaLWdGNGxvR0c2ZXFaVUFxbkpHdWxWNk1SR2dsNTBLSHRqeWZ1Y3J4WWYzTkZPVkFFeGlsVFFtWXhkQmZIc2R5UExXRTBoU3lzQ2U1el94T1RJLU9vcXVERzBKSzJEQjIwOTdR?oc=5
 
-### 3. Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64 - Money Times
+### 4. IPCA-15 encerra 2026 com alta de 5,08%, após aceleração em dezembro - Portal Agro2
 
 - Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: Money Times
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xb0Rka2FxN3FYU2xTc0QxSzdDSUpGejZ3UmJTUlNpbEJVaHN0QWI3MGEwd2tvNHNyRldEOEJzTC15OGlkaEFXTjZGNjJybDBsN3pRQnZ3WjRVUnlsZjc5dXNfVQ?oc=5
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: Portal Agro2
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGNqZTJwX093S2ozaHVZNERBN3A2T094bFFNcXQyOWF3SkRwNEZBTEF1bVF3LTVNeEo0YXZrUHhpbHFfUEdLSUV2NFkzeVZnajVjMFhpekpMa0d2Y2ljOXRJemY4Q2FMR0N2S3dnLXR2eWg5eWRsNVAtRDRkZkRUblAwcHVWd2lYZ3YzLTVEYm5pT2FibWEwc2xFeHRYcFE?oc=5
 
-### 4. Nova equipe econômica do governo renova ânimo, e Ibovespa sobe 1,2% na semana - UOL Economia
+### 5. Ibovespa sobe, mas sua carteira cai? Entenda o que está por trás dessa diferença - Suno - Investimentos Inteligentes
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: UOL Economia
+- Fonte: Suno - Investimentos Inteligentes
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUnp4YTVNRGxkU3RWbnluQ3pZSC1hWjlXNzFTclVRM1FKZHBKZ2R6bEJyZk9vaGRNNEpCS0dpcC16aXBFUnI2VXRoeVlRSEl0dU5GLUxRWUYxdlZMdDJLV3h1QnBvaDJEWFowWjVva3YzNk1FdTc1dllUY01PWmszN1pmNm9hVVV4MHhKeldzYi1xaldpM09FQkFSc1lnZmJQZmh5NWhSU3BFYTFhTU52SDJvVHo5VkVoNzVYclJxcGZGeHhCTFRBR0RPOVB1dDVNTVhJbTFNcGw4Vlk?oc=5
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE0wQmRjNEczcWxXOWlwYldveFBkVUhZQXI2SWFpa2pxSXR5ZUl1bnNod3JwTVcyRGtabThmSmFmUlI0N2h1UUlhUXdpRVdxNTlvd21PZnNxaFdMTnJZVGxkWlBCVjROc0JjWDRRSWJ4YXdyWG1ueUhJ0gF8QVVfeXFMUDhkZWdmSjMtbHZSTTJwVUdHOXkwdVFEY1JJRXNmWTJGLVRpb20xckxTOVhsUVJuWmJINGRtUEpQN3R4azF2VkZERWc3SEVzdGZSVHl4NkxhOVdaU0hrWVhWQkhDUThvOERlbDhhOU4tVWVBU2otMjRKRV85Qw?oc=5
 
-### 5. Por que o foguete de Elon Musk iluminou o céu do Nordeste brasileiro? - InfoMoney
+### 6. S&P 500 caminha para 2ª semana seguida de ganhos com recuperação de ações de IA - InfoMoney
 
-- Impacto: Baixo
-- Ativos afetados: SPCX34
+- Impacto: Médio
+- Ativos afetados: WRLD11
 - Fonte: InfoMoney
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0NtZ3lTZ2Uzc2FGNFpRajVBN01zbTdWX1U2a2oxNXgzUGQ4dnNWWHI5VmZRb1FLTE44WTBScGpRdy1HZ0lQd3I0ZWo3OFZ4ZDZJMU9rMmtyWDVDODJWTFpQaUZydTkwVUNmSmZncTZVTXg2QkdrVl9PNThjNXdXMkFyXzFsTEdEelVYTUd0MUNMRHM3eUdwVXg5NzUwMFM2TmtVTlZBSl_SAa4BQVVfeXFMTjhKT0RwWkpHMHBtX3lDWkxXYmJZNHpKYmYwU0c3WFVoZGVXWjFRYmhDYklxYVZhempoYzV4b3VfTkFGZUI2dXFFYzdZdXkxTkpmcUV6el9uR1ptMVVLS3hhcE9YVEk1R005TFdaSWw4TEZLSGpqdlVzekRmMXFQR0o2V1N1cVpwd3NhVEVNN3FWa09oa3dienpobUNmMUVOUmhnaHI2NkYtRV9iT3pR?oc=5
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzRaYlV0dlE5b0hmYmJRVDhBUXZmMGxmU1VPNXpZb1dwX25LQjZZQWxzM1RkS25hMFpuYm1OVmFfSERrbTM0MDJEMHVhLW9taTB0RmVfYjEyV0Q0U2ZQUWg4eEl1dEFMYzVuUzg5WjBWTGk1aTBBUm5sdDVHVmVjLTVIRGpIS2hnV2luQW1fUW12Sy0wMzdQTDBlSGU1X0tqd3V4a2JHZTEwRW1mc29IYjcycUNobTjSAbwBQVVfeXFMUHRtT3BkOUJkSFdfczhHMHUyT0hTeVA0bUE0OV9ER1NYcERpcDNod0VobVFZZEFCdlA2cHNUV2JTZDJJbTZTWDlWTG0tY0RlSzh4UU9TaWgyeUgyQ0xyem03ZVBkcXVaeXhHODJtdGVWYW9TUVBaSFNfY05BeTZfd0tWR19QSzlSOGd6MG5kVzlmcm8wb1R6T09GOFVpaUFKREQtbzZRRzN5Y09BOVFCZkk1cTFjbHFtSW13ZG0?oc=5
 
-### 6. Elon Musk e Jeff Bezos estão entre os que mais enriqueceram em 2026 - Fast Company Brasil
+### 7. S&P 500: por que FICO, Coinbase, Intuit e Lululemon ficaram para trás? - TradingView
+
+- Impacto: Médio
+- Ativos afetados: WRLD11
+- Fonte: TradingView
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE15YjhxSlI0bGJOb2doUGVRV0RkX2lYSWRTQ3ItOW9IVnc3WFNOaW1jUUNPdHZCQjlKeFJ3RzV5aWwxM3dMZjdKc25jbHJMUlRyMzVFVzZDLVJoRHJjU2lVSThVN1ljdw?oc=5
+
+### 8. SpaceX lança Starship em 16º voo de teste e captura propulsor - Portal iG
+
+- Impacto: Médio
+- Ativos afetados: SPCX34
+- Fonte: Portal iG
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNYXplQTJ0d1NuNG83VWV0WWppUHhMVWhqc3NwRFFnRmpYRVRVWmJjdUNuMGpkYV9QTHlBTTNONlk0djJTZEI0dWhKMkw3SEE2eG5VZk9tR0xxUmUzWWxsWkR1QldGYWdHUW0yYllmT1hmdnpGS3ZfNm53SEtCOFRDQmFqWG1aTHlCd19iMm1VTUFYQlMtMEoyS0NDc1FScGJlV0hjd1RYWU9DM0xfa3NnODRSbVZpd1HSAbwBQVVfeXFMTzJBMWZnb3k4amxheE1VQllFSDgxdU5vV1Q1UmVVTnh0QjVVOEZyNlB4SHRzNkRBN1pIeU9zSEFwMzJhT05RVS1EOHVJM3VyNjdFMkRWOVlURWs2U2NlZ2JNMkgySm5lYzhOSVhRSEJLZUJlVk5feHo3OWVrMm5jRUdRaFFYSFBhems2R2dxa2FoTU9lYnRTLU5zMnVxdEE2c3lNLVdWUnVJRzVZWWFsTUl2TlVBZkwyM2dGdkU?oc=5
+
+### 9. Banco Central e Fazenda nas mãos de banqueiros é compromisso com ajuste fiscal. E os juros seguem nas alturas! - Auditoria Cidadã da Dívida
+
+- Impacto: Médio
+- Ativos afetados: IBOB11, CDB 100% CDI
+- Fonte: Auditoria Cidadã da Dívida
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWF5Z1BjcXl2MktuUkU1S3VFQU9TcHY0bk9rUmF1NHFSdDQ0UXBRNG0yOVY5bFp6MllZbjNYWXRVQmgzVzdvQXVzVnVyazU1RFh0SWNuLVVmVFdLbVVJajFocWNmQ0RJQy15bU81SjFFRXVwRU9YREMxTl9ObmlsTThnb0FZenVTc1VpWTBCemhEbVlGdXNBVEw5VkhDdjBvMlJQN3EzbWx2YzJHN0FXYnZveGRmbTZpbWg5YUV6ak1VWUpsY1hWdjcxZUJlSTR1X1ctazNDYm9WaEt5N3U0RGhqZw?oc=5
+
+### 10. A Bolsa americana está na máxima: isso significa que está cara? - Nord Investimentos
+
+- Impacto: Baixo
+- Ativos afetados: WRLD11
+- Fonte: Nord Investimentos
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2FhaUNYc1BkdFFNVkFwVkZNdEctekw5TWxRNU5UbHhRS0JobUcxU3BYeTM1MnBWNERBVWVnVklHZzVUallfNHN1TU50MlNlTDFLczBTd05JNjhvUjJYczhJcTEycXJBX1lTdWZoem1PMmN6NGJMVXh5MnZYdHFlZ9IBhgFBVV95cUxNcE5KVnBHSGdyVU9KR3lsbENVMXZYTjRPQ2hvSC1WQjByLVdqUV92b1B1TXRaSl9JLXQwZHNaRDI3OVNrQzhwRHRNN0FLdHZfOERydDktWU9sYzYxS2JuN2tBaS13OXQ2bGdydVZNd0oybWstM3JWM0hhTy1sdkVfMEhjWVp0Zw?oc=5
+
+### 11. Bolsas norte-americanas sobem após extensão da trégua comercial entre EUA e China - InfoMoney
+
+- Impacto: Baixo
+- Ativos afetados: WRLD11
+- Fonte: InfoMoney
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDZHOXFab0FtYkxGcU1LVi1ZUTRJb3QxX01GaV9jSjZyQm02SWFhdmZKN0F3OUgzQzBsQndsQlVVd2Z6ZWQwbmwzd0RLN004MlRDVWpWUDI0TlBxLVdYNlkxLTZhcDI5STJHcmpVZ1FZZUtTRmtEUEFHZGczeUZQV3lJRWlzRERSQzF1ZkRLMHlpaDZBck1zQ21CUWNEZmZzck1kU1hrR0Izd3FmM3hTQ3ZUNVY1cVhxVmhJSdIBwgFBVV95cUxOdlU3YXJpZnl6NXZKcS1HWGIwdWxSWDR6U2E0bUNwS3lOb1RnWUJIOGhZb1J6Qy0zQTh0cnF6MktwVlE0ZjQzY1kyM0hscVRWNDFwT1pubHd0V05DaVdmeFVRUEoza296S1B4blgxUk1fc0I4aEU5RTFXTUVkRGJnTGpJZkw0dWFEMFQ1LVhRcnJ5cjhUOXJiUjRjX29PRXZXaWdWWnl4a2Fnb1lBNF9LTEpIUHdBRnRsLWp2aXB0M3Nydw?oc=5
+
+### 12. Por dentro da relação de Elon Musk com Jensen Huang - cadernomercado.com.br
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
-- Fonte: Fast Company Brasil
+- Fonte: cadernomercado.com.br
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxPbUlaRGJ6bXM5ZVJpS0VsRWNPQ0xFZnBBMkhISmJGQXp1QmVOY0J2eDFFNmp2Y1laaE1GVnFEdkw5UVdBUEVVbHVwaUNnYmZKS0YwMXFwMTNKTGEzdWxiMnNYYV9vY1RRS3lheEc4bGwyaVQ3MXhCM2hPRzh1dVlNemtGMldJcEE?oc=5
+- Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXgwLU11MG9SOGhCcXN1UWp4WC01aElTbmtpOGNnaF9CYUFYV0tLTVBuTktPNlQzQ1dGNUNFRnN0Yk5laEc0TFp6czRBSllwQlRtNkpUTEVYWUZ5MnNUZ21vYUROQWl6bnAtR3E1NXNpMWpYRGJBM2RjVC1PenN3dXFpTERSZ2tJWERDaGNkVXhFZw?oc=5
 
-### 7. Elon Musk e SpaceX iniciam doação que pode superar US$ 20 bilhões para Contas Trump - Vero Notícias
+### 13. SpaceX captura propulsor e avança em missão histórica com maior foguete do mundo; veja vídeo - Exame
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
-- Fonte: Vero Notícias
+- Fonte: Exame
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVDFGN0pRRkk0ZW5Mb3VXT2R3ZlJsaFR6eHMydEwxUGpoUEFpdjU5VVBDTHdUSTd0c19FUjhTcWFSQ1NmcG5Tb2tIdDVCNjAwU2VtT09zeUEzLWxiMnkzSmI5NkFVSm1UWXRKeENWZUkyaElRczFaVGo2Wm54VmUwTVB1NG9RcnpHM3Z6TENPSVh3WjFCYzgwNFdWNFFTd0xXdWJoY09wa25RcTlPN19KQnZ4OVlZMjM0?oc=5
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXB6QXhmOWgwQ2sxN1FqNE1BbXV4U0NhS2IxZmI2RWhLSmdyN21ZdDU0dHVzbkZnWjMwbkRzZUxKY09wMFExWFJDYVNKOEJDT1U0azBtOUQ3UFA4Qk5HNGFQZjB3VEdlZFFfdmY5SFVlZUZwSzRaak84WFJWWHRRcWpnUjFMTTlBc0hfUWs5aG1STHFuekhMS2h1OXlsWnNuQzVwRnhpNS1MUlVoXzE0NDJHeFZ2QzNPNHVnTw?oc=5
 
-### 8. Os desafios do Banco Central diante de um 2027 de incertezas - Jornal do Comércio
-
-- Impacto: Baixo
-- Ativos afetados: CDB 100% CDI
-- Fonte: Jornal do Comércio
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXp6bTlRa2g0RnpicUc1SngyRTlKSExMZHBFcHhsUi1HLUJ3a21JOGNvaXJsODRhNXVldkJERGRCUjhxclktd0U0TWMtSVM4SnFDdV9xZlpVb2FEUWVKUFhNV0JqUHF3Q2kzVGlCNjc2bEZsMDdWNm5tSnByYnpjQ1Z0ME9fNkktSi1wY0JGOEkxbEQ2WWN0RlpLamRQYTRKUWc3eWVsYWlnUjNfTUllSHRTZ2xtRjBENDZWSzdlYw?oc=5
-
-### 9. A conta do Banco Master: Banco Central liquidou 25 instituições financeiras em 2026, mas ainda tem trabalho pela frente; entenda - Seu Dinheiro
+### 14. Governo sul-coreano anuncia transferência do banco central para fora de Seul - Valor Econômico
 
 - Impacto: Baixo
 - Ativos afetados: CDB 100% CDI
-- Fonte: Seu Dinheiro
+- Fonte: Valor Econômico
 - Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMigwJBVV95cUxOMkotMTlFM1htN2psQ1JOVHdBeDJHdjY4VG5vd3ExVWR5X3RITUk1ckZhWldsVnltTTU1QmRSZi1wanp2aGxaQnhhbEZFSnBmOGdaQUtCNFlYSnhYQkNUUHlENEVEaGl1YzVmSVZjTHZQRnNjV2Ntd2ZJQm1oS3FTQzZYem8tVTExM3NIaUx0OVZhY0NyTldIOTVDcEZUaEhSTHlhQ2k0dHB1SC1BUUt5T2h2ZWFqS3ZURWVtYmtnSVd2WWNGdl9Bc0VKd2Zlb2l2dUhqOFNtclVrWnk5STBfbVhGX1JYYmFIeUR1Y3JKNWZmMzhaai1EaVM3eTdtVU1BVGhR?oc=5
-
-### 10. Neon expõe 471,8 mil chaves Pix, diz Banco Central - Safra
-
-- Impacto: Baixo
-- Ativos afetados: CDB 100% CDI
-- Fonte: Safra
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE81ejZoc2V3UTh0U05ZSVd5WkdBSlpQNHg1NF9YTUpVclk1Ri1TX3RiSnlMNUU4SjZLdHp5el93cFlpWjEwRjMyYkdWcEI3SGhCcVExVll6emgtUF9sc1F3Z0pUbE0tQTlzNjh5WHl6X1VOQlh0Vl9QQzFzMA?oc=5
-
-### 11. Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados - Folha de S.Paulo
-
-- Impacto: Baixo
-- Ativos afetados: CDB 100% CDI
-- Fonte: Folha de S.Paulo
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGxqZ24xamdZeEk5ajVOMG1RZVRSOEZtdWdJR1ZXNGFHRmNCcHk3TUkxWlBaYi1leTRYcnhDeW1mMWZuZWFDbHpTM2JrSVozNURjVXdPVW15aTEtV1FCZEUyMjJ5YzNYSFMxbC1fRXdfcnNES21fLXVxYmhaTlRkTjhvUlJaeHRSckpBQm1SMjFQNzlQS2lLYlg2cGdLMHROaVpoYUlpdGVDcXRYdmszWDNxS1J3elhSWlIwVTktOGd3ZHB5RThwYw?oc=5
-
-### 12. Banco Central reduz pela metade previsão de crescimento do Brasil em 2027 - Gente Seguradora
-
-- Impacto: Baixo
-- Ativos afetados: CDB 100% CDI
-- Fonte: Gente Seguradora
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWJSQ29faDFibTAtY0VZeFZZVlhPTUFuaDhfZVF3Nk1od3lYdHlzLXAzaFJEMjI0cWJBX3I1UTIzOE9hNlV2RHYxMDU1azBOMzFwSlB3Z3Z4U1VIUy1RZ01rOE5YOTR5OVN4cjliZG9ScS1Od29yb0puZUpEaDNMNE4yVWQ4MUpwVkJZazFscHYxa3RXLUVkVUZPOEx0aDVpcnN5RjBmYVA?oc=5
-
-### 13. Banco Central e APPA firmam parceria para implantação do novo Museu de Valores - Banco Central do Brasil
-
-- Impacto: Baixo
-- Ativos afetados: CDB 100% CDI
-- Fonte: Banco Central do Brasil
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kcTBnV1hGa0YzMkNpdy1LTDdMYXFBMmxVMTRnOE04dlpKNUdLZWRMODlaRW90Q3oyQVNmaU00RFp0bmFKY2wwSURuZVFnR0pWNG9oTk9fX1RPU3Bpckt2RQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnlKV0JMZHh5OXphM2J5aWczd3F0MnJqVktfbEhuM3hzdTlwbWtaY1VTMGhYWlh4NkU0cE40MFVua1ZqcUVfS3lVaUtzTzdKTi1zWC00bjBvT3YtZ0tVT3FjUkpwTU50Sm1xZEhpZGlOdVZ3U1JwNHprbXhfOWplbFdSM3RBSEtObU1kTFkzYWlvbm1QMzhTVGVIZkZzZXh4azg4d2l0NTA3aWw1ekVmOVA2dElqMnhjVWVOS2NIbWNoQlQxcHRINlF6MTlGd9IB3AFBVV95cUxPQXhybHBNWEpkdzJsb2RQT016MzRQZDM5Y2xhVUFpa1M0NFdoTXZkSFlTbk5uY3VDcmNnN1R0NGdjZVBtRTRnQ2RNUDJfenZudXNUWTdWdFIxRkQtOGZYQmlQT2dGYVdFMjgzcEl6QXdxanV5cnoxUzc3cVZfRnRjWHYwLWUwLUV4cm5YeVZ2aWxydUlsSnl1dW5ja1ZlRFloM3BQNDY1eTJlbDRQVFJ3X09SWlgwN0p5TkZiTkZYSzctMzEyNVBNV3VIc3g5azlDWXpBZFgzd2Q2ZDBh?oc=5
 
 ## Conclusão para o próximo aporte
 
