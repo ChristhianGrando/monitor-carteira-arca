@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 25/12/2026 00:55
+# Relatório da Carteira ARCA — 25/12/2026 17:58
 
 ## Carteira monitorada
 
@@ -13,51 +13,83 @@
 ## Resumo
 
 Notícias coletadas agora: 50.
-Notícias novas, ainda não enviadas antes: 18.
+Notícias novas, ainda não enviadas antes: 22.
 
-Foram selecionadas 5 notícias relevantes para este envio: 0 de alto impacto, 2 de médio impacto e 3 de baixo impacto.
+Foram selecionadas 9 notícias relevantes para este envio: 1 de alto impacto, 5 de médio impacto e 3 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. S&P 500 e ações de chips recuam após Trump anunciar assinatura de lei de exportação - Investing.com Brasil - Finanças, Câmbio e Investimentos
+### 1. Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair? - UOL Economia
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: UOL Economia
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw?oc=5
+
+### 2. Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking - Money Times
+
+- Impacto: Médio
+- Ativos afetados: IBOB11
+- Fonte: Money Times
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2VFSjhCQ2hacHpWVHpwMFBzTXI0Y01vd1ZZazEyTWJKbzl0Y05xLUNaVGtPLVFFUlJfa2Q3WnRaMENLRHlhNWdtOWpkcVA0QmJxVkxOQkxFQk9TUi0wSllCci14aG1lMGRTNnN5R3AydV8wMXlDTndSQVk5UVRBUlU5R1RwOVRKOEJjOXZvdXk1NmpOZTRNbUlfNUhEZktQU01wSFA4Qmp4dFdE?oc=5
+
+### 3. Ibovespa abre em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12) - Jovem Pan
+
+- Impacto: Médio
+- Ativos afetados: IBOB11
+- Fonte: Jovem Pan
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMiakFVX3lxTFBsTjJ2aHVYc01EZFJYbEEyT0xqOUN4cEVKUkRieWZUU0toYVBSMFZyTXdsenNGNnNQcW9fWUlxdnBKeVBla2g3M0VWckhmRF9BOXlRYi1fczE0cDdDT1FRUTlGS2NXLTlEeWc?oc=5
+
+### 4. Ibovespa em 2027 – o peso do capital estrangeiro na Bolsa - ISTOÉ DINHEIRO
+
+- Impacto: Médio
+- Ativos afetados: IBOB11
+- Fonte: ISTOÉ DINHEIRO
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzRSLVZjd3UxVmctMHhBbG9Sd2dGY1JsRUM1TXhrSmpQNFVDQ3Z0MmI5bDNxWHZ1cm9fRWN2UDVPeDBBWE5DYXVFbnE3aFFBY2ROeHE5SWtFQ3JDWXVFTXMwNWNjSVdkOS1FVFpFbDE1aXhnaDVvZlRtS2JxUmQxbTN2MGFIdw?oc=5
+
+### 5. S&P 500 caminha para segunda semana de ganhos - Portal Terra da Luz
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos
+- Fonte: Portal Terra da Luz
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWVNqeVVBNjU4MWNNcVdoZmphSm9FLWF0d2JfUU1HektMZzJxZXljdmJtckE4VjlteHV2V21heEhMRzZhbGtfRWxJd1FrMGt6V3JwU2JtWjlmeU1YQWFVU194NmRuaTI2QTF2Xy1tQ3F0RnA3Z2dQVVk4RzZSQ3lPcHRHY1g4bG1rNGphUEl6aTVXemtndHFzQXRrSzY5a3JDdGdLb1NiT3l4eFRITTZHeDNCcG1jX3c0MFp4anE0U0lyekZCOVhIS0ZJc1pMSUFyVWlkRQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxNM0dXTE0wOUpLdFZCZ3lwU2RCb1hKY3p4TGpUR0c4blMtZ1Aza2xzNjJTRlljdGtzV3N2RFZSb1g2MVVFSno0cVFISkpOWjFVbjZac2VuOU5OZGJ6SmlOOEIydm9ETl9NUlVkV2JNV1NqcldjeHhaV0VZdlN5WVhmVmR0VXEyRVlKNFNzTWszMmZDTl9rYkF6RmtrNi1teEc5RmY0UE5B?oc=5
 
-### 2. Wall Street fecha em alta na véspera de Natal; Dow Jones sobe 432 pontos e Nasdaq atinge máxima de um mês - ADVFN
+### 6. S&P 500 pode cair 15% até o seu menor nível de março, alerta estrategista de Wall Street - BeInCrypto
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: ADVFN
+- Fonte: BeInCrypto
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxON2k5dWppLXpERjJRZU1TUFM2ZWhHX1pTMlVzZFd4a2ZwT0pRZVdhdER2dWdrSk8xeDJndnRSVGhZVG14UGgzMTZRaEt4QS1DSmlTd1VCS2JuT2FLZk8xOG9LOU9sd2RkdXgtd0pVWHBOT1RLMlE3T2lpM2YxYjBKbjlVOXBvNHJidnhDbUs0a1FZeEVycGc2LUF4RGsxWEE?oc=5
+- Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE9aaEcxZVczdXQ3WFdJSUg4aTEzcjFQLTNrVXhEVnhPLWlGOGw4Z1RwenZneXNiNElNUXh3MDl2WHNlSTRua3k0V3ZpTld1T1RpS2JBWE04UWwzQTJyR0U3YlplOTJpMk5YOWVMNUVNMA?oc=5
 
-### 3. Wall Street avança após EUA e China estenderem trégua comercial por seis meses - BPMoney
-
-- Impacto: Baixo
-- Ativos afetados: WRLD11
-- Fonte: BPMoney
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOcTRhYkNaY2hadHlVQ1l2ZHJiSmpodExrRmdqNnlORzlSOUFBdFZ2aWpPTWNjMzk3RnVYLUFOTVowM2p2UDJQa0ZSR19KR3Nhb0xOS3lvWkdpSTlBa0szWk9WZWl0bTl0YmRLZHFiQjZQWGF3aHRUVk81dnNSUFpMbDctOGZ6RGVxRi1WdnJ3MXJMdmJJclhQcjJDSm5UNDctLS1tMElnYWV1NTBsQkE?oc=5
-
-### 4. Ex de Elon Musk publica música com versos sobre traição após acordo pela guarda do filho - O GLOBO
+### 7. Entre tapas e beijos, por dentro da relação entre Elon Musk e Jensen Huang - O GLOBO
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
 - Fonte: O GLOBO
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR2hzNzhUcG04TFJqZVFDOGxIdk1qT2U3SzNNRGpYOFA1SE50MVFudzBLeHhGR09uR3ByY0lQTG5JZHNrTEx1TzdCRWluU2FiTm0xZE8zR3pRZjVGZEJhY3liZzhlSWRoOWNSMVRZamZLRWdVcVVsVU1lLWs3UHZEUmxOdmNHR09KMTVmQUxNRm1kZkRGWEdtcTlVVnFKUWZDanZUM1NSUDNETnNoQWhCTE91dmgwUmRUREx0THNKYWRsQU1FYTk4R1RrNks0YkduaDlZekpNSHc1dWNaUjk3T0l0Y2s5aUHSAfYBQVVfeXFMT25LSFUtZlk5aWpMdEZwRUdYM21STWtzUGVFQnF6ZGljcUNWQ011NnQxNk9ZamQzTkVVa2lRQUZmMXVabXF4Yk5hNUhZdTNfMDRCV0I1OEwwWnJzZlJ5YWpSR2F4ekhlNkVaTkY0MGd0ckdsWlBiaEVYUjZucmdsMmJoMTJVSGhLUWdnU3lVa0Y2YlJka1RidUlidEVMSHNtQnNLZFhRaE9rN3FGbHlyel9wQTdpOENiUE1LUTEwRFBDbDQyVW5NSDVYZEtJN3NqdHVpQ1h0Q1RlX3lYNUZyc3NQZjkwblQ5eFZPZUpTeHd4NXpveGhR?oc=5
+- Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZFdSU0VGS2h4U3BSTmtOT3IyQjduQWpza3AtcXQySkM4Y1BKNHRIbUpkY2VDMXdBZzdIcTNNTFVBTWdzajBZbThfc212WS0xUEc3V1JLeUd6clRGa1B4dE53MlNUaFpIa1lxcGZ4d3F4RTM0UFNoMVBGWjFMTTlGLTBQWmVBQkpPS1JlUXljdWhvX1M3WlRRMFBXV3B4bEozVnYzWGhwdWtqandheWdYeTJkd1ZzN3FSNzNLckJfdHdRZmpreEhFVWtncGNvQ1gyMlF2UFRtMHhJNmfSAeoBQVVfeXFMTm5ybkc5aUpkcFA1TTR2eDdEQi1mT2RZTTlrYzhpaEU3TVNXZ3p1SndjQTF6ZUZIUTBVMUFRZEFXMkM4enQzODhZeDMxRDlyYW1tbmJTRmk5cXpGSUwtMWtqTE5jVTlFQ1ZYT1JyMVdXaHl0UXRjcURlNElFZkw5X2lqN2tQLTdXZmRsVUt6Y19rWHhFMjBYRm5OUFVjMW82QUdkWmJCMlQ3N3hvdkZNNmZRdFZpMFYzT0tKaTVJSWxvQ2tKb3Y4U2RKd3JXUTkzLW00ZnRMY0JpYlF6ZDlBV0VxaTY0Um1zRnl3?oc=5
 
-### 5. Musk acusa Ucrânia de violar termos de uso da Starlink - Tribuna do Sertão
+### 8. Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon - O GLOBO
 
 - Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: Tribuna do Sertão
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkJqS2ctbWVzNHFNbXkwWlItUlBpa3JJQmVrTnl1ZXU2ZW5ybHhaZm9tQU9sU2cyaWlyOTFGNEdPQWZFRVpfd1BQMld5aS1CaXpCazF2dVZlRHFzWW5MUW9jTU9Zblp3OTA5UTNvSEJmdzBHY2k2dVppSEFLWDFvQUR5WUZEY1dyNkpaVnBIX1hUaU9VTnZ3QXptd3ZDUGd3SG5EQ0FvUVhLNGd6SUhZV3ZCZlo?oc=5
+- Ativos afetados: CDB 100% CDI
+- Fonte: O GLOBO
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVhCVXduVmR4b3QyZEhzbnZnSkdKcmVmbEIyXzNDcEdQODI2UHlqbnVGQnA3NFBHTW5TaG9uME0yOVpfQmVzRzh6V29QZkJCNmNhU244d1JSdl9xSklPOHl6OU1ublFRbmZIVVlmMkc2cWR5dDRWUXRJdGgyaUoyRENqa1FSR2lodWY3cXd3Zzd1UUFGYmdUREU4aC1RV01wcGJYb0o2Q29ZejhDZDlOLUZKVUExb1R2SlpvamVhTmVOZUpyQXNOcV9DUjRsUdIB3AFBVV95cUxQRzRXUW9QVldsNTRKSGdYM3FvUWxoSHhVUVJGejlzcWFXS3d6R1pDY0h2bWxoTkJzczhkdTVXNmpJbFRpNUFxWnJBMW9vTXBUcnQxNzdaRDZXSEJSUTdiVVJva1dxemlva1BEazRpb3lfd01JaW9EQ1VkSVR4dHJmV3pfR0VKNUNZRTlJcG1Xa1IwcGhETjg2OFMxa0pDTHBJOEdfM3k4ZVVhRjZzTTJDbjhQVEROYmpoRDNzeW1tZ1VvMEh0SXNSOWJ3QW91eW02VlE2MTdpdFJtUGNM?oc=5
+
+### 9. Banco Central e FICO avaliam impacto de teto de R$ 7 mil em transferências noturnas no Pix - Brasil Inovador
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
+- Fonte: Brasil Inovador
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPc2hFLWJhVWRaY1dVS0F2V3k2dU9tdzNIMDR0MkhIaTBuVUZOazYtSlRoWWVKeXpZVDJQNEVLMXVqZ3hzNEtKWmY2a04xQ0hRNGZ3cGFVMldxWm5EcF9vU1NDV2tEZUlCSHJQLUlRa1BMcGtkbE42NEhjNkR5QWw5czdDQldheW1BSFNSTHFIb3NlTjJiUlpURm5KYUpFY0tYZ1hCZW5JNTlZTzRBeWdqZjFvNVV3ZnFDSVVaTw?oc=5
 
 ## Conclusão para o próximo aporte
 
