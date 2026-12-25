@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "titulo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair? - UOL Economia",
+    "resumo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair? UOL Economia",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw?oc=5",
+    "fonte": "UOL Economia",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "57621578c273ecf4a045f4cfa3da6e56104c34e283eaec3a2a4ff7218353bb7f",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 15,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Oportunidade de estudo",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026? - Estadão",
+    "resumo": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026? Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSEFKa1NZaWlKazVNSmFucFk0VUFSLWFqZ2hyRklyNWF2MFI3Umd5cTdsSFJfS3k4cEFOdHltVGZPa1VaVzlXOUszcXV0a0xuVEhKNUhkREMxUmNuWEQySVUtTDFqUUZ4ZER0bGpxN0dYZnM0UnNwdGpLd1F2Q1pFcHhfR1QxbE9zaUVvQ3k3bGI3SVpQZW5aNFZDeWI1emdNdE91R05vekYzLVFQYWxNSGNJbDVVMFktYm9GcU1QOGhjdFFZalJlS0duNS02U1dKUDVHS215WUPSAd4BQVVfeXFMTmJORkY3b096TjhPZnJ4OTh5am9tbUhYb3Y5M29KeW5nT0hBSFlhU1hJRzRkWUM0QlIyV1FwRTZDcnAyc1RKck41a2pJNzhBVWJfcWxGWVJMamI2cy1HNkptbjJPY1hKSW0wRE9UQmVtUmdic2VhaDBWNGtvaXAzU3BsSGFjVXAzbXBaVHlWVEFRUEFzakRrUF9LbzBBeHNtMlBZODBIMHdwbTg4RmU3N191LVR5MU1tSkhhYVg1OEVkMkoxanRKejZVQy1jcmFoV3dsWUhSOWZ0ZzVGSzNR?oc=5",
+    "fonte": "Estadão",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "31ee27f0d61a644c6e45320cf39322f697df1cd6e32b7e1daa93ccb6b44729d6",
+    "ativos": [
+      "WRLD11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  }
+]
