@@ -1,82 +1,11 @@
 [
   {
-    "titulo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso - Band",
-    "resumo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso Band",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjZUZURuUDV2ZldfbjNWV2ZVenlzT09HakcyM3g1TlgzcVVKeURUcUhSR3Q5WE84V3pyM3NyZ1Z6aVJyOUYwX0pXeUFzd2lhMzYzaFJYMEhCczdhSHh5emJtNkFtUDQxTWg1c0dxa3cxMVp5TEsxQzBZa1NEU1JXZ01JM2xmMW9oN2RkbU9zX0ZwNGRIckNGeWlXXzBSUjhK?oc=5",
-    "fonte": "Band",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "75c382a91f9c0f47a7f5485f9c4f63fcdb75c4fbcae7076c46e3d240c01586ab",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 13,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "O IPCA de serviços mantém o Copom em alerta - Exame",
-    "resumo": "O IPCA de serviços mantém o Copom em alerta Exame",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NFFLb2d1T3NqYi1oekUwcG5fSkRWekZLWjlhNVdVUWM2bjlNUEN6aEJnSGNORzRyQTk2aTJIZWt5N1liNHhZck9VUno4eExYZExlank2T0tTQWoxNFZ6dW43YlhRWFdSM01ZWGJvdF84WHFaeUoyLWxpWmU?oc=5",
-    "fonte": "Exame",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "e0758c1395115249345ee50587f9412897a3dff2a1e26cfc5d3e4fe789a80d29",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Inflação de serviços desacelera, mas núcleo avança a 5,43% em 12 meses - ISTOÉ DINHEIRO",
-    "resumo": "Inflação de serviços desacelera, mas núcleo avança a 5,43% em 12 meses ISTOÉ DINHEIRO",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmlmQ1hMRWN5UUg4SWRpeFpaSTNPVkozbVZQdUZkSEpwb3FLMVdybTNNbmppeXJMMTRyUmxtNzJPVzZWZVYwUFI3akpyUTdKbmlJN3NnVnJxZXpZTVU3bVRLVVJQelRSYl9fRGMtS2N0VFdrR1pHdUpFSUlyTWQwR1BzZw?oc=5",
-    "fonte": "ISTOÉ DINHEIRO",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "35bc3bac8805d98f1e48d42001c9017fcd2c695048a472125413b0669303a1ba",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Alckmin diz que não há decisão sobre tranferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central' - O GLOBO",
-    "resumo": "Alckmin diz que não há decisão sobre tranferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central' O GLOBO",
+    "titulo": "Alckmin diz que não há decisão sobre transferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central' - O GLOBO",
+    "resumo": "Alckmin diz que não há decisão sobre transferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central' O GLOBO",
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVmVkVl9XbDVxNWpzdHAteGpIempQaXVfNzVKZ1BNN2lXZVdQd2VmREpFLUp3NFRBaTRsalpMTGs4amN0WGZUZERFZS1fcktkU3pkOFgyWS1VeF9HV3hJVG8xR0pXVGMwMU92WERURElUNlExd283NjhIcnNGa0hiRVlJYkZiQ0RnUnRJZ3E0bWZlcmx1WWVCcy1LRW05ZjA0ZlU0RVNrTjJORy1mMFFpZzRyZTVJa00zWnRaSmZRdWpEY3BLbHhQR1ZqLU01dzlVNXNMYkdvd2tlY3JCSWlrcHpOOXE4aDF3bTh1eUlWNm42dlNHYkRiMXlVRWh5czVmRTYyajU1eGpkbXFsSWfSAZwCQVVfeXFMUHZPcWh3MjRjSWtUYVktdlJGc2M5ZWlaVGVCdVRaWTMyekZ0Y0s5ZWZRcHFaZk1NRXZBTGtnQmJuUjJRZ2pUZ19sMGdSY3BRRkpCY0ZPYk5JVGpELUlxTW5BS3ZBbXNMaXJKc2hGVWJ4MElLaU05bXZTR1B5cXFKZzBzLU5tVW9MalJsdjVDZGhJRmVxNmNFOW5SWVVMNXpfV3dtaUZtMnJuMXhVNTNGMXJuNE0tQ3J1aG00VldZb3g5WUlYUTBWRER4dHBkcWlyS3lOdmFzalhoMmFfZ1RyX190cHBBWmNUQVpjM1NsQWhjaF9zRk9jZERYWGNIZkZVb285TW1kb0dSQi1kdF9SSk5OZGloYnFKMEtvUHI?oc=5",
     "fonte": "O GLOBO",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "7c317289e622af9a509f3abefbc2f53413a350b1ec3f4801a9bc7b765b49e2f1",
+    "chave": "bfaa8e146d4bd810a07eaae96646deac0c4767b33588d865b9de45634bddb9f3",
     "ativos": [
       "CDB 100% CDI"
     ],
@@ -93,12 +22,34 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5 - Brasil de Fato",
-    "resumo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5 Brasil de Fato",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWHpFWklEZXJpVDRLSkh0OHJZc1dENHl5c2EtNHFsNm15bW1UU3pTN1duRllSVU1BT0x0dUlfTUJfUGNENDd3MUNZdnlKUXVLWkNfNGVKZWwyUERHRzdVU3pVaVFEMlJ3aUdIV0NGT2pLZE1hc3BnVWwyWUUxYWY5M0JpNG9jeFhZUmNGZEplVWxiV2VKSUpVRG1HblZUTFJfRGF3WF94MmVkZkNjOTduMmREdUc4RzRJRGhnUDVmbk1rZndfdWxXZ2IxcFUxYTlZQUMxU3Jrd2RqM0hQSHB3cnZSRDE2cHJBTmpnMV9ZTnh5dVpEV1o1X0l6ZkpFeHpn?oc=5",
-    "fonte": "Brasil de Fato",
+    "titulo": "5 fatos sobre o Assalto ao Banco Central, o maior roubo da história do Brasil - Aventuras na História",
+    "resumo": "5 fatos sobre o Assalto ao Banco Central, o maior roubo da história do Brasil Aventuras na História",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOURrTmQyQXlaU0xmbEFFWWpydE5SV0NnN2RibE9hcmloTldJaDk3akVLRF9wSzMtTl8xVXk3anRhMTZWTmtGaXNsamU5LTVUaHI3Z1E5NFZvX1dTT0Z1Ym1CbmNERURpblFFTHlWX212dFQ2Y01wZjNma0R4N0FiSFZIMmludzJpX3g2dU15NDhZc0x2aEVQZ3hVbG1IMkFFczlpdTdHYzh5LXo2U2NmX3RDN0N0cVU2UWNuX0JDeFZqZkpRUW9RT2xkX05XLUZNNmNTaFd0TU1sUQ?oc=5",
+    "fonte": "Aventuras na História",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "5deb40a78b613cc5ab0430c7583e142771312c5e704960fe2aa66427ca521a4a",
+    "chave": "3b9516132c645a6aa99963770c4c41a77ec1eac5e3eb7eb2d3bbf05c2c02ed9f",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central muda página para consulta de moedas e emite alerta aos usuários - BitNotícias",
+    "resumo": "Banco Central muda página para consulta de moedas e emite alerta aos usuários BitNotícias",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONGNZWjJVV2FabXpqdEEwYm9Fb1hxUWctOFlqV1owbERvQmhvRmJCWUlUMVdJUTNqanVUdGxVT0VsLUZTNnlrSXpzSkRPUTQxeGllaDIwSUhsQUpFbmNjYXI1VndjbFVUTzF5dkY4enRFZGdnSkpSX3RmR3U2T1hKRVJ1aXh1MDRnOHFvZWpkOA?oc=5",
+    "fonte": "BitNotícias",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "ddc43bdf998a2d761abf4f500bcc98e736c3d45b295a8fd112bf61cebec7e577",
     "ativos": [
       "CDB 100% CDI"
     ],
