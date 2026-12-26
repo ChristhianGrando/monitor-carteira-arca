@@ -1,67 +1,11 @@
 [
   {
-    "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
-    "resumo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
-    "fonte": "Estadão",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "a207832fcce83a7807e01b84d8d6ff45ae390933ce7a8b0cac8e665251555ce3",
-    "ativos": [
-      "IBOB11",
-      "WRLD11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 13,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 - Estadão",
-    "resumo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
-    "fonte": "Estadão",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "0a5a3f4e6ce0ed04acab8bc6cf3d5c4f26adca8d7a55227d61173b7a4828ffc6",
-    "ativos": [
-      "IBOB11",
-      "WRLD11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 13,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso - www.band.com.br",
-    "resumo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso www.band.com.br",
+    "titulo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso - Band",
+    "resumo": "Desemprego em 5,1% e PIB em queda: o freio do Banco Central no bolso Band",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjZUZURuUDV2ZldfbjNWV2ZVenlzT09HakcyM3g1TlgzcVVKeURUcUhSR3Q5WE84V3pyM3NyZ1Z6aVJyOUYwX0pXeUFzd2lhMzYzaFJYMEhCczdhSHh5emJtNkFtUDQxTWg1c0dxa3cxMVp5TEsxQzBZa1NEU1JXZ01JM2xmMW9oN2RkbU9zX0ZwNGRIckNGeWlXXzBSUjhK?oc=5",
-    "fonte": "www.band.com.br",
+    "fonte": "Band",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "c17da67659028cd38406fd9ca3c96f0ee08492a3f58d5ed238521e723cd4d487",
+    "chave": "75c382a91f9c0f47a7f5485f9c4f63fcdb75c4fbcae7076c46e3d240c01586ab",
     "ativos": [
       "CDB 100% CDI"
     ],
@@ -79,12 +23,38 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Prévia da inflação foi de 0,67% em dezembro - Agência de Notícias - IBGE",
-    "resumo": "Prévia da inflação foi de 0,67% em dezembro Agência de Notícias - IBGE",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOHljLWZYUlpUUmMzTzhQRkdhcDRCMGI2dFJsaTAzaElnSF9tOUh1S3RZSUdJdzVHeGhZSjV1Y3N4NVN4bFFGTURXYllhbFdfbGxTck5GQThfRU4zMU5wMHlfUERCQU8tQWI2NUxfZ1hJdWE1ZW9qTV81YnFfOTJYLWxUU05RZE1MWnVrcTFINjUxVGo3RFpWVmx1cm13NEN2LU80S0NrWjRSLVFGSGxqSHRlallRRUJiUTdZcDFjMTRtMEZuaU1mRkRKVmcxRlFZYVhr?oc=5",
-    "fonte": "Agência de Notícias - IBGE",
+    "titulo": "O IPCA de serviços mantém o Copom em alerta - Exame",
+    "resumo": "O IPCA de serviços mantém o Copom em alerta Exame",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NFFLb2d1T3NqYi1oekUwcG5fSkRWekZLWjlhNVdVUWM2bjlNUEN6aEJnSGNORzRyQTk2aTJIZWt5N1liNHhZck9VUno4eExYZExlank2T0tTQWoxNFZ6dW43YlhRWFdSM01ZWGJvdF84WHFaeUoyLWxpWmU?oc=5",
+    "fonte": "Exame",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "2a935e2a26a52fb7f92a351f859fe9aecc55927238f5b477ae1ad85488d2116b",
+    "chave": "e0758c1395115249345ee50587f9412897a3dff2a1e26cfc5d3e4fe789a80d29",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 12,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Inflação de serviços desacelera, mas núcleo avança a 5,43% em 12 meses - ISTOÉ DINHEIRO",
+    "resumo": "Inflação de serviços desacelera, mas núcleo avança a 5,43% em 12 meses ISTOÉ DINHEIRO",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmlmQ1hMRWN5UUg4SWRpeFpaSTNPVkozbVZQdUZkSEpwb3FLMVdybTNNbmppeXJMMTRyUmxtNzJPVzZWZVYwUFI3akpyUTdKbmlJN3NnVnJxZXpZTVU3bVRLVVJQelRSYl9fRGMtS2N0VFdrR1pHdUpFSUlyTWQwR1BzZw?oc=5",
+    "fonte": "ISTOÉ DINHEIRO",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "35bc3bac8805d98f1e48d42001c9017fcd2c695048a472125413b0669303a1ba",
     "ativos": [
       "CDB 100% CDI"
     ],
@@ -101,25 +71,44 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força - InfoMoney",
-    "resumo": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZU5yQzR6MXQxdWJPZnJnU2w4cENYRXV4dDBrdDZmWGdQU1BjaE1wOTBWZ3haSmFqM0wwRjZLdXFRM3FrMG9mUUpsMVdsYlNMbmUxck5IWG1KNlNYUUVnTHY3RFpvV1RaZVkzWWNubmd6UWxTUTBMbHBMY05OdjJfeXNVdjIxWndpeURQN2FZamt5aUxycTN6UU5ZVmJCRnBnVmlfTV84ZXhTSXlLdURpTVhybVdIS1Nq0gG-AUFVX3lxTE04NmJaSU51c1dRMVFRN2J3ajQ4czkxYUVlc1huOUhjN3l4R0dSVXBWMkZGV0FjdzJ6SkZsSk9xWTRQS3pMRlF3bmFmOG9adGttZ3BGQmZEN3Qwa2VvY0xlSFFVWjB6T0E2ZVV5MzQzRjVOMFp1bjdla2FCQWZYbWhfOEdiMVNtaWZFU25mY1hfa0hwRUJ5NG4wS2hqSWN3aFgxN1I5a3dLNWZidXAzTTMyZmd5cUhqTGtuQUZBTEE?oc=5",
-    "fonte": "InfoMoney",
+    "titulo": "Alckmin diz que não há decisão sobre tranferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central' - O GLOBO",
+    "resumo": "Alckmin diz que não há decisão sobre tranferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central' O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVmVkVl9XbDVxNWpzdHAteGpIempQaXVfNzVKZ1BNN2lXZVdQd2VmREpFLUp3NFRBaTRsalpMTGs4amN0WGZUZERFZS1fcktkU3pkOFgyWS1VeF9HV3hJVG8xR0pXVGMwMU92WERURElUNlExd283NjhIcnNGa0hiRVlJYkZiQ0RnUnRJZ3E0bWZlcmx1WWVCcy1LRW05ZjA0ZlU0RVNrTjJORy1mMFFpZzRyZTVJa00zWnRaSmZRdWpEY3BLbHhQR1ZqLU01dzlVNXNMYkdvd2tlY3JCSWlrcHpOOXE4aDF3bTh1eUlWNm42dlNHYkRiMXlVRWh5czVmRTYyajU1eGpkbXFsSWfSAZwCQVVfeXFMUHZPcWh3MjRjSWtUYVktdlJGc2M5ZWlaVGVCdVRaWTMyekZ0Y0s5ZWZRcHFaZk1NRXZBTGtnQmJuUjJRZ2pUZ19sMGdSY3BRRkpCY0ZPYk5JVGpELUlxTW5BS3ZBbXNMaXJKc2hGVWJ4MElLaU05bXZTR1B5cXFKZzBzLU5tVW9MalJsdjVDZGhJRmVxNmNFOW5SWVVMNXpfV3dtaUZtMnJuMXhVNTNGMXJuNE0tQ3J1aG00VldZb3g5WUlYUTBWRER4dHBkcWlyS3lOdmFzalhoMmFfZ1RyX190cHBBWmNUQVpjM1NsQWhjaF9zRk9jZERYWGNIZkZVb285TW1kb0dSQi1kdF9SSk5OZGloYnFKMEtvUHI?oc=5",
+    "fonte": "O GLOBO",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "545dc0ecff629d6012754372b86d25c97d031c93ebe5dc1ac8e74836a0ab9f99",
+    "chave": "7c317289e622af9a509f3abefbc2f53413a350b1ec3f4801a9bc7b765b49e2f1",
     "ativos": [
-      "IBOB11",
-      "KNCR11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Caixa / Reserva"
     ],
     "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5 - Brasil de Fato",
+    "resumo": "Vice-presidente da Duma propõe que Banco Central russo adote meta de crescimento, como na China | N.5 Brasil de Fato",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWHpFWklEZXJpVDRLSkh0OHJZc1dENHl5c2EtNHFsNm15bW1UU3pTN1duRllSVU1BT0x0dUlfTUJfUGNENDd3MUNZdnlKUXVLWkNfNGVKZWwyUERHRzdVU3pVaVFEMlJ3aUdIV0NGT2pLZE1hc3BnVWwyWUUxYWY5M0JpNG9jeFhZUmNGZEplVWxiV2VKSUpVRG1HblZUTFJfRGF3WF94MmVkZkNjOTduMmREdUc4RzRJRGhnUDVmbk1rZndfdWxXZ2IxcFUxYTlZQUMxU3Jrd2RqM0hQSHB3cnZSRDE2cHJBTmpnMV9ZTnh5dVpEV1o1X0l6ZkpFeHpn?oc=5",
+    "fonte": "Brasil de Fato",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "5deb40a78b613cc5ab0430c7583e142771312c5e704960fe2aa66427ca521a4a",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
     "tipo": "Acompanhamento",
