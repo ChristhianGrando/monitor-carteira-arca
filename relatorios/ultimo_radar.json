@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "titulo": "Presidente do Banco Central de Israel renuncia após oito anos no cargo - G1",
+    "resumo": "Presidente do Banco Central de Israel renuncia após oito anos no cargo G1",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGZVT20xc0NpYkQ0cGFRRHhhQWdDZ1QwenAwU1RQWFB5VlF6dHRqWTlMeWxCdFN5MDIydTIwZjZXS21fX2luM1JZX3o4bnV4bzM4RVY3WHQ5c0lwblI2SXVNaXk3RkpsUm1vamlaYUVJUHNtb0Jvc29WZ1Q0N0phSHo3N3FtVG9hWHEtclVUOVptWVI5N0tWNFBNZmR2dm44UXZ3bmFyRU1scVpFclVlSUhWYzNjMVFhSUh2OG40amJVWE3SAdIBQVVfeXFMTy1CR3FCSllhNGhYYWpnZmhsc0dOWWo2ZEZKWkNnYVBwNjBEOENIODA4OGNfMjlNbi1mUjZFNEhVUktLWmEtZEVjdzlFbzVLQkQ2SC1YYUFHV1l1amhWTjNYM0FEWVFsRjBHMG4tZHhMMmR4M2dDV0xrbl9YazlHQjhVSkJBU2c2eFNnMS1pN2FTcURWclZUTnZDVFVZei1CMl9Md180WEp5bDBzQzUtbjB5NjA0Zl9ieXAtbk54cG1ibmpma24wTDZmY05BWm5SUzln?oc=5",
+    "fonte": "G1",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "c902a663991caab8a7c236c7aaba0f1f03da48ccb30b0e1825fda7be7b976d4c",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Presidente do Banco Central de Israel diz que deixará cargo no início de março - InfoMoney",
+    "resumo": "Presidente do Banco Central de Israel diz que deixará cargo no início de março InfoMoney",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc3dkWEFHMHdzYkJoSlFGUXMzSWVyTzV1cnl2dHI4WjBsN0dTM3NJRVpDNGxxMVVrN3dJcUktaVptVUxTSV9xcjZwUlNMQmQzWFNudXVxOTFyTXRZdktKMzljNTVTNVI5MVRwWWVUVGpIWTVDdVU3cVFQdFRjSk1JYld4eUpEZk1oVnlVNTA5dHpsVElyTlZYVEl6VTlLRzZvYVZBbEdkYWdsSDl1bkJORk1EX1PSAboBQVVfeXFMUHB2TXR1NjFhM0tSZWdEeFpIRVFlS0NtZjFpOVhjaEpvOG9QY1V1MXF0OWZqQlZZT2IzVDNidW1IQnRFMGpNZGdTNVNkZXQ0R3FoZ3BtVlpPR1M5UEdrZGYwcUt5d3dPQk1xa2o1UVV2ekhOUFozZnRKRWJIcmprcXdNR1ZzcjhjV20tblNRbTl4cTQ3Z2lXaWhwQWhHX245cHRlVnI5MmVmb1ZqVHZhSnpjdFhxQzZDdlZn?oc=5",
+    "fonte": "InfoMoney",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "e76b8f08656cb65a7194fa66eec7c594307540f32b59980c3f544e3006c865ce",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  }
+]
