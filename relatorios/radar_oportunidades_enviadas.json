@@ -1,25 +1,6 @@
 [
   {
     "data_envio": "2026-10-13 19:17:30",
-    "chave": "ec81c8ec798a7e4e9b9a0802ae8d5637e3a45526cda2cfe2fbb2c27f50c7f15e",
-    "titulo": "Boletim Focus: Mercado espera taxa Selic em 13,25% neste ano | 13/10/2026 - XP Investimentos",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVjFrVVR2MzhscDZsaHo3WFVfUk5zQzdSUlBpclBqbU1kc1RvS25FQ1B2bXJhVC0zTXcyZ1d6V0RFQThwaDBNd21Ldmt2RF9UUDh0M1NRTGVqYjlEZUw0ZFl3RjB3OVltLTFTV21xNEdkaEh1Vm9IcS01NzlHd0pRdFBXeHBMSzBjdy1NRVFQUG40X2xkR3pGemlKR0MzS3FXRUZNa002dU1rd2M?oc=5",
-    "fonte": "XP Investimentos",
-    "score": 12,
-    "tipo": "Acompanhamento",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ]
-  },
-  {
-    "data_envio": "2026-10-13 19:17:30",
     "chave": "aafd374268b490c283402662236a3ca019b1250fa3eff82d69950dc17a3352cd",
     "titulo": "As projeções do mercado para a Selic e a inflação neste ano, segundo o Boletim Focus - VEJA",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzJNRUJOeTBzeU1TSXRJUXhGX1I0aGdGTHhyb0VEcGNnVGVoOTB4bkNhWVdkX0N1LTd0eGZkVUNjNkd5dzF6MVBpdkRIU0U2Tmt5MG5pZXFDTk1RWUpBUGVNNTBjSHZiNmphOTRTb2NWTjFDTDR2XzdhN012MGpVMk9mb0Jrdkl3cHNVRG1YWF9OamR1MGhTdHlqQzdPeGhOX3FYc0dTNzFVaFBZcm9jT0pnSXVadm9aRFE?oc=5",
@@ -17280,6 +17261,23 @@
     ],
     "classes": [
       "Ativos Internacionais"
+    ]
+  },
+  {
+    "data_envio": "2026-12-28 06:33:04",
+    "chave": "284eb979f4f3a3e49d5b61d265169733e85160b659b1a5b454c6db43d7dcb27b",
+    "titulo": "Trump chama Fed, banco central dos EUA, de “maior e mais perigoso inimigo” - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMy1Beng2a2ZGRE9RRzBQMGJ5LWhXT1NMenZ6UUhpUUdYWkprSVAwUkw5dkNCV0doendRby1sdTNEeFFoQTRtbjFab0p5emVNUjdqNm5JcEZzSWxhci1YOXFwT3E1clVLenUwZlhXLThSLTAyNEcyaWpROXhmemdoWFJRMzA1Ui1VbWJET3pvT3lGN2sxNnhOZEdjZ3NadDJFX0dOaThn?oc=5",
+    "fonte": "Metrópoles",
+    "score": 11,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "WRLD11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ativos Internacionais",
+      "Caixa / Reserva"
     ]
   }
 ]

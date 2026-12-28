@@ -1,17 +1,17 @@
 [
   {
-    "titulo": "Copom projeta inflação de 5,1% em 2027; veja o que muda para juros, crédito e investimentos - Times Brasil | CNBC",
-    "resumo": "Copom projeta inflação de 5,1% em 2027; veja o que muda para juros, crédito e investimentos Times Brasil | CNBC",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYzRzVEdYVlhpMW9sMFl0blRJeW5lcUd6V0hGRXhubXluMlN5dzFJNG5QZWVjcDZHbkNaLV9ZbGVnOVJ1T2VObk5zSzJ5OTFjZEFUVktTWFM5SVpaUDZZSGtlcjRFLUVyQWg2ckdrYzJTdlN3ZW1UVTZnVDVtX0tlY3p0cWJhd3NkSG1rTDBDcUF4RU5acW5qbldQWklDcjFkNjM2MFlTRTBKUmxFamc4b1cyaTBsNnBmX3V2NWdfQ01xVVBPdzJxdmJJUGk4UmppdjJJNGhlXzMxQQ?oc=5",
-    "fonte": "Times Brasil | CNBC",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "3d3903ce5f98a155f2f2e62d6fd0eb14bff5928aa08adb9b2c443714e03e94c8",
+    "titulo": "Trump chama Fed, banco central dos EUA, de “maior e mais perigoso inimigo” - Metrópoles",
+    "resumo": "Trump chama Fed, banco central dos EUA, de “maior e mais perigoso inimigo” Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMy1Beng2a2ZGRE9RRzBQMGJ5LWhXT1NMenZ6UUhpUUdYWkprSVAwUkw5dkNCV0doendRby1sdTNEeFFoQTRtbjFab0p5emVNUjdqNm5JcEZzSWxhci1YOXFwT3E1clVLenUwZlhXLThSLTAyNEcyaWpROXhmemdoWFJRMzA1Ui1VbWJET3pvT3lGN2sxNnhOZEdjZ3NadDJFX0dOaThn?oc=5",
+    "fonte": "Metrópoles",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "284eb979f4f3a3e49d5b61d265169733e85160b659b1a5b454c6db43d7dcb27b",
     "ativos": [
-      "IBOB11",
+      "WRLD11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil",
+      "Ativos Internacionais",
       "Caixa / Reserva"
     ],
     "score": 11,
@@ -21,49 +21,6 @@
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
     "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Amir Yaron anuncia saída da presidência do Banco Central de Israel após oito anos - VEJA",
-    "resumo": "Amir Yaron anuncia saída da presidência do Banco Central de Israel após oito anos VEJA",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObXZ3UW1XdGo4WGhFNWswTWpYbU9ULUZkbjJSYnJhR3d6emRXRXQxNzN6T0oxcURudjRFN2FCeW9LaGoyVURIYnFJZ05pRjZzT3A0dGdacHZpTldGUWFsVktyTF8xYmlIZmFOeWlHTzNhZnRzNGczTlBfXzI2SV96NTdCQlBaUDFHVTdUWEhHNF91dk5HNmdlUWpoZnhHUEY0SWZGM2I0YlF6d2NpakFRUGZ6cDU?oc=5",
-    "fonte": "VEJA",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "9c74ad6cc41737e9d31ce1aaf7116e338160e5848dad2f75de989ab54f4c3854",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia - TradingView",
-    "resumo": "S&P 500 e Nasdaq fecham em baixa em meio a restrições à exportação de chips e ao rebaixamento da classificação da Nvidia TradingView",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCUmdDSV9WTFhxS0dILWx1WHVSZDd4TVZRcVJfZ1FwQ2FRUHpOZGlkQWM4aER5SUsyeHh2TVllY084WUNlQzBCbW5id2JxNFpRZ0laeW5qVkQ5RTJ2eXc4UTliQ0RCRjBqbHh3Um1DUUpYOFJ2R2pj?oc=5",
-    "fonte": "TradingView",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "17e88c1d7325f3a900de5ac94ba57b7df7706e974a194c59464f216a7ec5f14a",
-    "ativos": [
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais"
-    ],
-    "score": 9,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta"
-    ],
-    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
