@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 27/12/2026 17:31
+# Relatório da Carteira ARCA — 28/12/2026 00:20
 
 ## Carteira monitorada
 
@@ -12,36 +12,68 @@
 
 ## Resumo
 
-Notícias coletadas agora: 40.
-Notícias novas, ainda não enviadas antes: 14.
+Notícias coletadas agora: 49.
+Notícias novas, ainda não enviadas antes: 18.
 
-Foram selecionadas 3 notícias relevantes para este envio: 0 de alto impacto, 1 de médio impacto e 2 de baixo impacto.
+Foram selecionadas 7 notícias relevantes para este envio: 1 de alto impacto, 1 de médio impacto e 5 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. SpaceX conseguiu: Starship recupera seus dois estágios em um mesmo voo e abre nova era espacial - Xataka Brasil
+### 1. Copom projeta inflação de 5,1% em 2027; veja o que muda para juros, crédito e investimentos - Times Brasil | CNBC
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, CDB 100% CDI
+- Fonte: Times Brasil | CNBC
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYzRzVEdYVlhpMW9sMFl0blRJeW5lcUd6V0hGRXhubXluMlN5dzFJNG5QZWVjcDZHbkNaLV9ZbGVnOVJ1T2VObk5zSzJ5OTFjZEFUVktTWFM5SVpaUDZZSGtlcjRFLUVyQWg2ckdrYzJTdlN3ZW1UVTZnVDVtX0tlY3p0cWJhd3NkSG1rTDBDcUF4RU5acW5qbldQWklDcjFkNjM2MFlTRTBKUmxFamc4b1cyaTBsNnBmX3V2NWdfQ01xVVBPdzJxdmJJUGk4UmppdjJJNGhlXzMxQQ?oc=5
+
+### 2. O S&P 500 registrou todos os ganhos previstos para 2026 enquanto a maioria dos investidores dormia - BeInCrypto
 
 - Impacto: Médio
-- Ativos afetados: SPCX34
-- Fonte: Xataka Brasil
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2l1S3h4cExfYW5xb3JFZ1R2UUZYbHdtN0tfZzhUYVA2UDhScnhlSVRWZl9odWgwZmxubzJzN1FYal9UYmswYUpKbUZCb25FeVY1QVVxMzlFdnk0SW1yM3JKZ1pJemhQcE1JUTlFUm9Ba1VFYzhxTDlGWUpNeUlGU1hYdXNzWTB6V1hCeEFLcVhzU1ZiRGlEVUNFRU9IaG0tcTF6MUNxT3ZONVVLSTdyWDZqSlhqUmxJQ0Z0YWdLcVpILXllZmVz?oc=5
+- Ativos afetados: WRLD11
+- Fonte: BeInCrypto
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE9SUFBheWpnU3RjYmlUR2loazFELWJPdS0ySVdsdWxDeUVIZDRNUmc5SkpoeTFxWG1XajRHRmFaWWcxUnZjbnIzMW5QUWFYaGZ6TWpBQlZ3NUszNXBFMlN0RXRFdGx3bzJ6NUljX0VvdWpjSzMwOXFv?oc=5
 
-### 2. Elon Musk e Ashley St. Clair encerram disputa pela guarda do filho - OFuxico
-
-- Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: OFuxico
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQYjRCd21xX2w5dlVOcHFpb1l2S0JfYTRYMUFyNm5nV3Yzaldtcm9fTVdNdXhvYzBqVDRhWkJQTm5uWllpSGhLMG1XZnVnbkxULWVfYUlKUGh5TXdxcUd5eXd2eVBpNDhOQUpKZm01LXhzRXNmZGZhNVNTVGNoTXFMVU05T2N2SHpESDlVQ3J4cmVEUHFLWFVvM2hYUmdMd1J1WERYNzNfc2JSRm56LTZZbFRB?oc=5
-
-### 3. Musk diz que SpaceX dará duas ações a contas infantis recém-ativadas - Investing.com Brasil - Finanças, Câmbio e Investimentos
+### 3. Quanto falta para Elon Musk se tornar o primeiro trilionário do mundo? - InfoMoney
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
-- Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos
+- Fonte: InfoMoney
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlZMQUkxeWcwYUhFV3FDT3ZWNENzeENkZzFtY29JWXk5M1ROSTZZRzZQelE1bnoyRzBaN1FFWjlpbnlkLTdpaHBSWUxmdlBDMUoycENsLXNXc29vX25sOElPWldmWk1TQUVNbU9TVW1nblJySXV0T3VDVl9VRU1haVJlM2lfZ0xtZkFNU0FmaUhoeFQ2bEpmdVRNODJDZTY1TGtreUFOR1o0bzRwOVN1RDhWSjA0ZDZTM0M0V1NmQ0o?oc=5
+- Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbjFqajk0TXBVcFFzeGFqX19KYVRuLS00Uy1iUVoyaGtBbGU1VDVzOWI4cEprZGJEZHNQSGNHWXF6SjBMS29Vd19KWEtjTzFQUTcyelRPdENyVGdFU3k0MFNOQ29UcTJQSWxMOF9NUUJhSXlQSkJkTTFTaHROTWxIMjRSeno3R1M2a0MtTURqa0xRTWhIUUdPamM3ekc2NjZlNDhMS1l0UG_SAa4BQVVfeXFMUHpQVjRveW54X1QzVEp6R0UtLWs5c0hkcllPOVE4MlpIcGRjd3BuSVowNEFNUlROS3k1SkFrNnQ0UkhScWJKQjJXTDlyaGVYNVlzQ1NJSnZSdDh4WGhlVnpZWk0wUjNFOHJFa0pfdmNrWHBYVmRYVVBDeFZaWm8xSFpHMVpMVnVXT0h5OWE4bW5lUTZVVmdxY0h3VUhoY3JGUUpnY2FFaGc2X1lhZzN3?oc=5
+
+### 4. Presidente do Banco Central de Israel renuncia após oito anos no cargo - G1
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
+- Fonte: G1
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGZVT20xc0NpYkQ0cGFRRHhhQWdDZ1QwenAwU1RQWFB5VlF6dHRqWTlMeWxCdFN5MDIydTIwZjZXS21fX2luM1JZX3o4bnV4bzM4RVY3WHQ5c0lwblI2SXVNaXk3RkpsUm1vamlaYUVJUHNtb0Jvc29WZ1Q0N0phSHo3N3FtVG9hWHEtclVUOVptWVI5N0tWNFBNZmR2dm44UXZ3bmFyRU1scVpFclVlSUhWYzNjMVFhSUh2OG40amJVWE3SAdIBQVVfeXFMTy1CR3FCSllhNGhYYWpnZmhsc0dOWWo2ZEZKWkNnYVBwNjBEOENIODA4OGNfMjlNbi1mUjZFNEhVUktLWmEtZEVjdzlFbzVLQkQ2SC1YYUFHV1l1amhWTjNYM0FEWVFsRjBHMG4tZHhMMmR4M2dDV0xrbl9YazlHQjhVSkJBU2c2eFNnMS1pN2FTcURWclZUTnZDVFVZei1CMl9Md180WEp5bDBzQzUtbjB5NjA0Zl9ieXAtbk54cG1ibmpma24wTDZmY05BWm5SUzln?oc=5
+
+### 5. Amir Yaron anuncia saída da presidência do Banco Central de Israel após oito anos - VEJA
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
+- Fonte: VEJA
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxObXZ3UW1XdGo4WGhFNWswTWpYbU9ULUZkbjJSYnJhR3d6emRXRXQxNzN6T0oxcURudjRFN2FCeW9LaGoyVURIYnFJZ05pRjZzT3A0dGdacHZpTldGUWFsVktyTF8xYmlIZmFOeWlHTzNhZnRzNGczTlBfXzI2SV96NTdCQlBaUDFHVTdUWEhHNF91dk5HNmdlUWpoZnhHUEY0SWZGM2I0YlF6d2NpakFRUGZ6cDU?oc=5
+
+### 6. Presidente do Banco Central de Israel diz que deixará cargo no início de março - InfoMoney
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
+- Fonte: InfoMoney
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQc3dkWEFHMHdzYkJoSlFGUXMzSWVyTzV1cnl2dHI4WjBsN0dTM3NJRVpDNGxxMVVrN3dJcUktaVptVUxTSV9xcjZwUlNMQmQzWFNudXVxOTFyTXRZdktKMzljNTVTNVI5MVRwWWVUVGpIWTVDdVU3cVFQdFRjSk1JYld4eUpEZk1oVnlVNTA5dHpsVElyTlZYVEl6VTlLRzZvYVZBbEdkYWdsSDl1bkJORk1EX1PSAboBQVVfeXFMUHB2TXR1NjFhM0tSZWdEeFpIRVFlS0NtZjFpOVhjaEpvOG9QY1V1MXF0OWZqQlZZT2IzVDNidW1IQnRFMGpNZGdTNVNkZXQ0R3FoZ3BtVlpPR1M5UEdrZGYwcUt5d3dPQk1xa2o1UVV2ekhOUFozZnRKRWJIcmprcXdNR1ZzcjhjV20tblNRbTl4cTQ3Z2lXaWhwQWhHX245cHRlVnI5MmVmb1ZqVHZhSnpjdFhxQzZDdlZn?oc=5
+
+### 7. Fórum Pix projeta avanços para 2027 - Banco Central do Brasil
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
+- Fonte: Banco Central do Brasil
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlZEE4Rmt4RVpXRjFEVTFEVWI4SFgtZmJqdDU1U3llYzdGYm9XRWM1MTJhYWJ6Vi01Sl96eTE3MnVCaU1ZbzlnMzcwTU1sVGZmXzJ6Y0VmMTNNQW53aUV4ZA?oc=5
 
 ## Conclusão para o próximo aporte
 
