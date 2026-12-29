@@ -1,129 +1,116 @@
 [
   {
-    "titulo": "Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29) - Money Times",
-    "resumo": "Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29) Money Times",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUhLRTdGZzhqTzhBSWlQOXQ2V0lYNnd5OWEwQ3F4aUhWTkV0aWVMamwxMG9ReTRPVUpEWVJ6cnkzXzZ0bXlfZ216WHNqYjRpbzYyekJnclNiUEpDdk5pcHd1ZXQza0paZkFGMm9mOTNGc1hyR3RnenhPODZrUWFqZFZycE5UTEgwZUhMWlc5MkNJQy00cjczZjhDVVdldzcwM2FCOUc1RldGM1B3U2NlWVppaWI4NHN6NFlxd2hmZ2h2T29xa3lLRXBJWQ?oc=5",
-    "fonte": "Money Times",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "faf33dfa61d1459b486893bb2d20c4479e98a0fc3b864dc5c25f18132285e8b8",
-    "ativos": [
-      "IBOB11",
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil",
-      "Caixa / Reserva"
-    ],
-    "score": 15,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Juro de quase 14% e IPCA + 7,42% estão na vitrine do Tesouro na reta final de 2026 - Estadão",
-    "resumo": "Juro de quase 14% e IPCA + 7,42% estão na vitrine do Tesouro na reta final de 2026 Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSWtsbmNrOXE0ZG8tZHhtWFBYNUEya2dyQ2xpVjNVY0hMYzRPbXJnSFpFaTVyalowVVlDS29HcGxXeFRIeVBibXp6RjFuRWtEU2RFTlpSY2xyeFBMWFVwcmhRS1ZxT2JLd1dfZ2k0aTVsVUotVTRlU3o5WlBIZm8xdUkwR0RlRWxwMlpKVk1Uemp6WlVwaDRRUV9aS21VMVZpa0I2eWlBdlVTdWtTeHBlN0lHMHlBSXpMSVRBdm92TmFfbVRQcGNHcF8tLW5YUlc3Z2fSAdcBQVVfeXFMUHNqX0VzQ0R6TG9NUkY3MjYzeExHOEFhQnp2UEt5NHk1Y2kzcHVGemo4QVpQc1NBWTNwMzRoMWlPMG14QjZ4a19rRjlxSGdja29oY0NnU2tCZ0dzdjIzZl9NbWVtczhNeUZ4clpkX01reDZuc2l3WGhHMnk0SFFFZDFQeWczN21LYXdKeGIwWkhFeEFLYjBqcVIxeGprMlNvMHF2SEYzel9PeVVwc2hiZjhOWVFsbEhOU2VnWVF0Qks1UkZ4bERiamJJRl9Ra05VWmxCdjhzMGs?oc=5",
-    "fonte": "Estadão",
+    "titulo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e troca no BB no radar - G1",
+    "resumo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e troca no BB no radar G1",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LaWx3aHVrbklfRXk3YURhX3BwdjhrWTdsRE9OQmlvWFRGS0tlWThiZFJXbFdKV2ViOFNSb25pMHltWXVoZURfQUdydFF2TEotRmdxemNYV1prWlM0cWFRQ2xKVWFnejdBTmVvM3BWODlSR3gyWVR6Y9IBhwFBVV95cUxQSFJHZHl2eVAwRkFrdFlqUzAzR0tCVjR2TEhLLW0zcy15Vng5ZERGWUJtMmpLdnRjYy1ReU9CX3NBcWl1VmZRWDNLVDhCSXVjRDZZaU1UTmlzY3BNLW50TmtNMmM4bTlabzB1Q1o3dXpCb2J1enkxNmNfREV6c3RRTU1wRE11WFU?oc=5",
+    "fonte": "G1",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "27fc4d53dcd5f99fbd27b45ad356ca5658132bfb82eb9cd918be8eed200739bf",
+    "chave": "e9aba1c161366a4ece00781e5b0832dcf6c0847eb5e65ef2961f51a46e0c440b",
     "ativos": [
       "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Calendário econômico de 2027 traz as datas do Copom, do Fed e do BCE - ISTOÉ DINHEIRO",
-    "resumo": "Calendário econômico de 2027 traz as datas do Copom, do Fed e do BCE ISTOÉ DINHEIRO",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SMThBWlJ4SW1pTG41d3hpYVZ5X0oweFl3MlVHZHM4T1ZvVHNHWTE0WmoxU0Y1NkdXby1aSXVFbGJhSm1iVV9aa1MtS0JjVEhoN0oweDR2My0tWXFVWE5DWmVxSTVyWnRHQk5YQS1yZUJTUDlldVZj?oc=5",
-    "fonte": "ISTOÉ DINHEIRO",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "91271fa2b8746cb63425434ccf50c3dfe5cbcf2713ad09b1a085eaef3f69166d",
-    "ativos": [
-      "IBOB11",
-      "WRLD11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil",
-      "Caixa / Reserva"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Dívida pública ainda vai depender muito da Selic e por que isso é um problema - VEJA",
-    "resumo": "Dívida pública ainda vai depender muito da Selic e por que isso é um problema VEJA",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjF4VGZMX2UwT1VyVGxZVHVLUVlnV2JNOG03WnhFazM0VkxkbEwzYVoyVWUxYlJXQUVDM1k0bUNfd1pYUnRoODBRVzlFRy1EVDlEem9jYzVQNWVNWWgxblQtbmJBREJFTmFGT0R6aUpGRjVKY2dBYjFITU51aExqS1c3U2ZiSDBSc2k0b3FYMVNSRmo4SGgwZEN6SU9ZUkRxN3Z4M3ZWWXlhRDFjUG9jNll6Zw?oc=5",
-    "fonte": "VEJA",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "a5f1e5bc2ff1868fc8c6480d3014c3c9791fecdf042263e81d0ac4f1d7b0bfa1",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Futuros de Wall Street caem com juros dos Treasuries a 5,1% e petróleo em alta antes da ata do Fed - ADVFN",
-    "resumo": "Futuros de Wall Street caem com juros dos Treasuries a 5,1% e petróleo em alta antes da ata do Fed ADVFN",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbnRxcU1rT2k1QnNFWHB4eHZSSVR0THM3OEVlc2JkaFFHZEtpQVpxVjdMMmxHUWFUYVowbXpqVVBxLTQwNGk2bTI5OU9lb0xHcW1rTlM2X0NOYjhkNk9MWmwwT09ad2ZsZWVzRzRVZmYyZDk0eGQ4QWh5dEUzTGYtMmtLV2tsTkd5RUEtYS04YVcwTmdsWXkzbDRMRnE?oc=5",
-    "fonte": "ADVFN",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "017e332943f97d2a179b7f16372bbd24fbcfa4d087ffaecc09f4e6c23752f6b3",
-    "ativos": [
       "WRLD11"
     ],
     "classes": [
-      "Ativos Internacionais"
+      "Ativos Internacionais",
+      "Ações Brasil"
     ],
-    "score": 10,
+    "score": 11,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "tem linguagem de oportunidade/compra/desconto",
       "envolve macroeconomia/juros/dólar"
     ],
     "tipo": "Oportunidade de estudo",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Concurso do Banco Central paga R$ 20 mil e exige domínio de criptomoedas, stablecoins, RWA e Drex - Livecoins",
+    "resumo": "Concurso do Banco Central paga R$ 20 mil e exige domínio de criptomoedas, stablecoins, RWA e Drex Livecoins",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVBJQzVBVEViQjIxWWU1RHd5UUlPX3oyM2t1czdNWm5xRHlHY3BCWXMxLTAyTmJSNmdVNjVieXhud20wd1kyUTd3dDhaVTcwUnd1d19oTF9WcEljbEZveWp1Qm1hUmNEb1Z2YzRPaFhxckhZMDRNbDRxS3g1bWJKWkRSN185SnNTRGpuNFpTYjloZEIwMXhVV2M5cmlBZnhDbGdRdW9hdUNiWXh3TTFmNmJSM2dLeUhLTWZxMNIBwgFBVV95cUxONGVZejhWby1USU9LUjRNQTBXX0ZUWFU0VlZDdzdnZ1poemo0NENBRmhzWVJIMVk1eGpkT2ltdkdKUml3NXQ2c0FSN2tYak4tRmFicUliMVIxS3BmSURZdXNTVWc1R1pidHp5RU1TVmZqUk5PYS14MGpMOUl1ZVI1UllTaDkxN0dZSEg2WHFVQzVKQUFWQzlGRnZTbjlMTXJrTkEyQkNpN1pqeXQ1U1Fja0k4WXhPbWYwTV9qYTh1VnI0Zw?oc=5",
+    "fonte": "Livecoins",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "abec14be77597d7ad76a2b883b47a1be4166df0f2328e2961a79a4a3fb5cd56b",
+    "ativos": [
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
+    ],
+    "score": 11,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar - G1",
+    "resumo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar G1",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1ZPbDJubEI2a3c3S1lqQlZCdHoxTy1xVVV0Z0lZdy00LW9JdE42cmIyTFAxSWhnRnVBUUZzTDVGbHVmcklwWGNGcl84bC15NUdMdEVnZU5IT2oyWTdaWUdtZW5fMksxZnBLX0FBVmFuVzlMREZRMF91Y2o0MlU3cmJjQmxfanl2R3AyM0ZQdm05dk03d0FfLUstLXVyNTBsbENiaHRYUUlYLWdXZTBsWG1MSdIBwgFBVV95cUxNdGtGVXEzMkIzbzdpb2I5dlJrdTZsNGxPcUUzR0V3cG11SlUxdUY4MncxaVRQQ1ZUU01WXzh3R1BKRnUwUEJLdDkxeV9TOExvaE5KVDF6MVhTRHFsR1lXc1liWnhKd3BCTTc1a21yaERvdDFyQVJKSlE0RlBPVFBvTWQtYWlWeEtCUTlfNXdMNEs0ZFQ2X1k5STF5SWVpSktadWQ1Z25rbEZDVGdvMXhPVHNWTmFBbnNHREt3b3BoMUQ1dw?oc=5",
+    "fonte": "G1",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "dddddafb4b8fcb1426fb43eac22342ee06a15718aecadaad84b1abe07bf8570c",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central endurece regras do Pix e exige autorização para ofertas de empréstimos a partir de 2027 - ADVFN",
+    "resumo": "Banco Central endurece regras do Pix e exige autorização para ofertas de empréstimos a partir de 2027 ADVFN",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdFZJcmtNai1hNFE2YU1wNGZrUEM5OHBhamNaTHN5T3FGcHlwQXRSR3BHazJTTFRCR2hyd1FsdzBiNTdQVFlPMTJMVFlFTTZsVGdFZ1ZoWF95c2h4bVRxT21kbzcyd2d4ZTlyOGdTRVkzUUlhdVZiNWhyTzdpR2xseEJuOXZDbUpfSWowdnY1TzBGMDFyMU1aTGl3M0N5WS1nd3ozZHI4SGxwTUE3Rm9WYVNlbUJMNVZoS2ZmNE1QQmVQcWhjNzBkZ0JMWW1QY3BsZjN3?oc=5",
+    "fonte": "ADVFN",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "d3b1b442d6f15e49572d5fd94f18cf9fd9f978609342964a40f00d9df7c7a0aa",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "A nova ofensiva do Banco Central contra a venda de crédito pelo Pix - VEJA",
+    "resumo": "A nova ofensiva do Banco Central contra a venda de crédito pelo Pix VEJA",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlNVVU1QUG4yQm1Lbmh5MV9tQzlQbVpEU29OVGlvejg3dW9vTjIyemN2ZTlXa25MYTNvYks4Z1BWRDc5UFhoeF9MNU9qNVhpUFRXYVYtMjI5bFRJbGxPbXJ5NW5qQUROcUJqTEYyY0lTNENsblItNm5aWkRmU3ZuVVhKR1U0U1lWZHVYNTh0QTRVU1ZRaHVWMWJWR1hJbndXanpXYzFn?oc=5",
+    "fonte": "VEJA",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "db46f3bf1fadff0c97f39d2d2508f8f785821648854daec3a8a482dc0410407b",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
