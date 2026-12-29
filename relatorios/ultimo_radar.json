@@ -1,70 +1,18 @@
 [
   {
-    "titulo": "Inadimplência e endividamento batem recorde, aponta Banco Central - Estadão",
-    "resumo": "Inadimplência e endividamento batem recorde, aponta Banco Central Estadão",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFZ1QnExMmlhMjl2am9hZGt4MFM0Z2R5RG05eUdrbzBQUEtZdzVUbFpSRkdpRXVaMTR6ZGRiTkQyQ2FMYkdmZ18ya3pwWGFESnZaZl8yVWRaWnE3dWZpTmM3R1NqOER4VWFadm12RkZNZG5oUkpSQ0hkbEw1bkRDa1B6alNQSU5YVlRsTm16cS1PN0U2aE5mLVQweC11TDBuUlhV0gGoAUFVX3lxTE9DOV9OQzlvX0RfMVpQS2QzM1ctZTdVenRCNjdJdTF1cUNTbXVBRVlzLWRMMTM4a0p3NkpYd2NhZkczNTVOcjA4M3N3bTd5T21oZ05QTFItLTVMcHp2MzZvREFYWVA5RC1pT29wNm1LMjlYTG80eGcyOHVURmN5M0lUakdpWWVkRS1lR1hqWm5BVWlNNkRxTE1rc0lpUUExeDhYTUI4c29HYg?oc=5",
-    "fonte": "Estadão",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "1512a6eb26f81dee5634028835f3183199e272add5f13e8691cf79b5e291ec0f",
-    "ativos": [
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 15,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Risco / Atenção",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Concurso do Banco Central oferta 150 vagas e salário de até R$ 20 mil; SC terá locais de prova - G1",
-    "resumo": "Concurso do Banco Central oferta 150 vagas e salário de até R$ 20 mil; SC terá locais de prova G1",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempsNElXdHU0cWY2V0E1cllwUnFsa0daOHE0dVhwdTFZWEZoc1FsdjJ6LUxMVDZKNmlfcGhtMDhfeWZxejgxXzdndjc5NlQ1V1d3UTVNcnJnZWJhaU5TcC1oUFo5dzdTRXhZNDAzdEVMUjVmOVY1SWFwVDZEZnBaRk11QVQ3dXo4V1NnVW5iTmNSUkhxbDNheC16eDN2SWxMYWlhYk1HNjlSOWtETHN2OWc3ZGJkQzJ1Q3Rzb9IBywFBVV95cUxPZ3YwN1Jxd1p2aldrRU42ZFVlUFlhRzlWeWwwUmFXVlhqMFA1TjRud3dXMUhtTGJ4LTkyZVQ2ZDBQNWt1cU1wN2hBQkV6ZjFWUGxaQTFDcWdIbTdaeDF5R2Z2Rzd0Tl9qRlJ3Q2RqZDBfOWN3ZmhUTmNhcXgyTmVFSjdMZzZqVmptWkw4N2R5U2tBeElLRXpnZXZ5dWRxVklqbnlwRmJRNGVaeWFEVnFMdFlVTTZUVHFia213VzVWSGtDT3oxaDQtTXRkaw?oc=5",
-    "fonte": "G1",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "09fea5ae488bc55209b6d2ab98fbb5fb98e1bc89708e5d0ebd58652aecd1332b",
+    "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Agência Brasil",
+    "resumo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEJiblV6ZS0zX1dlY0lnb1otNGg5TnZZMDc5UW5WcEUzVjBBYVc2Q01KdGpKcmxaWk5vTC1KS1YyS01yOXlZZUJnWjZlc2V1ZGN0QTB0Snl3dzdqUE9sMXlha1h0RnlhaS12bW9GN0FQbzdnLTVRd3dFR1JVd3FOX3lkTGxmbmo5Tnlldk1ONDkxTzFBaXJ1NzBHamdKekpleHBTbVhtek9tZi1PMVN0cUN3RTVweTlZQklPU3Nzc2dGVGs?oc=5",
+    "fonte": "Agência Brasil",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "f41598589f76b576114990d95610b5190c17600cef45593c67910ea035f702c0",
     "ativos": [
       "CDB 100% CDI"
     ],
     "classes": [
       "Caixa / Reserva"
     ],
-    "score": 13,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Oportunidade de estudo",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75% - InfoMoney",
-    "resumo": "Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75% InfoMoney",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVIybWRoWTQtejB4TW10bE52NjRJamY5ckd6LVRuTDdhOUh1LUh0RlJleFhnVDlWQkh3cUtsNzREODQ1aU5jWGs0R2hYNVpTTl9TcTVmVFNTYjhNWHF3NGI0SWlINVV3TU1pQm1GMFNjRGpza2tvQzI1QXAxeGlURnJoU2dxVFJ0eEZnQktwTVlwYVNkdHFKNWhFWkpQcUFmUGhtQ1JWMUd2UzlOTUotelhn0gG3AUFVX3lxTE50VVhyMkExTDZ5S1FlaF8zdm9UbDRZVWIxbG95Rl95NnlwcUZYOFFPM0xFbW1MQTlyX2xLNGdCcHYydGJKVjdicHJDYjRKOUprdjNXNHJPYlROTFd4S1hwajBlQXRFcXd4cHJUWG5tUDVxQW9NUkpta2R6eHEyYXowSE9vdWdwVjJVQm5OaTFjUDdZRmpFald4aDFWMkRmbVkyY1ptMzdDR1RNTjMtX3VmU2E4cmt3UQ?oc=5",
-    "fonte": "InfoMoney",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "0cf453403e8c8ed86d909bb607d2bea64105d9bbaff14d851606b2d2c9d7e7cf",
-    "ativos": [
-      "IBOB11",
-      "KNCR11",
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
-    ],
-    "score": 12,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
@@ -74,23 +22,19 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Focus: mercado vê IPCA de 5,38% e Selic de 12,75% em 2027 - Safra",
-    "resumo": "Focus: mercado vê IPCA de 5,38% e Selic de 12,75% em 2027 Safra",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkR3aDItYTNfTGFmeGhPWEdWQzZaNEktc2ZvYkd1YU5taG1HX19hQ3ZQWmZwYmE5WHY4TVFrVDNvWGlfcDVjWHV0OWoyN05DNVRBTzd4Q3JOczhid05KRzhUX1dVTHhPUXJYSmZnZ3JXNVVzZTV1QnJ3R0dFLXNnSzNNRQ?oc=5",
-    "fonte": "Safra",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "44c5bebc8aeebdd4c8458c6bbdb2881d0375a4b7624164c837f0f1a708423878",
+    "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix - Agência Brasil",
+    "resumo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWVUTGU4SlNyNTJuUURCSFVUMDVvem9XbU9Vd1pZS1IzUjBKZk5LTEd1VThRSm5xaXREUDZQTzctXzFIYXRUa3FycE5MRmR0aFJYRzlkSHBfUmpxNUhhMHFBeVYtV3d2UHdnTUlTUll2NUVVekRoNmw2d1lWdms1Sk11ZFFwSUQ5eWdkdlN0RkpQcm40WnNaNWV3aDZOYUpOYmplWmpZUnJ6cEVrRjAxY3VveUh3eURCXzlULVR4QXBNalE?oc=5",
+    "fonte": "Agência Brasil",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "297dfcc8afee290228d02fd93656f2092a1ceaf11ced4b8998d7be5d694dfd33",
     "ativos": [
-      "IBOB11",
-      "KNCR11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Caixa / Reserva"
     ],
-    "score": 12,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
@@ -100,23 +44,63 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Tesouro tem juro de 13,81% ao ano e IPCA + 7,32% na reta final de 2026; veja as taxas - Estadão",
-    "resumo": "Tesouro tem juro de 13,81% ao ano e IPCA + 7,32% na reta final de 2026; veja as taxas Estadão",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkNhQ1ZGcnc1SGV3WHBvd2Q5YjFzNjc5Y0RYcmd6UUFQclQ3YTVSdU1fNkliRlRfYWpPTDI4czJUbXVGYWdUYURlWHRMVG5fMkxBcUs5cmduaVFDbkZRQXBuOFNnY2RsN0FodzhuR3dzbGlIbzBqTXZsZ2tGa0lTOWptcmJlRWhIWmFhVlBQLWtzOUJEOE0yNWdHZnVvRFdEUldLeDYxQkJoZmNoZk5xT2VDSkQtVEFiRk5RMmpVZ2dJd196V2ZDQjhaX1E5YUQtaU440gHYAUFVX3lxTE9ZOGg5Wm1uRFctc2Qwc1NSaHRJWXgwZ0RGWkp5ZHFjUGlpRkp6MlZMNWtRckc3UFZ1emVvSEFZTlV6WWlIQXc2SFE2TVczTkhBc3VNZ3VNV2R4dU1VU2J3Mmw1SnRWbnJOV0pHVXVvZUhRZlF1MjVqYmE0TUdtRk1Vd3lfMVZFclhDUlNEMFJLdDRKQjlCOVZlalM3SUc3VlYzYWFiUS1CejV4ZXVpdnpoZ056ZzNoNnRfb1Zva1FpeXVQQ094SlhCWFN6ZVplaFZJSzIxV3NiZA?oc=5",
-    "fonte": "Estadão",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "304c11f681ea5bee537a13d88aea7e3cc5a9353cb2a9027867ca2edb42b7feef",
+    "titulo": "BC divulga Estatísticas Monetárias e de Crédito à imprensa - Banco Central do Brasil",
+    "resumo": "BC divulga Estatísticas Monetárias e de Crédito à imprensa Banco Central do Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3TnM4R0prRnV0N0ZkMlNIb3pLdXdrVFdHVmJHSkdVb1JoaWxlSFhxTU1qOFhJZGxlNnYwZThnaHpOU3VlbmpCUFNwRDNPSExVT3h3WEJXUEc3V1Zk?oc=5",
+    "fonte": "Banco Central do Brasil",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "2d6248d5a4860c7a4b0cc897d78c15ef133376286adecbdeb76cae9be39a143c",
     "ativos": [
-      "IBOB11",
-      "KNCR11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Caixa / Reserva"
     ],
-    "score": 12,
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Concurso do Banco Central: saem editais com 150 vagas e salários de até R$ 20 mil; veja quem pode participar - VEJA",
+    "resumo": "Concurso do Banco Central: saem editais com 150 vagas e salários de até R$ 20 mil; veja quem pode participar VEJA",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWU1NV0twNlhzc280ejhWd3FLOGJ0aTRrbzV2Y0JVb2dBcnpXNVhid01yQ3VuNk1RUzRyellLXzVtQk1pR05XZnMwamticDctLUFyeUxIbWxnNkYwalRuVm85RTRnMUtNd1Roekl5OVIwaUVpMkI0eEtoYWFIY3FVMjNjR0RZRkN6ZXhjZjJiUTVhMXczMlFSNU9NMUZTU0l0ZnhfTTI1YjM3ZzFCUVNpVFk3dzNmeWZZQ2U4V0JmbmhmVmhsUWNIWXhwTFltX0RTSU55eFFR?oc=5",
+    "fonte": "VEJA",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "192847406b3b54e684015fd01939ef0eb13db98450a58ba647e14c230889ed6b",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central anuncia mudanças no Pix para 2027; veja as novas regras - Exame",
+    "resumo": "Banco Central anuncia mudanças no Pix para 2027; veja as novas regras Exame",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQjhRbG1oNnR5RE16VzUyTjROZVdKaUlFVlNwOXlXM3YtbWc1dW5xMVBFaUpZY2xfLUtsSW4yeGgyV1JoZHR1enVucEh0SzRnSUhfR1pyMFd0aDRiOTBFX1pTc0RtUUNsblA3ekdRYW9zc1VzcjhKd3dxN2Q2STdJU2Ixc0ZVR3RVaVBfTHBwNUpEMmU2MTVJaXg0QjVPWWZGNS1VY3hQVlNObTY3UUlZ?oc=5",
+    "fonte": "Exame",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "34d150a19b362333d24b2d01e305b12f1b5896ec20fa4241c72eb2c7f76cc83a",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
