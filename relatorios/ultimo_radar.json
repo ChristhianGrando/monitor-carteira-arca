@@ -1,68 +1,116 @@
 [
   {
-    "titulo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar - G1",
-    "resumo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar G1",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LaWx3aHVrbklfRXk3YURhX3BwdjhrWTdsRE9OQmlvWFRGS0tlWThiZFJXbFdKV2ViOFNSb25pMHltWXVoZURfQUdydFF2TEotRmdxemNYV1prWlM0cWFRQ2xKVWFnejdBTmVvM3BWODlSR3gyWVR6Y9IBhwFBVV95cUxQSFJHZHl2eVAwRkFrdFlqUzAzR0tCVjR2TEhLLW0zcy15Vng5ZERGWUJtMmpLdnRjYy1ReU9CX3NBcWl1VmZRWDNLVDhCSXVjRDZZaU1UTmlzY3BNLW50TmtNMmM4bTlabzB1Q1o3dXpCb2J1enkxNmNfREV6c3RRTU1wRE11WFU?oc=5",
-    "fonte": "G1",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "3b30fc62f4e9fb3dc6d050f63792ae0a59760a12dc9d531cbf7bbaf915ae9f42",
+    "titulo": "Tesouro Direto supera 4 milhões de investidores — melhor investir em Selic, IPCA+ ou prefixado? - Exame",
+    "resumo": "Tesouro Direto supera 4 milhões de investidores — melhor investir em Selic, IPCA+ ou prefixado? Exame",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUFvdFhNelBxZmh2RWJrblp3ODdtb1IwTmZPSGhNQzROcEZMaWlIcWZNeG15VF83SnN1bHRvanRJVmhBT0RpeERjelJIWVdlQUJwSl9UbXREMzJySWlFVElybWJBc3E3ZFIxZHN0T2ltUGRlc2RyaWxVVFprUFdpZVpYbU9xbkhVWUNRNnFUcGpRamstMHd0dTlPSFFpZkcwZ2l1a21HTldHbUV4YW9XMEdOTVBfdVpqX0wwUUVTbGRTYTJKWkx1all3?oc=5",
+    "fonte": "Exame",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "85f9c8fe2c0cdfac56328b72d269ef7499ad3559db850953365b9c257f042cc8",
     "ativos": [
       "IBOB11",
-      "WRLD11"
+      "KNCR11",
+      "CDB 100% CDI"
     ],
     "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
     ],
-    "score": 11,
+    "score": 12,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de oportunidade/compra/desconto",
-      "envolve macroeconomia/juros/dólar"
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Oportunidade de estudo",
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Ibovespa sobe com Petrobras e Banco do Brasil (BBAS3); Magalu (MGLU3) despenca 19,76% - Suno - Investimentos Inteligentes",
-    "resumo": "Ibovespa sobe com Petrobras e Banco do Brasil (BBAS3); Magalu (MGLU3) despenca 19,76% Suno - Investimentos Inteligentes",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBabWNOWHpwOTVza3dJVURidjNIQjVMczFFUGtJN3J5dmNWSE92eldVV1NSYmlKZkhOdFlFTHdxYXdtUWtjRVI2MkVKWlBzanNXMWRPeUQtZ3o5NHp5c3dPOHNqUFpmeWczWkEtRlZlNDRMSG82TW1Vak5uSDRNaEHSAYQBQVVfeXFMTWtRSDc4dW9aOF9RTnkwRUdFX2hDN0ItVXl2QmdfbzRISzFKaFgzbkdUUWNtUUtJMm9ZVVgyekxMNWFGY2pMeVJ6dGEyRzJGNFVoRG9rck1mbENuZ1NLOW9Gc3AyTG5CTHh1TG1qc3o0bElKZkhrYzJJNTk3cDZmdWFnQ0tB?oc=5",
-    "fonte": "Suno - Investimentos Inteligentes",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "74ad1583b7d001466733a9196528360effc902a00124d0e24ab49a88a4ac8bfe",
+    "titulo": "2026: o Banco Central fechou as portas. A pergunta agora é quem responde - NeoFeed",
+    "resumo": "2026: o Banco Central fechou as portas. A pergunta agora é quem responde NeoFeed",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUpOeWswbVB3bzc3dG1Ta2Y3TjEtQ0R4emVveXpNbFVDeldpNHcxejBsMTNBU3ZMc1N1VFFOQ1M0eC1FVllNVEJRY096Q3hwZkxCQ2ozVVpLbVZyR2ZaN1ZMRkl1TFJIRlRCZ0UwNFY2MjZsVkw1QzJScEttdmY0SGZwVXIxVF9OYUo1ek11MzYwa2xsdmo2RHNjX3FtOUpQZ2tyR3VR?oc=5",
+    "fonte": "NeoFeed",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "f2dc6b957a4e7237675043d65a790e153b513486234dde723c3a623df99fd917",
     "ativos": [
-      "IBOB11"
+      "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil"
+      "Caixa / Reserva"
     ],
-    "score": 9,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta"
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Risco / Atenção",
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Nasdaq e S&P 500 fecham em baixa, com ataque a Cuba reduzindo o apetite por risco - CNN Brasil",
-    "resumo": "Nasdaq e S&P 500 fecham em baixa, com ataque a Cuba reduzindo o apetite por risco CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTR3elBQZkhxcDlfai1pTEJKSVlON0FLRy1ia2Iwc3BCZ05qczZhaVYyOGZoYzhLMWRrN1RGR1hDTzZfSmFKS0kwVUFwczdYdTFxbHRCMWstQm81dVN0Qzc1R3JmZkQza3pnamNWX1VlMnA1Q3NiWXJrVkpfOVpHNHprSGVTRElUa3hUZ1BCVFFuTG5KaHU4NThtTU0yNWZvZDlXQnFYM3dVRWduTUVmdmZkWTREQmY0dVItMS1aQWh6UlpvcEJpMUFneEs?oc=5",
-    "fonte": "CNN Brasil",
-    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
-    "chave": "c5b5f4c033872ac8c082af132fe222e9e45ce3f5642e6f361e00bc58977f3e30",
+    "titulo": "Banco Central reforça proteção aos consumidores na contratação de empréstimos pelo Pix - Contec Brasil",
+    "resumo": "Banco Central reforça proteção aos consumidores na contratação de empréstimos pelo Pix Contec Brasil",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVU5BWkczWWdfb0dGQVBvZE5UbGtXdlFWOUl0M2l3UDMxZHVSQ2Rrc2VMOUFkSDJSRk05NmMxRkt3TzdqVS1vMmctOUxCSjdKWlJfVkk2RnpTZW5Hb1hLb1ZzN0t1UXROMDFNVkdLTmRkdkMxUjNHdXpLNUNWWldTTXlqTTV2RnlPcWFaUE85cGp6NjVfSkdzV0RtYXVZWkRCWFF4OEFBYVZuSExFa1E?oc=5",
+    "fonte": "Contec Brasil",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "e241f576dbfd0ca7932a75ad275322a6b68af3bf92db23d213db34daf475eab5",
     "ativos": [
-      "WRLD11"
+      "CDB 100% CDI"
     ],
     "classes": [
-      "Ativos Internacionais"
+      "Caixa / Reserva"
     ],
-    "score": 9,
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "tem linguagem de risco/queda/alerta"
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
-    "tipo": "Risco / Atenção",
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central detalha novas regras para contratação de crédito no Pix a partir de julho de 2027 - Fatos de Mato Grosso",
+    "resumo": "Banco Central detalha novas regras para contratação de crédito no Pix a partir de julho de 2027 Fatos de Mato Grosso",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTEF0MndHeHMyMVkxYWZzc2NYUzJkYXR1b2ZJRVZfNm0yZ2tVaUFGVENtdzRueFYtdGtIWmV3c042bTQ5elJ6OGNUYlhKcllRa3pibkhmQ214OGRJODVJalltc0hXVWp3dWUzU1Npd29lcHNlY2ZrQjhoZ1MzbHVCSWtYSzBscXlYNFdXbmM1a1BzUjcwY3FXQUlybVljTDl6QkRRbVd2Rm1JVjRya2FlTC1tRDA0TzJrQTg4aGprR1hHVkxYQWVtdzloMW9CcUVHU25WVXF5TGloS0l1Smc?oc=5",
+    "fonte": "Fatos de Mato Grosso",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "54eb0226cac14990dcf65ae14698e10b9448a1c01e4fa0d8a1d5899b68a4291b",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central anuncia mudanças no Pix em 2027; entenda as novas regras - ICL Notícias",
+    "resumo": "Banco Central anuncia mudanças no Pix em 2027; entenda as novas regras ICL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzY1MVVsYWF2ejRQRWxKaEFrSmFkS01CZWlQejRrMjZsOGtoWW5TX2pqU1pJa2tzbG5OajE0b202enExX1c3bEo4R0QwMHlJY3JkWkRER1hYTDg1VEdJM3plWkk3RXdKSC1YRHlva3ZqUVRlTEQxeXY4Tmtvdk5fekZJX0plVER0dHdnNFAyZnhKSjUtMkt3bmtXYnZRUDg1X056M18yNExHUQ?oc=5",
+    "fonte": "ICL Notícias",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "1440bd4add758d34392d419af2d9bd46e1160f8ace36cc488d640bc749263db0",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Acompanhamento",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
