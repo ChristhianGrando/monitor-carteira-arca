@@ -1,11 +1,11 @@
 [
   {
-    "titulo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e troca no BB no radar - G1",
-    "resumo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e troca no BB no radar G1",
+    "titulo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar - G1",
+    "resumo": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar G1",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LaWx3aHVrbklfRXk3YURhX3BwdjhrWTdsRE9OQmlvWFRGS0tlWThiZFJXbFdKV2ViOFNSb25pMHltWXVoZURfQUdydFF2TEotRmdxemNYV1prWlM0cWFRQ2xKVWFnejdBTmVvM3BWODlSR3gyWVR6Y9IBhwFBVV95cUxQSFJHZHl2eVAwRkFrdFlqUzAzR0tCVjR2TEhLLW0zcy15Vng5ZERGWUJtMmpLdnRjYy1ReU9CX3NBcWl1VmZRWDNLVDhCSXVjRDZZaU1UTmlzY3BNLW50TmtNMmM4bTlabzB1Q1o3dXpCb2J1enkxNmNfREV6c3RRTU1wRE11WFU?oc=5",
     "fonte": "G1",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "e9aba1c161366a4ece00781e5b0832dcf6c0847eb5e65ef2961f51a46e0c440b",
+    "chave": "3b30fc62f4e9fb3dc6d050f63792ae0a59760a12dc9d531cbf7bbaf915ae9f42",
     "ativos": [
       "IBOB11",
       "WRLD11"
@@ -24,93 +24,45 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Concurso do Banco Central paga R$ 20 mil e exige domínio de criptomoedas, stablecoins, RWA e Drex - Livecoins",
-    "resumo": "Concurso do Banco Central paga R$ 20 mil e exige domínio de criptomoedas, stablecoins, RWA e Drex Livecoins",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVBJQzVBVEViQjIxWWU1RHd5UUlPX3oyM2t1czdNWm5xRHlHY3BCWXMxLTAyTmJSNmdVNjVieXhud20wd1kyUTd3dDhaVTcwUnd1d19oTF9WcEljbEZveWp1Qm1hUmNEb1Z2YzRPaFhxckhZMDRNbDRxS3g1bWJKWkRSN185SnNTRGpuNFpTYjloZEIwMXhVV2M5cmlBZnhDbGdRdW9hdUNiWXh3TTFmNmJSM2dLeUhLTWZxMNIBwgFBVV95cUxONGVZejhWby1USU9LUjRNQTBXX0ZUWFU0VlZDdzdnZ1poemo0NENBRmhzWVJIMVk1eGpkT2ltdkdKUml3NXQ2c0FSN2tYak4tRmFicUliMVIxS3BmSURZdXNTVWc1R1pidHp5RU1TVmZqUk5PYS14MGpMOUl1ZVI1UllTaDkxN0dZSEg2WHFVQzVKQUFWQzlGRnZTbjlMTXJrTkEyQkNpN1pqeXQ1U1Fja0k4WXhPbWYwTV9qYTh1VnI0Zw?oc=5",
-    "fonte": "Livecoins",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "abec14be77597d7ad76a2b883b47a1be4166df0f2328e2961a79a4a3fb5cd56b",
+    "titulo": "Ibovespa sobe com Petrobras e Banco do Brasil (BBAS3); Magalu (MGLU3) despenca 19,76% - Suno - Investimentos Inteligentes",
+    "resumo": "Ibovespa sobe com Petrobras e Banco do Brasil (BBAS3); Magalu (MGLU3) despenca 19,76% Suno - Investimentos Inteligentes",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBabWNOWHpwOTVza3dJVURidjNIQjVMczFFUGtJN3J5dmNWSE92eldVV1NSYmlKZkhOdFlFTHdxYXdtUWtjRVI2MkVKWlBzanNXMWRPeUQtZ3o5NHp5c3dPOHNqUFpmeWczWkEtRlZlNDRMSG82TW1Vak5uSDRNaEHSAYQBQVVfeXFMTWtRSDc4dW9aOF9RTnkwRUdFX2hDN0ItVXl2QmdfbzRISzFKaFgzbkdUUWNtUUtJMm9ZVVgyekxMNWFGY2pMeVJ6dGEyRzJGNFVoRG9rck1mbENuZ1NLOW9Gc3AyTG5CTHh1TG1qc3o0bElKZkhrYzJJNTk3cDZmdWFnQ0tB?oc=5",
+    "fonte": "Suno - Investimentos Inteligentes",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "74ad1583b7d001466733a9196528360effc902a00124d0e24ab49a88a4ac8bfe",
     "ativos": [
-      "KNCR11",
-      "CDB 100% CDI"
+      "IBOB11"
     ],
     "classes": [
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Ações Brasil"
     ],
-    "score": 11,
+    "score": 9,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "tem linguagem de risco/queda/alerta"
     ],
-    "tipo": "Acompanhamento",
+    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar - G1",
-    "resumo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar G1",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1ZPbDJubEI2a3c3S1lqQlZCdHoxTy1xVVV0Z0lZdy00LW9JdE42cmIyTFAxSWhnRnVBUUZzTDVGbHVmcklwWGNGcl84bC15NUdMdEVnZU5IT2oyWTdaWUdtZW5fMksxZnBLX0FBVmFuVzlMREZRMF91Y2o0MlU3cmJjQmxfanl2R3AyM0ZQdm05dk03d0FfLUstLXVyNTBsbENiaHRYUUlYLWdXZTBsWG1MSdIBwgFBVV95cUxNdGtGVXEzMkIzbzdpb2I5dlJrdTZsNGxPcUUzR0V3cG11SlUxdUY4MncxaVRQQ1ZUU01WXzh3R1BKRnUwUEJLdDkxeV9TOExvaE5KVDF6MVhTRHFsR1lXc1liWnhKd3BCTTc1a21yaERvdDFyQVJKSlE0RlBPVFBvTWQtYWlWeEtCUTlfNXdMNEs0ZFQ2X1k5STF5SWVpSktadWQ1Z25rbEZDVGdvMXhPVHNWTmFBbnNHREt3b3BoMUQ1dw?oc=5",
-    "fonte": "G1",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "dddddafb4b8fcb1426fb43eac22342ee06a15718aecadaad84b1abe07bf8570c",
+    "titulo": "Nasdaq e S&P 500 fecham em baixa, com ataque a Cuba reduzindo o apetite por risco - CNN Brasil",
+    "resumo": "Nasdaq e S&P 500 fecham em baixa, com ataque a Cuba reduzindo o apetite por risco CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTR3elBQZkhxcDlfai1pTEJKSVlON0FLRy1ia2Iwc3BCZ05qczZhaVYyOGZoYzhLMWRrN1RGR1hDTzZfSmFKS0kwVUFwczdYdTFxbHRCMWstQm81dVN0Qzc1R3JmZkQza3pnamNWX1VlMnA1Q3NiWXJrVkpfOVpHNHprSGVTRElUa3hUZ1BCVFFuTG5KaHU4NThtTU0yNWZvZDlXQnFYM3dVRWduTUVmdmZkWTREQmY0dVItMS1aQWh6UlpvcEJpMUFneEs?oc=5",
+    "fonte": "CNN Brasil",
+    "consulta": "WRLD11 OR S&P 500 OR Nasdaq OR Fed OR dólar",
+    "chave": "c5b5f4c033872ac8c082af132fe222e9e45ce3f5642e6f361e00bc58977f3e30",
     "ativos": [
-      "CDB 100% CDI"
+      "WRLD11"
     ],
     "classes": [
-      "Caixa / Reserva"
+      "Ativos Internacionais"
     ],
-    "score": 10,
+    "score": 9,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+      "tem linguagem de risco/queda/alerta"
     ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "Banco Central endurece regras do Pix e exige autorização para ofertas de empréstimos a partir de 2027 - ADVFN",
-    "resumo": "Banco Central endurece regras do Pix e exige autorização para ofertas de empréstimos a partir de 2027 ADVFN",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdFZJcmtNai1hNFE2YU1wNGZrUEM5OHBhamNaTHN5T3FGcHlwQXRSR3BHazJTTFRCR2hyd1FsdzBiNTdQVFlPMTJMVFlFTTZsVGdFZ1ZoWF95c2h4bVRxT21kbzcyd2d4ZTlyOGdTRVkzUUlhdVZiNWhyTzdpR2xseEJuOXZDbUpfSWowdnY1TzBGMDFyMU1aTGl3M0N5WS1nd3ozZHI4SGxwTUE3Rm9WYVNlbUJMNVZoS2ZmNE1QQmVQcWhjNzBkZ0JMWW1QY3BsZjN3?oc=5",
-    "fonte": "ADVFN",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "d3b1b442d6f15e49572d5fd94f18cf9fd9f978609342964a40f00d9df7c7a0aa",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "A nova ofensiva do Banco Central contra a venda de crédito pelo Pix - VEJA",
-    "resumo": "A nova ofensiva do Banco Central contra a venda de crédito pelo Pix VEJA",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlNVVU1QUG4yQm1Lbmh5MV9tQzlQbVpEU29OVGlvejg3dW9vTjIyemN2ZTlXa25MYTNvYks4Z1BWRDc5UFhoeF9MNU9qNVhpUFRXYVYtMjI5bFRJbGxPbXJ5NW5qQUROcUJqTEYyY0lTNENsblItNm5aWkRmU3ZuVVhKR1U0U1lWZHVYNTh0QTRVU1ZRaHVWMWJWR1hJbndXanpXYzFn?oc=5",
-    "fonte": "VEJA",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "db46f3bf1fadff0c97f39d2d2508f8f785821648854daec3a8a482dc0410407b",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
+    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
