@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 30/12/2026 01:42
+# Relatório da Carteira ARCA — 30/12/2026 18:45
 
 ## Carteira monitorada
 
@@ -12,132 +12,132 @@
 
 ## Resumo
 
-Notícias coletadas agora: 49.
-Notícias novas, ainda não enviadas antes: 37.
+Notícias coletadas agora: 50.
+Notícias novas, ainda não enviadas antes: 42.
 
-Foram selecionadas 15 notícias relevantes para este envio: 3 de alto impacto, 11 de médio impacto e 1 de baixo impacto.
+Foram selecionadas 15 notícias relevantes para este envio: 8 de alto impacto, 7 de médio impacto e 0 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Ibovespa Sobe Impulsionado por Petrobras e Banco do Brasil; Dólar Recua - Forbes Brasil
+### 1. Tesouro Direto supera 4 milhões de investidores — melhor investir em Selic, IPCA+ ou prefixado? - Exame
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: Exame
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUFvdFhNelBxZmh2RWJrblp3ODdtb1IwTmZPSGhNQzROcEZMaWlIcWZNeG15VF83SnN1bHRvanRJVmhBT0RpeERjelJIWVdlQUJwSl9UbXREMzJySWlFVElybWJBc3E3ZFIxZHN0T2ltUGRlc2RyaWxVVFprUFdpZVpYbU9xbkhVWUNRNnFUcGpRamstMHd0dTlPSFFpZkcwZ2l1a21HTldHbUV4YW9XMEdOTVBfdVpqX0wwUUVTbGRTYTJKWkx1all3?oc=5
+
+### 2. Dólar opera em alta de olho em ata do Fed; Ibovespa avança - G1
 
 - Impacto: Alto
 - Ativos afetados: IBOB11, WRLD11
-- Fonte: Forbes Brasil
+- Fonte: G1
 - Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxNNC01VHF0VDZlS2pRVXFzNlh4S0JyVnR4bjQ2dGdlaEI4a0VTVFZKbllNRUtlMG9xUDNNcUJPWGtzUzVTcFlmeG5Idi0zMUFfMHNQQXNTRE5BYVF4Z3ZiUFdnNnpPbFFNUWdfM0hmeThQRFdFSFdTZmNPTjdjcXVSTWNBbjY1cUQxeWR5Vks1S1ViM3NKRm9EbWtjR2hvRWVTX24yVC14RG52MEVTQm5sYUpfWlA?oc=5
+- Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMDVzc3JDdkdtdDV4dXN4bTljTUFTMWhoNHBkRFBEYTFwM0hxNXVYTDBSdGNJdk1VblpndVhHTmNPTG5LOXMyR2hndFlNcEpiMlhSRXVLN20xVFNKOTBja25NLWVualJjX0prQml6a2Z2RE10akJ5UdIBhwFBVV95cUxQTlZmT1hYZUpWS2JZbXRsaEs5QjRBUzJCVV9RTWIyaU1ZbXlOcTRTSGhlaWV2MG44NG9YdUpWRXNFV2pfTHBadzRjWDE0MnRtOGQ4Q296NlNMSXNHeUVoY2FodE9QamU0X2NZbmVPbmxyUlZLb05LQmI1UndZOVBnTnNVck1rTVk?oc=5
 
-### 2. S&P 500 e Nasdaq encerram em baixa, com preocupações com IA e alta dos rendimentos gerando cautela - TradingView
+### 3. Espera pela ata do Fed e liquidez fraca limitam fôlego do Ibovespa - UOL Economia
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: UOL Economia
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2lHTG9scnBSQzFPNkxCNWVlb2hFbmwwZ2x1QUoyMXhVYWpQQ21xbEdoeWppd01oVDNVMkdZeUc2ZUtPMnVqVEdrLU56OUJhUFVTR1JmTFNRRFRoOXhKeUhmVHFhZkV3dzllMmNHZUlsV1d2cUY5NVk3WXNrUS1NQWFZVDJfVnc4cDE1T0YyZFlVanp5TEozdUhLWHJidnlteEhfMHBUUlpkNTdwSTRUUGJPTXlQTjQwLXlicm9xZEJYOTc5R2FzZ0RXdnlmMnFr?oc=5
+
+### 4. Tesouro ainda paga 13,79% ao ano e IPCA + 7,35% no último pregão de 2026 - Estadão
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: Estadão
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN1N0RjBkOWhLZk5IeldSNm1VaUg2WlloS3lYd1JBeF81aGdwQVJOQU9oT2tBbWtEd1dqTlNyQmcwQ3UyVTVhX0pkYUJlaWRtMVpBbmJDMFhRYlVjUEtaM1NWZFpMMWw2ZTFsNWxQNG92cFc2eFhhYURUMzlIYzJiX1VtRE43cW5uMHo3RVlNNlF3b3U0TFVGNmRaNmJOTm5Hdm1YbmhPTEFEa05ZUXB2U0xweVNwcFRaUFFBcGtQclV3aE3SAcgBQVVfeXFMTWFEMWFIcWFiWU5DMlI5c2prWC1TamU1dkFtUXFLRDRvZmV5ZHp2S0JmVFQ1RXM0ZER1NmZIa3NiTlNibkhzU0VlZGFEUEN6Qk5PNGw2TUNpei1tYXRMek41RzE5U0ZHSjF6Z3hTelM1VVJhVnMyQ0RNbWpOalZCMy1xTk9vUmM1QTRsTXJxWm9EOGROMTRrZkgyZEp3SkhWS2NfeFBlYVRWaEs0VktuTkRUbkU0ZGh4SWNacWdCcWI4SGN0dGY2TGU?oc=5
+
+### 5. Venda de títulos longos do Tesouro atrelados ao IPCA cai 58% em 2026 - ISTOÉ DINHEIRO
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
+- Fonte: ISTOÉ DINHEIRO
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcFduX2MxS0thWlBja0FFY19BWkhaYkN3QVFBLVlyUDlzd0l4VEtGVmlOWlpSZ2I3NGFGeFNEWl9iWDdqMUhkaktlRzl1UUhKQ2RxWHJSX2FTN01WSDFWWUhIWmpEOVdfSTNuTi13d0xpcmVy?oc=5
+
+### 6. Ibovespa tem alta modesta nos primeiros negócios em último pregão de 2026; dólar sobe - CNN Brasil
+
+- Impacto: Alto
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: CNN Brasil
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXRZODRycXV3N01Fc245VUxWN1dCbG9QNjZ5ZjhUZ3pjR1E4STBUdHhINWhmWTVRejc1UWNzcF93NExiaHFWRXZrM0ZZZEFZdDdmY0VVMEVoTDdpOGo0emJqWFRMcGhSa1VhSjZkVjFVV09pR0k5OFFYMzFjbmhOeGViTF9TeXZRZEFFRjd3b0xWazg3d29lYzZQRDhydHp6Q3RfY2tR?oc=5
+
+### 7. S&P 500 e Nasdaq abrem em alta, com ações de IA se recuperando antes de ata do Fed - TradingView
 
 - Impacto: Alto
 - Ativos afetados: WRLD11
 - Fonte: TradingView
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE1USjhrOUFXNVJUM3hmYUJiSW0ybnQ0TmVWQVV5N1ljWUxxOUM0ZHk2T1lWMVpGc2NmUHZFOWRGVXFYeXhjd0VvbG9mVkIwd3pmUmZZOEhJVzdVNk1TUHUzeGhpdWZxdFhPRVJZU0kxdmJ2MFktWGJF?oc=5
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTFBHaFd0bDdjUUFpbjRkbTZxV3N3c2xJd2dIbFdvQnBRcDFJSjBzbmlXZ1JkZ1hpRzhaZzY0OFA0ampwOF9xUFRmaXJWdjNiUnk5M3VYYVY0UlB1ZTlHaHFYYTRNYzZ2UmxlM3o0WTBoNmQzUGw3QWIw?oc=5
 
-### 3. VOO & Chill: ainda vale a pena comprar o ETF do S&P 500 em 2027? - TradingView
+### 8. Nasdaq futuro lidera ganhos enquanto investidores aguardam ata do Federal Reserve - ADVFN
 
 - Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: TradingView
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pUEhFb3RucVZsWEw4RFJJQm9WU1BHd3Q2RVhvUnNnaHN6ampiejFibjFRY3hCdldHS1l0ZFRGZDRSNUFOZEVxNWVLb01HVTZFR1FWaDN3NGFpSkVnQW0zcDJJa0FmQQ?oc=5
+- Ativos afetados: WRLD11
+- Fonte: ADVFN
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXZBdzl6akg2M1NYTVhUMm0xcUJtWFQ1em9Vc2Z4ZEJreW5lMGIwSk9LQVNFclZubDN3TTV2cktTeDVpWlRsMk1rNFR2S2Y2UGxWUjNpd1VMeVZ5SDhuenpGVTl6bjRtd1pfQ3pVNWFnSzVkMndCalFkREJRdHJxX3hNYWFCQV9vYmE5THF4ZXlqaHI0V3pxcEZLQzh0Y1Y4bXdHMQ?oc=5
 
-### 4. Os melhores e os piores pregões do Ibovespa em 2026; veja lista - InfoMoney
+### 9. Ibovespa oscila no último pregão do ano com pressão de Petrobras - InfoMoney
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
 - Fonte: InfoMoney
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVVGV01xd0p3VUR4dnRHOC1DWDBLTEVTYW9JMVFZNWhkSGZiUDVQV2lZV2wyUXZmNnE3enhFQ1F2aUVYdmo2eHAxM2E5OU9pQzNUMC1mVzVCR2xPUXBaR1JVNVVOdm9rdEYtN0NYTXpxNGNCdzlZZGpCRHdDZy16ck91bV9vQ2VITnMzT3hrSk1pTktkUE1OVXUwaTAwelY1dmdZ0gGoAUFVX3lxTE9GaGF5WGZ6U2pEYXh1NDFydFV4TXZ0RE1EOHNXcHpXVmlaNzhoZGRPSXJqOUhJaUlUMEFYMWhsWkR3a0R5RUpQYWpLeDgxWTRfOWNfQ29nNEp3eXJvc1ppaHYzbnhwbHRFUTJQWXVVSlp6dVNKNUI0Zmd6enFnak9GZmdVRFdVelpOd2NKeWh5bzNUVHhhdHNhYjhSRGpKUEtBaDZvbldjQg?oc=5
+- Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlBpUjdyQWtRcGdqUlR0ZV9BYXUwejc3N2ZBd0FOdUEwRGRtZW9paVpEQ0xIdndwZHRwblYxbnpvd3NGbmZEWjRxUGtCMGhMcE1yYUlxcFdQMFNOUWlLRUcyNUwtZ1pPSlNxMHFaOE1UU0FUblNhekN4YzhwZUhvTUN30gGHAUFVX3lxTE5CTnI5b2s0VFFGRGI1VUpwX25aZVlhNVdHWl9LNzNwM2UzZVY5dEtWVVVtOXc4d1VDcDJmcHBJbGRzSXB4cUxVekNKNG1MaE9lMFFsUWZETkpoTkhncXYyZXJYTjdTcmNoZmloOThGcXMwMURRTm1PbFp2bXJPeHkxNHJMM21vSQ?oc=5
 
-### 5. Ibovespa sobe com Petrobras e Banco do Brasil (BBAS3); Magalu (MGLU3) despenca 19,76% - Suno - Investimentos Inteligentes
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: Suno - Investimentos Inteligentes
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMif0FVX3lxTFBabWNOWHpwOTVza3dJVURidjNIQjVMczFFUGtJN3J5dmNWSE92eldVV1NSYmlKZkhOdFlFTHdxYXdtUWtjRVI2MkVKWlBzanNXMWRPeUQtZ3o5NHp5c3dPOHNqUFpmeWczWkEtRlZlNDRMSG82TW1Vak5uSDRNaEHSAYQBQVVfeXFMTWtRSDc4dW9aOF9RTnkwRUdFX2hDN0ItVXl2QmdfbzRISzFKaFgzbkdUUWNtUUtJMm9ZVVgyekxMNWFGY2pMeVJ6dGEyRzJGNFVoRG9rck1mbENuZ1NLOW9Gc3AyTG5CTHh1TG1qc3o0bElKZkhrYzJJNTk3cDZmdWFnQ0tB?oc=5
-
-### 6. Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido - UOL Economia
+### 10. Mercado Agora | Bolsas da Europa sobem, com impulso de techs; Ibovespa opera de lado - InvesTalk
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: UOL Economia
+- Fonte: InvesTalk
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTEttSUszdHZLVHhKNzk5X3Rab092cF8xaHdhRV9SOFVmUGJadzBFT1l0T0EyRlBEOEoyYnJWdXRVQTl5eWNqMzY5ajJOMmtBbXdLQVVSVlhHMGtXanNSTURXT2N2U0NFSC16V0RqNEV6T2k2QkE5bEJBM1NuZ2ZRZmE5dmJxcXdqTUxHM2puZlU4TWNsZE56eF9GTGZyYXJlMWxYc1AwVmgySGR4UmpLNUMzS09SbjVwNjlUNDJQYmtfS3M?oc=5
+- Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE51cFFjUjk5Qko2RXdRcU83NkkzTFdJT0dNcEhIeFJ4eGEwbmlQX3dKOWcyNzRSb0gwSUtjNmFpbmVWdnF0Mzd6SENFaTcySzJBMDk4WXVPSUliYWFqUGd3ZlVZQlNlenc4WVNSUVZZUWZSWDMwTlE?oc=5
 
-### 7. Ibovespa sobe 0,74% com Petrobras; Wall Street cai - Gazeta do Povo
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: Gazeta do Povo
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPY0dxd012ang3OWlWVWExTWc4WE50MnUyYWJxeVlWM0FESzhfNndFdWJSaW9IUXZsbkRmOHhiWjNOTlhadUNQVVpzNkF5NWJDZmtSLUFSVU1pQ1pIcmx5eVVGSzNaMVdzeHpHdE5UdUw2d2JiZnlmdHNRQTlQa1M0UERnY20tQkU3OUF6S0JWanlqQVRMYk14b3hlSkI3Njg2VjA2cTR3aGU5elF0aEswWDlYRjZNaHV1a3BEajhObFBuTExIZS1VWFFR?oc=5
-
-### 8. Ibovespa sobe nos primeiros negócios com apoio de Petrobras - Notícias Agrícolas
-
-- Impacto: Médio
-- Ativos afetados: IBOB11
-- Fonte: Notícias Agrícolas
-- Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVGRITVRLQk5mY0laOXVLRTduMWJqTzNDZW1VVjhITGliS1Iyd0FvTl9vd3BRZjZMdFR6Q1Fuc3RSbGF5UWZzbk1OMmpsT1pKbkpfTkRqRGdXVGFTUlBTYWo0Rnd1SVBXZHVxM2x0NFFiRlBtTkpNYjdHQTVVbmNLZGxjQXFuUFBUR2lFRGcyZmJDdFMzMGswR3hTRWxjZ2hqUW9KdzdZekUxTE1MZ2k3UUwySFpNQmxPSG1BN2syOFlWM05nVG1CbjBVR3NhRm560gHWAUFVX3lxTE9lY3dsd0hreUtmMVdNUE81THhMbmJrOHJ5cG9YcDFYNDM1ZUowT2N1Njh6UnhqZHRoalB5VFVGTzQzWkp1QTNhSzdEU1B4WXRrTGxwNkN3bURzTTUxaWlIMXV3bi1DdUI5NFlZUXJOVlN4WkhXTWtUN2VaUWpyXzRxVVFOYXdybmU3TW9tWmdDdXdoNUgxXzZ5THd0eS0zSlduSmR5S3pDX0E3TS1SQ1RWeUhRMUk5c0Z5LTRnSVU1NUpaNlJzbU9GOWoySVVHdzh3b056X0E?oc=5
-
-### 9. Btg S&P 500 (SPXB11) - trademap.com.br
+### 11. FT: Cinco gigantes de tecnologia devem investir mais que o restante do S&P 500 - Valor Econômico
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: trademap.com.br
+- Fonte: Valor Econômico
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ybVZCbXM4aERSbDVFSFF5Z3JlZ3dmMVNCRW45U1ZKMTdxQUlEa0t0VE14Skl3N3UzdjJwaThrRlEzRW5icGlObVkzSHRpSXhfY0x1cTZGUnljdw?oc=5
+- Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQb1M1bTV4MHN5U1VCZEZhWFBEY2hvRTVLYjFwWTdsb1hhWTk3NXlYLW9jeW4zaUxrdHlYVXI3bEdUbWxmYTdSU2l5WWJ3bGp2dGpfcmlFaFZmT1RtWmJja0h4cDBaY1lSaHBET0c5VzlTWjNYLTJSc0Q5SmgtUG5mNVhpQ1JJRlNqQ0dCeWZSLV9aekhKWnkxYmZRbENMQWN6Sk4tSWl3d0tYZW5lV0dFZXlTWTRvTFQwc3RkNk5qb3Z6N0hZakpQVjdtZ3FKbUXSAd4BQVVfeXFMTWNsUHl3OFllbDd5bVI2YTIyM3BwTWx0QzNyS2l4WGFSajU4VE5Vdkk5N3FOWXUxUmpQcmJmTk5wNFZlVnBka3NwSVlORmR4OHY1eDgwT1hZTEstNXBrWU5jbXQxSWtyVGN3LWF0NTFnenN0OGpxU0NWZEpfcW00NmF1aGU5cnRXb3NIbURSWGgxaXgzRlJIbENtc1ZmZkFJeWFSNXF6UEZfbWMwaE1YUGttOWtCdjVPZ1hMaG1kNmRoZmdpbTMwbS1lbzg4Qkh3Z0tlU1hndnpBQk14cXR3?oc=5
 
-### 10. Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA - G1
-
-- Impacto: Médio
-- Ativos afetados: WRLD11, SPCX34
-- Fonte: G1
-- Explicação: pode afetar exposição global e dólar; pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa2lLVVExTkZNRC1XdnBZVGxQbkFqMkdONHZwb2dLcmxFa3hmN2FEeUJaVDBfVFAyY29wTUNGSy1IbW9lczRud0J3ai1aOEJ5dW42SDZJSmcwcXZkR3FoWTBac0FrWFBhZ2FISnJTenlpcDY5dzJPckUzUWhoSlFjZ0dUaWs1c2NwbUVjLU1fTXRVaXhtTzN0YTdiOVd1THM2MFpfdDlKcWc0NUNSWXUtSXdtODVSSTFUdW1vOVlzbFBtdjNEN1ptSUg0UU5tTVI2bzVCenZ0ZHlpZ9IB6AFBVV95cUxNaVAyNm5NSGhSVk5nakN2eXN1RjVNcXQ0Ym1nX0VPdHdEdm9MNmpuNkp4T1ZXc0JSTEh5Ul9LQWJIX0dxV2xCbE9ESUVTeVBLd0I0bDZkS0dyaDZGNWpTQzRBOEJkZnQxeEVkOEFpVEo4dURMMFc5V28yTW5kUThLdzd5YndRUzFuXzR0dHFYLTBKTUdqSVhPZmJnTzVQUXJQb09MR29DN2c0bkxBb1o4dDd4blI3YUxHTnVZZ2JfY1I0U2F2SzdvTHo0VmdCWGhkNHAzcW54NHdfbnc1VHB4bDJCdjh4TW5m?oc=5
-
-### 11. Musk e SpaceX distribuem US$ 2,8 bilhões em ações para crianças nos EUA - REDE BRASIL DE TELEVISÃO
+### 12. Wall Street opera sem direção única de olho na ata do Fed - Money Times
 
 - Impacto: Médio
-- Ativos afetados: WRLD11, SPCX34, KNCR11
-- Fonte: REDE BRASIL DE TELEVISÃO
-- Explicação: pode afetar exposição global e dólar; pode afetar SpaceX/BDR e tecnologia internacional; pode afetar FII de papel, CDI, CRIs ou inadimplência
-- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGRDVURyMGVGNDFqZ2pxd0I5dmxBX2VlOXRVNnNvOGZsVVJPbmFmaU1fV2hRdUtseVRYVUM5ZmJ3eHNnV1c0SFZrZDhobUt2UjdnZmF1ZnFKSW9EMXFSSE9HeW1nd25tblM2eFFHaHU0bktFYmU4TkpyQzA3ZzhIVXhXSTQ5NnpLNENlSEx1RF9mQ3N6VUpPSTIyclBuR2lhVmRPWTMxYw?oc=5
+- Ativos afetados: WRLD11
+- Fonte: Money Times
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0l1d1ZpVEZvUVg3ZndtZU9aOF9ucjNYOEFDSjBjRmhwb0NQSldlMmkwOFBTRlI4czE5c3k0ZnNNeUtPYUt5cFY5MnVKSnlvbC0xRy1BWklvYjIyTWdxT0RWSUtrOFp3SFJ5V2FYaWNYXzMxdnJPZEcyS0FHbEFWdXMtSXZBcFBPdzJ5Tm95bFJ2RjNfUDZTcHFraw?oc=5
 
-### 12. "Era meu time favorito quando criança": Elon Musk é ligado a investimento no Manchester United, que busca recursos para novo estádio - Goal.com
-
-- Impacto: Médio
-- Ativos afetados: SPCX34, KNCR11
-- Fonte: Goal.com
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional; pode afetar FII de papel, CDI, CRIs ou inadimplência
-- Link: https://news.google.com/rss/articles/CBMilAJBVV95cUxOcTE4dVlkblFjb0QyZF9rVThsc182R0EyMG5hVlk1WXhtcThBR0VOVWw4MkI5QkZscFZSMUEzeERqS3R4UDVUd3RlY3NKanNpNi1xRlo2Nktuc3N5YTFMYlNIY3M5Tjg0RHZNM2lCTHpJZnlkM2pQSnBSeU1MZWptNHZkbm9FNUxubllGMXplakxqSUM0ZEx0RlNjZ2F4bm5kLVBzSklINW5yU3FTWElxV0dNS1pBZl9YOFEtaTdDUTdjcS1hbVlUcDM0c256S21CcmRuNE8yb2JzVzE2Vnpsb1dhY1dFRGxwV1dhWGZmelp0a1RQQVpXbzA0R3F6QVlDTHZneG40NVRVNDgxaFBldEVXd0Q?oc=5
-
-### 13. Fundo tem yield de 13,9% e galpões 100% ocupados; veja - Fiis
+### 13. Bolsas de Nova York operam perto da estabilidade à espera da ata do Fed - InfoMoney
 
 - Impacto: Médio
-- Ativos afetados: HGLG11, KNRI11
-- Fonte: Fiis
-- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
-- Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE1haGtldEhLTWNFZzB3aXZ4ZU1VN2twSHBrWHhuaHdsZ1NKUk5PWmlRdWtnYW04azA2Y2NHNUE4R2MxcUNHOTFVTmh3Rk14VGdSSW1Sa3hWdGN5UjlfSVdMX1c2SDhobjhKZmRJbmNJa2pYVGZHZmNBTQ?oc=5
+- Ativos afetados: WRLD11
+- Fonte: InfoMoney
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnRJUXhSNGRkamhuYlk4YWUyRjF2XzE5WkFZQ2VwT0lLQ1l0REtIQWtseC1JNkdmNE9vSFpkdGZpbzVOaVhYU3pHNTZjY25EMFRaekF3dHZsS2dDdmJSUmxCQWJidXQ2dmlJTHZVdWc3VnZqRHN0NThFaklKTEdaNHQxSHhNalFRdGVQYkVfR0dha005NVJJendIVk1WYTcycVJKekhVQWpTNVZ6cl800gG0AUFVX3lxTFB4cGVvYnNfSUwtY3Y2RkpaTTNLZnJ2b1dhRkdUVjZkMkM2TXJ6bjlBanNRSkR2dDdZVFZ5bnYxcG9FV2xwZndpcE90M3d5MGhBWFNPRFhXSzFUNzR3cmdNZGxNTGhWT0IzRWZWaTNrUmdKWkRieTlyNnBxVkxHUjhXU3ZiYWllaWlQeE1uNE9SdnY0RFlJYzJzX1VwTDEyd1lOZnVxOGtzdHpKU3hsZWxtbmNVeQ?oc=5
 
-### 14. Concurso do Banco Central paga R$ 20 mil e exige domínio de criptomoedas, stablecoins, RWA e Drex - Livecoins
+### 14. S&P 500 e Dow registram "cruz da morte": o rali de fim de ano ainda é possível? - Investing.com Brasil - Finanças, Câmbio e Investimentos
 
 - Impacto: Médio
-- Ativos afetados: KNCR11, CDB 100% CDI
-- Fonte: Livecoins
-- Explicação: pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVBJQzVBVEViQjIxWWU1RHd5UUlPX3oyM2t1czdNWm5xRHlHY3BCWXMxLTAyTmJSNmdVNjVieXhud20wd1kyUTd3dDhaVTcwUnd1d19oTF9WcEljbEZveWp1Qm1hUmNEb1Z2YzRPaFhxckhZMDRNbDRxS3g1bWJKWkRSN185SnNTRGpuNFpTYjloZEIwMXhVV2M5cmlBZnhDbGdRdW9hdUNiWXh3TTFmNmJSM2dLeUhLTWZxMNIBwgFBVV95cUxONGVZejhWby1USU9LUjRNQTBXX0ZUWFU0VlZDdzdnZ1poemo0NENBRmhzWVJIMVk1eGpkT2ltdkdKUml3NXQ2c0FSN2tYak4tRmFicUliMVIxS3BmSURZdXNTVWc1R1pidHp5RU1TVmZqUk5PYS14MGpMOUl1ZVI1UllTaDkxN0dZSEg2WHFVQzVKQUFWQzlGRnZTbjlMTXJrTkEyQkNpN1pqeXQ1U1Fja0k4WXhPbWYwTV9qYTh1VnI0Zw?oc=5
+- Ativos afetados: WRLD11
+- Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNVDFGeHBNQ3NzbnBsTHFITTJFTHRfbzRKTE53cDU5XzNXdzlia2twY0VNbGxOejM2ZmhGR19YYXVKcFFxY0dMT0JTQ1FlRGF5amxsQndzMEJva2d4ZTZKOXowMjY5UGVvUUdBTTdWaXR1N01BbzdjLUlRVGUtS0NVYlhDU2RWX2NHVnk4NXhBV2xCY25GRnNCVFlRZXJjRjd5ZkNiMkhLdnBaRWdQMkdsXzAtY1VoNzdJSU9kenBTM096ZU1DaEpFcXpR?oc=5
 
-### 15. A nova de Elon Musk: lançar satélites de comunicação em volta da lua - InvestNews
+### 15. Futuros de Nova York operam perto da estabilidade antes da ata do Fed - ISTOÉ DINHEIRO
 
-- Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: InvestNews
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUhJc1pEZ0h5dU1SazFIaWkwVWZTQVp3WEJwRDUweVlZZGdqaVoxZUNMdHZiWlJjbDgtclNJeDRXVGdTdEdkUDNGWm14LV9YbHVOWTJ1WjB6WUctUFE4enE1ZjljbmFkazFsUmhXbmE5YVVEVEEzY3hJNWY5dTlsVEZhdG0taFRua1NFejdPZmtaT1VNUlRtaTcyNGx1eGVIdDhhb0JR0gGrAUFVX3lxTFBMRDNBMWhkS0NCeHVaZmgwMG9FX05XLUpWRmlxeWlaYUN2WjVOdXUwMkZ4Z1NQc2NudnNWTk9GWFkzbGpfWUhEWFFIanZTWkpPbFlzZnRHUlJNeFZKYTRIR0NzRVRfMWNKbWFjZ0hEbXd6WDFjZEp3UlN2NG9ucEpjT29BSEFtaWF6dFVqVGtmQkhjUmNaV3p4WWhhc2FQOF9ZSkNnZWdQVm8waw?oc=5
+- Impacto: Médio
+- Ativos afetados: WRLD11
+- Fonte: ISTOÉ DINHEIRO
+- Explicação: pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ja2E2T0tqLXlUVVhKX3Q4T1NvNEtBZFdWVGxyZFVrNmhLTVpQLU9fcFdBa3d0OUpPREZGdktETFdEa202dUtSczNZR2NDdTdfaGM3dGhLTE5IS1c2eFJld1lWc0paVklrTVd3Rll5WEV3ZG8?oc=5
 
 ## Conclusão para o próximo aporte
 
