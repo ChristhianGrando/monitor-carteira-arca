@@ -2,10 +2,10 @@
   {
     "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27 - Portal Terra da Luz",
     "resumo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27 Portal Terra da Luz",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEF6YnEzbFFEeGpzWlBCbEVLOWhuQS1zTENPYWtPeEs3LTMyNXZ5cWpiRkZWTG5pTVIwYjhPdGp4el9yUDdnXzdNaEdvcGQwWW56ZGM3MlFXNGk5NE5WcDk0cE9ZZ25fN1lvUDVXTkc4ZmZOSlFucnNGTUJrVnV4cFFmQWhtQl82aEJodjJydGk0eDl5bC16Q0dMdk5nVGN6V1VGeg?oc=5",
     "fonte": "Portal Terra da Luz",
     "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "788e1551220f617ff78a343ae1201275417581bca968086238a95aee77e1366a",
+    "chave": "d300860386d3743c2cc69dbbc6639f2d2224cb794c9c7e3dd186c7480c76110c",
     "ativos": [
       "IBOB11",
       "WRLD11",
@@ -19,28 +19,6 @@
       "Real Estate / FIIs"
     ],
     "score": 13,
-    "motivos": [
-      "cita ativos ou temas ligados à sua carteira",
-      "envolve macroeconomia/juros/dólar",
-      "afeta a classe mais abaixo da meta: Caixa / Reserva"
-    ],
-    "tipo": "Acompanhamento",
-    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
-  },
-  {
-    "titulo": "O que muda no cartão de crédito com a regra do Banco Central - Jornal do Brasil",
-    "resumo": "O que muda no cartão de crédito com a regra do Banco Central Jornal do Brasil",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVjVqaTFMeHE2UHRPLVZtRl9JU09iSXBPWXBnQVZNWVZTTHB0MENxRjRTQzJIejlnWXJ1MVAxZXoxdVlXaWN6d3FfVjkxQVc5OVdHQi1US0FZcXZMVWlsVC1VUGlURkFhVThUUlJRUlZzYlVYRlNTR253T19MWmhUNERRcG5hTVVFY2tMbVZldjlVWUpRaW1aSFJFMkZoWlgzRUJISkxMVExHZndPYlFz0gG0AUFVX3lxTE5FX011Z2JsNzAxd2dGTllabTM4UjJGQml3YVhsejM4N3A0YS01aU5PUERiZTNUVTh6Q0NLSUxWZW1zaGhXYzRXRWtPSWdIdlJ5dElYbFFOZVhUaW1rQ1ZDSzQyTHNVd0dDaDEzUlZST2NDa1YtcmJlVDdTWUNNRTAwRHd3T2JsZGkxQk1DRVU3MWNvVnFaVEhHSlZ0TldJTHdqSWlsdi12eDlHdXp2bUtEN1RSbg?oc=5",
-    "fonte": "Jornal do Brasil",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "399d70c21d7efb6575f2345572c88b4b49633d8db0c499a4650ee5a85f719347",
-    "ativos": [
-      "CDB 100% CDI"
-    ],
-    "classes": [
-      "Caixa / Reserva"
-    ],
-    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
