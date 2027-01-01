@@ -1,22 +1,20 @@
 [
   {
-    "titulo": "Reajuste pelo IPCA valerá para todos os servidores do RN - Agora RN",
-    "resumo": "Reajuste pelo IPCA valerá para todos os servidores do RN Agora RN",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FRVpTb0lvUVN4dmQyclFLQ1VTSmRVZzZUZFlPQzFSTEdxVGFtS3lyT3JGd18wT3lVSV9mUjJ0X1hXaFRCSEtiRmp4emEzVkR1bS15M1JGZDl6U3FoZUU4bGszN3dKUkU1b01lb2hEblFxZGM?oc=5",
-    "fonte": "Agora RN",
-    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
-    "chave": "fe9c49140e32ad9cbe4e09e379504f828ed908ed0bdfc04737bf693eee074fec",
+    "titulo": "Grupo de Trabalho de Tokenização da CVM terá colaboração do Banco Central - Governo Federal",
+    "resumo": "Grupo de Trabalho de Tokenização da CVM terá colaboração do Banco Central Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZHdNTjh0Q3A2QWJRTGZveERUOUxPbnNZWFd5VEd2dHZoTzYtc3M2VThTUUhoQXdEVTA2UXJycExva1QwamJMUGk2ZDF2UkRBU3FKdVJrTFR3emdUT084N2xzY01BQndyNGxxWjdHSmdmeUpqaEVrVXJqUU9xTkZVd1pOOW1nUUFudlNvejU2M3lubUFmOEI3OHNRbE9GZXA2X1loUFNSbTd5V3RLVk9waEdQZWttN2FoTjZLeF91dzlNbnc?oc=5",
+    "fonte": "Governo Federal",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "e1e56d63133dec0ddc13d173d5357ba940b41ddcd2a69d60695ce437b27c231d",
     "ativos": [
-      "IBOB11",
-      "KNCR11",
+      "WRLD11",
       "CDB 100% CDI"
     ],
     "classes": [
-      "Ações Brasil",
-      "Caixa / Reserva",
-      "Real Estate / FIIs"
+      "Ativos Internacionais",
+      "Caixa / Reserva"
     ],
-    "score": 12,
+    "score": 11,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
@@ -26,12 +24,12 @@
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   },
   {
-    "titulo": "Concurso do Banco Central prevê 100 vagas e salários de até R$ 20 mil - O GLOBO",
-    "resumo": "Concurso do Banco Central prevê 100 vagas e salários de até R$ 20 mil O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSXItYWN0UmFnVk9PX2Y2WDFMNHc5cnFQcUJ1cmVJR3M0WjlqSDhmdlBEemQ0VGxYWl9IdjdlVXAydXVncHNxOTFnM0k1N1NFZm5zUTdrWERnWm8tNEZoU084VGlBREluQmVHaWFhQklJU3l5MTAxTkNjM1E1SXQ1TE1OQi13LUVUR3V3TXNOQ25mWWVaUTlScVFObERfWWZKUEJDRkp0cVRDWXEzM1A4ZU5MTktZR2FjQUlEVjhVdzh1UXJoSG9FeTNGdkFKZTFHMDBfSXhrQTYzeFpS0gHrAUFVX3lxTE5KNjR3Q3lzVXBzOWUzdmpfSmhaSDdNTDlaS1Rja3RNc1pqNGtMOEYwVmZPTjdhNHRMRGZrcWVtZEpZNC1vcjctRHFNdk9iV0FxYUpXSFZremFWTWVEWnVNYndpMzhuWWJSOS05eTMwRFUwQ0FFNUc1ZmZydWQyT3Qxa05QeGk1YUdubVlYYnAxeEpUS2ZudklmaklTUndFN1dmRkNkWGlSOGhOZjJibnpUU254TUJVZlZJT3h0S2tVMTk2V19wMG9lSElmMDk1ZmlrVkc2cTZmS3N1YS0xaXhjWDk0Z3o3MmJfNWs?oc=5",
-    "fonte": "O GLOBO",
+    "titulo": "Regras do Banco Central do Brasil mudam a rotina de quem tem ativos virtuais em corretora a partir de 1 de janeiro - Livecoins",
+    "resumo": "Regras do Banco Central do Brasil mudam a rotina de quem tem ativos virtuais em corretora a partir de 1 de janeiro Livecoins",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVVhwSGF4ekxKWG9Hb3BmV1E3R1IzQ0F4NUtycXh2WDBxc0tRVUtEZmoxeXpqRzZXc19qT0F5enhzWkx3aUtaUHplLVY1X2VUS0VIMnZoNXZVeUF1RFlpVkxpaXQyWXlfVlVxQl9vZV9UenpLWlUzeExUbFJwWWFVUXZ3T25lSmoxM0VHXzE4M1BxY3plOFBRMzBGa3NZRk1oT1VfTEgyTEsycUtvX2k4X25aZy1wZV94TTBDTVJIQ0dQWi0wdlV1aWFQYWo4dTBUdmJMVUtYZ9IB3AFBVV95cUxOWVZFRExfNkQwV2NDUGRpbGdKQW1YOGNtdW1GdE9hNXdlbnZQM3pZa3NPUTdzOW9TdHRJRldtNXJ6Y2ppTWcwQlhuSDF4d0dXeUZoY3FXX1drTmtwZllOTW82RUhKOXU1VmY3alR3bGpnMTh1cFp5MGZvMWVUZ2NDN0dYdnlKU3RmQTBFc0tzNWVwNURaUld5VzFNcVVYNE0tQ0Y5NWFmM3VncEd3aEZtdDVzbFBKRWIwTVgzMGg2Ung4UHlFOC1mbWUwc3NxdUxBenptYnN3VjM3bW5p?oc=5",
+    "fonte": "Livecoins",
     "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "81d7a6d9232f841625d3b310019072eaba6708a529a69a3e8e82cd303799074c",
+    "chave": "8448cb6de83c491d5ea4227882779ed93093668f8370b6f3d41b69d794be421c",
     "ativos": [
       "CDB 100% CDI"
     ],
