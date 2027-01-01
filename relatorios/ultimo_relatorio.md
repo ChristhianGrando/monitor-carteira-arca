@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 31/12/2026 19:06
+# Relatório da Carteira ARCA — 01/01/2027 01:43
 
 ## Carteira monitorada
 
@@ -12,132 +12,116 @@
 
 ## Resumo
 
-Notícias coletadas agora: 40.
+Notícias coletadas agora: 50.
 Notícias novas, ainda não enviadas antes: 24.
 
-Foram selecionadas 15 notícias relevantes para este envio: 3 de alto impacto, 9 de médio impacto e 3 de baixo impacto.
+Foram selecionadas 13 notícias relevantes para este envio: 1 de alto impacto, 4 de médio impacto e 8 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73 - Poder360
+### 1. Grupo de Trabalho de Tokenização da CVM terá colaboração do Banco Central - Governo Federal
 
 - Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: Poder360
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0NwTXBRY0ppZ1d4QjMwR3JlX2RnUF9Jd0tUMnBScm5HZXF6Z2ZXM0hzZ1dSVXZDV3I2U2prSmdiUlVnczIzMnd4eHhLWnBTQUVpQnZyTGJtOWU1azNTN3NiWDQyV1lFNmdaRTJCYk9id2ZIVHlxTS1PMGFUMzFVNEVBSVpZWHBnNlFGRkxLZTF1UHJ3b01VeEhMUXZBNTNsRUpmTUtR?oc=5
+- Ativos afetados: WRLD11, CDB 100% CDI
+- Fonte: Governo Federal
+- Explicação: pode afetar exposição global e dólar; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZHdNTjh0Q3A2QWJRTGZveERUOUxPbnNZWFd5VEd2dHZoTzYtc3M2VThTUUhoQXdEVTA2UXJycExva1QwamJMUGk2ZDF2UkRBU3FKdVJrTFR3emdUT084N2xzY01BQndyNGxxWjdHSmdmeUpqaEVrVXJqUU9xTkZVd1pOOW1nUUFudlNvejU2M3lubUFmOEI3OHNRbE9GZXA2X1loUFNSbTd5V3RLVk9waEdQZWttN2FoTjZLeF91dzlNbnc?oc=5
 
-### 2. Ibovespa B3 sobe 0,74%, com altas de Petrobras e Banco do Brasil; dólar cai a R$ 5,67 - Bora Investir
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11
-- Fonte: Bora Investir
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxOR0xBTjM2S2IwOTZ1YTRMNWp2REs1OExpRGNOajdGZnY1dkFSeTd0cU9YenJnbEt6NWtzMzhTTGRXTDZHZ3pBUVI3SmdiM3hUYkl2eW5qdVVZSFZtX2t6YUZ3WE9zd09uWDNpTVd6LVgxN0VQc2FmVlpYZkt6c2MyTTBEN2dYMnptS0ppVEV1ckRoU1Fad0N1ZkRRRHJIUTAwNzVSSFp3VFBSVjRUNmdweGtNNmZ3eDdJUUJDZ19ZRmZPRUxYa2RR?oc=5
-
-### 3. Ouro e bitcoin afundam, mas Tesouro Selic lidera em 2026 - TV Sim Brasil
-
-- Impacto: Alto
-- Ativos afetados: IBOB11, KNCR11, CDB 100% CDI
-- Fonte: TV Sim Brasil
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWxyRm84U091ZHFvYlhZR0sxcXlBNllPX1g3NVo2ZmpMSTJWek8zeGRjbDVnYVhnZVBzS2NRTXctT2djNTVmZzhuelEyRDAzNEtjVXh0c3BaUV90RjdSdVl1Y3VHeERyVzI3WGF4UGZtS09wQzNaQm5KUThLVVRheUEydzRra2Z1UWtlWGVYMlBIaG1vZEEwZFVrOWMxR0xnc2JLdDFPOUVNTlVBeHZISUxNa1d5UQ?oc=5
-
-### 4. Bolsas dos EUA recuam no último pregão de 2026, mas S&P 500 acumula alta de 6,6% - Exame
+### 2. Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano - Exame
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
 - Fonte: Exame
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE92ZndJRmdDR1hiWTEySk1ZekZYR29aVWdRYnY1czlOcDFVTHVDdmVvZE9na1drLTFQU2VxMDNtXzlpWUZsb2ltdzJQRFp3R1J4aGpobHNIUlg2Z2hmazFXNG1oRG5DdnlibTJEZnJ3?oc=5
+- Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXJvY014ZlhIUFlzVjJmV25tQ254LW5CVnNjSjBSb21WQU1JTklRUFhnNjJZOHIwenA1cDN2RjcyQXBtUzZqWHFNX1d3OGlrMi1ObXgwNDIyUTB0RThVQ0lFUks3TzJWMnoxSWdNME8yZ2M0Z2tWMzBMQmw2UkxrbFFhQXpwT2RnRFNKUG9IZHlMRElHN3dGNzB3bklMRHZDSnBlSGV2aGVNcTdVNEE?oc=5
 
-### 5. Dow Jones, S&P 500 e Nasdaq caem na abertura do último pregão de 2026 - ADVFN
+### 3. BTIG prevê queda do S&P 500 até 6.600 pontos antes de recuperação - ADVFN
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
 - Fonte: ADVFN
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxNa29QRWZZX3dWNWpNNXZWeGdtUzBuYjJRWWVRNWtCeno3LWtob3l3a05rQ2xCeXR4SzNIdTY4Vk1IdEpMOWhXT3E4M3FHSDBnRXNZSEdPeER1dXRUekw3ZUNHMC04Vm40MWVkVWZvQnM5bWJneE54d1NQVTdNOFhkMVJla1lxYXE1Y05EeG9PYlRDbVRU?oc=5
+- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPTW9rT3pIR2RGNFpvZWowUlRlTy1xSG1ub1J3WDkyWWhTUTVaOE4zVDBPbHRiOW1XVFlWY01WLVJVem05TnNtMzBMWTlsWWhLUjV4dXR3Qm1zNlRNX1dyMXUxWGdua0FSWWhDaENCenR0Wk5hZ2xoMHJScWlqem55a3NOMEVmbmFGRWNQTlJn?oc=5
 
-### 6. O S&P 500 deve registrar mais um ganho anual em 2026, apesar da volatilidade relacionada à IA - TradingView
+### 4. Dividendos do KNRI11 são os maiores em seis meses; confira - Suno - Investimentos Inteligentes
 
 - Impacto: Médio
-- Ativos afetados: WRLD11
+- Ativos afetados: KNRI11
+- Fonte: Suno - Investimentos Inteligentes
+- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
+- Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9oTzk4UlRjY2Y2Z1JUNjg0amppbHNWcmhEdWYwdnhvNmxybEZrdUhTb0tkZUs0MEtkaFBoRVlNU3RBb0Uya3pxQkRnNE9wTHNTTkNlUE9HeC16Y21hUnJhUW5Ldkp5RmJJcUtaRlRuUWxsWjdTWUZ5ZkV6dnhzVkHSAYQBQVVfeXFMTllCTUxsMHBVM1RBNzhZUVJ1LWJjdzF2eF9FUFlSSnA4V0FEYUpySEdETHExaTN6NGJpekJXTTc4cDBHNXNNdXQ3MU1NbURiRVRkck51ZW56bnF1R3pHR0dub2l1eHpCM1YxWGNOUnZiS0dzVmF4ZzVJbk03RGR2QTFLQk5Q?oc=5
+
+### 5. Bancos holandeses enfrentam forte aumento de incidentes cibernéticos, diz banco central - TradingView
+
+- Impacto: Médio
+- Ativos afetados: IBOB11, CDB 100% CDI
 - Fonte: TradingView
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE5kb3laR2pxbDFGbEtFMmJGNnZyR2E0cnpxaUNwOExhaUtIc2UtV1NTZnVrSGtrTFBhRDlZRWYyeFp1R3MzNGVUS2NmaTBnWVBlZWpYT1BWanFEbmpXOWNUdmlZeUN2ZWt4TTg5VlNaaWxTUlAyMXAw?oc=5
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZVFh1dHFuOVY5SFhfVlBobmRYNGNNd05meHZoQW5CcWtIaWlEUFVMclE3M0pfYXRDRU94SW4zVnB0VkhPZzBpcmxYaWc0X0hhb1dBc0w2THJZZHFtYWVMbXhualJ0T0h0aWhOc24xcUVQek1FN3hJ?oc=5
 
-### 7. S&P 500 cai 1,4% e Brent sobe 6,17% no último pregão de 2026 - ativovirtual.com.br
-
-- Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: ativovirtual.com.br
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVlTa3VsZFhxOFdTNmt4TnBDVDkxRlVMcTg2WklJVDNxNW03V0NIOWNadkFFM3JJSEdoMjJjT0JUZ0t4ZE4zRUdtR2pSUkJUbTdjVnhSc195RzI5eTljb1hGOFp6R2FkN3dzYzR5ZTMwRTB0eEZOaE1JYV95eExqM1FMbkxuQlctZGFJdnpDQm96YU9ORHlkbzRxS200eU81Y0NOdQ?oc=5
-
-### 8. Big techs vão investir mais que todo o S&P 500 junto em 2027 - BlockTrends
-
-- Impacto: Médio
-- Ativos afetados: WRLD11
-- Fonte: BlockTrends
-- Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxNXzduWmRjRXV1UkkzazlrOXFmTWxyOFZjSTJ4TUFva3RZcVlwMk16dXV4Q1lKdEVONmlHYVgwTUFlWlhRSnRvX0ZuVVlBVTFtSmF3LXJISkxsVzVBSnZQdTVsZVFUOWNFQ1VxX1BnNThGWHBmUGg2VXloREJqUmQ4ZVg2ZVo2RVV6RG44aXZ5eTFZQTk4cVlR?oc=5
-
-### 9. KNCR11 aumenta dividendos em 15%; veja quanto o fundo vai pagar em janeiro - Fiis
-
-- Impacto: Médio
-- Ativos afetados: KNCR11
-- Fonte: Fiis
-- Explicação: pode afetar FII de papel, CDI, CRIs ou inadimplência
-- Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxOc1lJcDUtRGl0XzdIZDZnNnEzSWNkNDd4U2lFM0dsRlBpTHRTbkctT2Fwc2oyZGtOdHpnbzlDdk9TdmtYZGVsOGJrdjZWQlVDRnllRkgzY1M5Y21BaEtPbjhfaFNFNGc5VG1yR19wbms0SkFHSEhzbDZ4TnNKaTFPaVFFdGk?oc=5
-
-### 10. Dividendos do KNCR11 sobem 15% em um mês; confira quanto - Suno - Investimentos Inteligentes
-
-- Impacto: Médio
-- Ativos afetados: KNCR11
-- Fonte: Suno - Investimentos Inteligentes
-- Explicação: pode afetar FII de papel, CDI, CRIs ou inadimplência
-- Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUJ3ZnBIb1ktSnl6anlSNmxkbTdxRU5HQVdyWmZadEc5cG5IWEdNSUJrM1NVT2g2MENqem94QkgtTDF3LUxMMTh6cF9YYlJ0dzFsTnJmUXl6SC1EQTk2MGlUZXNVbHhfVmo1WlJDRm8yRVdicHdsZ3JkemRhWDN4TdIBhgFBVV95cUxONTBsWUNyR3hMTTQ4R2JuZTJUelFwd05mbVZIQU1UcnFnbFFkbEdVQnNWbS0zNXNzdUtIWk5QaVZydFNOTUdKTGtHbzh0d0lEdko2TURhTmtsRmRUX0lPTmpzTVVERDBBT2w5dFhDTGx6Y1pmX2wtcHg2VFZQVm8yZWVBVkN3QQ?oc=5
-
-### 11. HGLG11 confirma novos dividendos; veja quanto o fundo vai pagar - Fiis
-
-- Impacto: Médio
-- Ativos afetados: HGLG11
-- Fonte: Fiis
-- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
-- Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFNNcjlaSHlKYjFxRFo5TE9BdDRuR3RNcGttRV9zRG1kZnhiWEpqV3ltX1BYcjJIb3FreF8wanJvRHFGWEdfSVY2TFB4STExR1A4NUo0YmVzQ2VRdnpEN3o3TnRiZGtuMloxN0pacGlGczNjejkteU52M3dJY2xiODl3UXA?oc=5
-
-### 12. Dividendos do HGLG11 para janeiro foram anunciados; veja - Suno - Investimentos Inteligentes
-
-- Impacto: Médio
-- Ativos afetados: HGLG11
-- Fonte: Suno - Investimentos Inteligentes
-- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
-- Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBzTkJxaUV2T1h3YU9YTmZzdmRrWkY4VndvVGdwNkVyVmNCaXFsVkZDSlRraW1TdDUxWHIyOHZla1duOHRJWGs0aExFSlE0VHBlZ0VjUXNwYXFQVldNX0ZUWGt0cXlxNTgtdXJ0SzR6NFBERWNwVERqTGxpZFbSAYIBQVVfeXFMUFpNT3dpN2oyN1FjekY4dlRoSWVuNVdKc245NFFwR0JuS1pLZWFxTXFSOU02bVpVcHBjcFVIS1p3ZnZRUDE1QWRRUVdjemlVVlNWb3I1UVZHM2FOeHVFLVNLVm5EcE5DYWl3Q2xLbzlsYkVHQTlkU1VlcDYzTnBRNHZaUQ?oc=5
-
-### 13. Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso - G1
+### 6. SpaceX e Anthropic: Treinamento Controverso do Grok Revelado - Jornal Brasília Capital
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
+- Fonte: Jornal Brasília Capital
+- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
+- Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNTWRCcEg1MUFwQUV6WTVwa1JDX3liV25EbkVmVHVYVl81SkRSOE4weFZsWnpNbkNQSkNoNVFRQ3ZZenRqa0FGSW11UWVSVDZhWHlZOU95enhsSzR5eXp5czRabzN5c0VaM3pYSlZLa0oxaTVDRHVMdGF2OVlTakJaQ0hMXzE5U0pldFMwekZCSQ?oc=5
+
+### 7. KNRI11 paga maior dividendo em seis meses; veja o valor - Fiis
+
+- Impacto: Baixo
+- Ativos afetados: KNRI11
+- Fonte: Fiis
+- Explicação: pode afetar FIIs de tijolo, vacância ou aluguéis
+- Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTU0M3kwYlJocWpLWlMwN3hCWU9qeHRKcHNHenNuRlZnUENhdExTZnQzMjE1YzJ6dEtDWEUwcXZkUjhWWThRWDhCekk0UHM1RWtoWVRkRE02T2FRS2k0X0FIMDZiTWUzaXNVNXRZLVlyczdLTG1qQVlEcmxpV3ZiNzVlNWU?oc=5
+
+### 8. Câmara aprova criar fundos imobiliários para ativos; isenção para adoção de espaços e disciplina SIM - Câmara Municipal de Anápolis
+
+- Impacto: Baixo
+- Ativos afetados: KNCR11
+- Fonte: Câmara Municipal de Anápolis
+- Explicação: pode afetar FII de papel, CDI, CRIs ou inadimplência
+- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxNbGg0VG9YdDdNWGNNa29sSmlGMjNzNk1SM3JkMmxTSU1sUi1SRllsSWp5cGVIcEpFTzFjODUxeWk0YU9fX3JGUDNSRlFEQzloRWF3VGM1VDhrTi1lUmsyTi1MRzdPUnQxUElLdy1LWHY0QVhkSzRNN0I4RVlEd2pMM1phcGhXVUo5bHJGSnkxMlRtVW9yZUJDZTNsVDVwQlNiUzV6d0Y5V2lBaU8wdUdyS250Z3pNS1gyazFDUGpadW5qMjNTMlE?oc=5
+
+### 9. Banco Central abre concurso com 150 vagas e adota medida para ampliar participação feminina - Banco Central do Brasil
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
+- Fonte: Banco Central do Brasil
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tLV9LdV95QURzVnFWWjI2Y1BzWGtVUXYydWR1dENpRFJBZWtnWmJSRFd4NTVTcEl5ZVdBVTZvX1FQYlltTXo0cVlVRHFlTmRZWUFMUTgyclVnVzQzX1lVUw?oc=5
+
+### 10. Banco Central amplia proteção ao consumidor em empréstimos pelo Pix - Agência Brasil
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
+- Fonte: Agência Brasil
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWVUTGU4SlNyNTJuUURCSFVUMDVvem9XbU9Vd1pZS1IzUjBKZk5LTEd1VThRSm5xaXREUDZQTzctXzFIYXRUa3FycE5MRmR0aFJYRzlkSHBfUmpxNUhhMHFBeVYtV3d2UHdnTUlTUll2NUVVekRoNmw2d1lWdms1Sk11ZFFwSUQ5eWdkdlN0RkpQcm40WnNaNWV3aDZOYUpOYmplWmpZUnJ6cEVrRjAxY3VveUh3eURCXzlULVR4QXBNalE?oc=5
+
+### 11. BC estabelece novas regras para ampliar a transparência e a proteção dos usuários do Pix - Banco Central do Brasil
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
+- Fonte: Banco Central do Brasil
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvVkE2bjVGX0RoR1FYUUhCLXRTOXpyMHAxSDRQMnlLVlVYUE9EdHdvZFJERlkyWXhQSVVseFVmeWRTZFJoV01XTmU5WkJNbzNrQjFvVm5ZdkNYWjRZ?oc=5
+
+### 12. Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar - G1
+
+- Impacto: Baixo
+- Ativos afetados: CDB 100% CDI
 - Fonte: G1
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMnhCdENtbk84MURncnVZMjRMWDJvdFYzaHp1ZU5UVm1DSzktcGp5aUlBLWZTbnBBT1R4WDNXVGV0XzZfLU5RTFNuMmktSmMxaFRucXFPLTUtVHJOaFJCSThNX2xEMjg2N2NrajlPeXdsZEtTNmdwME1UdEYxRGlHOXpha09seDZOcmNSRFUzUno1T3lFb1BEcm1GNEhjajk2eWNwSWhyNllkUktwYnl4NXROWEgzQnZVdVhpaHFZTi0xZWZTUmFXdmlEYUhPUnhVZ1hhMjExeDIxMHJjaVpxV2M5RjNJdmdCUnRwa2FwVklJVDZQR0hVOVFR0gGIAkFVX3lxTFBJQ2VFcjU1OWdyQzFSZEJUN1FyS2M5T3BkOGVLYjVqUDliczY2Sy1zZ1pyZWdkdE54SzZXSDJsWmdyQUFGeUgtYVBESlJjcDNmSzlZNHMzLUZqUUFNZmZPR3h0UV92dFRtVFBYUnN6Tm9oRXhORnByRnZWUTIwbWZIZ2FtSl9IX2I4bzlZdU9LZFNpSmw3cm16bU5FdHd4SmU2VFhOeGFrYkJIb0dmcURSUmhMaUJiRW50ZWdWQkFvWXdzd0x0YjJBb0tiZTVpcHV0azZ2OG1HTnFJYWxuX0d6RXJEa0F0eXQzVWNZNEtLdHpPSWhyQ3Myc3p5c1NEbm51cUlCc2o0Rw?oc=5
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1ZPbDJubEI2a3c3S1lqQlZCdHoxTy1xVVV0Z0lZdy00LW9JdE42cmIyTFAxSWhnRnVBUUZzTDVGbHVmcklwWGNGcl84bC15NUdMdEVnZU5IT2oyWTdaWUdtZW5fMksxZnBLX0FBVmFuVzlMREZRMF91Y2o0MlU3cmJjQmxfanl2R3AyM0ZQdm05dk03d0FfLUstLXVyNTBsbENiaHRYUUlYLWdXZTBsWG1MSdIBwgFBVV95cUxNdGtGVXEzMkIzbzdpb2I5dlJrdTZsNGxPcUUzR0V3cG11SlUxdUY4MncxaVRQQ1ZUU01WXzh3R1BKRnUwUEJLdDkxeV9TOExvaE5KVDF6MVhTRHFsR1lXc1liWnhKd3BCTTc1a21yaERvdDFyQVJKSlE0RlBPVFBvTWQtYWlWeEtCUTlfNXdMNEs0ZFQ2X1k5STF5SWVpSktadWQ1Z25rbEZDVGdvMXhPVHNWTmFBbnNHREt3b3BoMUQ1dw?oc=5
 
-### 14. Musk não cumpre promessa de lançar versão de ‘A Odisseia’ feita na IA Grok - Estadão
-
-- Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: Estadão
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxOdUN1Q2ViWVhwNmVrYmJmN3NobGQ5T2RTcWpjdkFDLUhBTF82SjNLd0NianZGSlJoem1sTHRTOWhLam8yZU5hOU12YmJjMWZWOGU2SkY0cl9URkl6YTBtWkEyMHpsNHhSbVhjTTRENW10LTQyWm00ak04WGxxUVliXy1YZEtRUlEtd0c5WU1KYXBwOHZuaFpNOXdWTi1kLWhSWHljY29LZVN3YXJScEJNZG9WQnBCN2dBeXJPM1Mxc1JkcGhhbTh2VU9oX3JpQdIB0wFBVV95cUxPbW1ocnFINDdBbmdYSGI5eldvWEVnOFhuYlRyYkVBazgyNnQyQ2JHQ045XzBPVTJ1LTRuajRaTVlnTk9sUkJsblR2OEdYakE4VENCQUt6WXQ4amc2bl8tbEUzRlZuM3hLM0d1REViVjktYUQ2Q0ZhSE1GTzhXSk9lb1RNcGtrcS1qbTItLWk4T3NCQldGTUxmWVVxbEpLdnFJUTk3aFdtSGpQNkZqTXcyeTNyUWdwMUVMUVdxLUlzX0h2VnIxQnI2bk5aT3hWS2NTbG5N?oc=5
-
-### 15. SpaceX usou IA da Anthropic às escondidas para treinar o Grok - TV Sim Brasil
+### 13. Concurso do Banco Central oferta 150 vagas e salário de até R$ 20 mil; SC terá locais de prova - G1
 
 - Impacto: Baixo
-- Ativos afetados: SPCX34
-- Fonte: TV Sim Brasil
-- Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDBPRnpZaVFmUVJERmpZQkhJOWY3Smh5SW8xVlJGMG9XVFVkRXZBSUVHck5YWktSc1lPT2RnVjM3NlhXeW14WkFWQ2JjNVRyNFF6TnJobTV4emVzSVB2OFNLQmlLMm5QNDRZenlCanFnWC1wXzUtRk9URTAtbmliSXNidzlCbTRSTlM3OUNZd3dKVUNKNTNlV2tlNWRHNnJSQUpFUUpSTDg5QXNuRkQ0S1d3?oc=5
+- Ativos afetados: CDB 100% CDI
+- Fonte: G1
+- Explicação: pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOempsNElXdHU0cWY2V0E1cllwUnFsa0daOHE0dVhwdTFZWEZoc1FsdjJ6LUxMVDZKNmlfcGhtMDhfeWZxejgxXzdndjc5NlQ1V1d3UTVNcnJnZWJhaU5TcC1oUFo5dzdTRXhZNDAzdEVMUjVmOVY1SWFwVDZEZnBaRk11QVQ3dXo4V1NnVW5iTmNSUkhxbDNheC16eDN2SWxMYWlhYk1HNjlSOWtETHN2OWc3ZGJkQzJ1Q3Rzbw?oc=5
 
 ## Conclusão para o próximo aporte
 
