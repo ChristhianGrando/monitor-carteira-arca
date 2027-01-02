@@ -1,4 +1,4 @@
-# Relatório da Carteira ARCA — 01/01/2027 19:06
+# Relatório da Carteira ARCA — 02/01/2027 01:43
 
 ## Carteira monitorada
 
@@ -15,65 +15,65 @@
 Notícias coletadas agora: 50.
 Notícias novas, ainda não enviadas antes: 19.
 
-Foram selecionadas 7 notícias relevantes para este envio: 1 de alto impacto, 2 de médio impacto e 4 de baixo impacto.
+Foram selecionadas 7 notícias relevantes para este envio: 1 de alto impacto, 4 de médio impacto e 2 de baixo impacto.
 
 ## Notícias relevantes
 
-### 1. Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27 - Portal Terra da Luz
+### 1. Investir no exterior em 2027: S&P 500 ou renda fixa em dólar? - Investidor10
 
 - Impacto: Alto
-- Ativos afetados: IBOB11, WRLD11, KNCR11, CDB 100% CDI
-- Fonte: Portal Terra da Luz
-- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar; pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5
+- Ativos afetados: IBOB11, WRLD11
+- Fonte: Investidor10
+- Explicação: pode mexer com bolsa brasileira/IBOV; pode afetar exposição global e dólar
+- Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXJpVmVnR2VZUDZSYnNZczNJSTNpSFdXcDE5RWZVX0FydWtqWVZ3dFczVXoxYzhYWllkRHR4Y1BlTmR5WHo4S3lRMWFjd1E2QXQxYzd4V2JRcWlhWWE0aHl5Tnk1ZVJRT2hScnZ0RHJTUlUxeFZQeGZwV1ZzdndzQkYzZnRYRFZrLVFhYWlyUVM2anFoa2tNUGlzVWRGcUZGQWNJNHNmVdIBrAFBVV95cUxNdHAyRDZBQTZXMS1XZXVJQzVONUtad1k2dDBxSGdZX1k1ZkNxZmRyRmNaZDBtcXUycTdQenk3Sy04T08yR1B4YzVTY2dOa3RCUC04aWhpVEVhakQ0UU1tZDZ1MHU4RzhsZl9iLWR3MGJrcktUR0N2OU5RbUdsakV2a2l3bWRXem5aYUE4MlBIdXF4aDhDbUpWTUJHYWt4WVA4VGdaaE9MUHpPWmIy?oc=5
 
-### 2. ETFs de Ibovespa: conheça as opções para investir - XP Investimentos
+### 2. Como o Ibovespa costuma se comportar em janeiro? Confira o histórico - BPMoney
 
 - Impacto: Médio
 - Ativos afetados: IBOB11
-- Fonte: XP Investimentos
+- Fonte: BPMoney
 - Explicação: pode mexer com bolsa brasileira/IBOV
-- Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHdRTjFHM21DZzdRaGhNeENLX1k4c2RCTlp3ZG9UWlNBWk1SQ3llMUxLZ0VLRjl3UkFoQTFSako1aWNRZUU3aW1BT2hFanVOS2drOWJqU3F2dkpQNmtqNi1NQUlsZGl1NnhwTzBLcEdOWlEtVmpqQlFVS3NfZUk5NUdCN2V2ZkJyMnRjS2ZhMkZFQQ?oc=5
+- Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1RMdVRrTUx2TzN5VmN2UWU4clM0YkRtSGJ3dmVMVGpaMFJiZFZPci1RUjlBcVB2YzF4OEVlLWd3VXplMHhLZDhLTUdnY3d4cmpmdldWNUdTX0NEVVoxQmlySHBZblVlUHhPcW9XNXNEYnhCMGxmQ1JVY0NmNVpGcGhGZFRxM3JhZGsyaTIybjNLMGtER1BQZ1cybHB2UEJzTkE?oc=5
 
-### 3. Moderna é a maior alta do S&P 500 em 2026; Fair Isaac lidera as perdas - Investing.com Brasil - Finanças, Câmbio e Investimentos
+### 3. Gastos em inteligência artificial farão cinco big techs superarem S&P 500 - cadernomercado.com.br
 
 - Impacto: Médio
 - Ativos afetados: WRLD11
-- Fonte: Investing.com Brasil - Finanças, Câmbio e Investimentos
+- Fonte: cadernomercado.com.br
 - Explicação: pode afetar exposição global e dólar
-- Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxONFpWLVlQb0hzMzdkaDZOX0szLWprLTgyRkowVHNDeEd4VnJ6UHNveWZFM01DZ0RUd2hqSHJJSlZYOEZMSFRWN1pHR05xWFlhcl95bUZ2a1BGTmVKc1ZpUW1TZXozYjI1cVhzZlhTUGd6NFl6Zzg2RUdFTmZzRFltaFlpOUNYQkJWTjZranJ2MUtaYW14NWVieFN6WTl5a3dWSEljVkk3aEFrY3NvNnNQN19Ndm1PeGV1?oc=5
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFZ4VHl6VFBPTktKN2s3emJEeGtybmdNWEVNXzVCcTl2OFh3NUQ0REFnTXpZREtVOFZtN25wZkliM1htRHNzSlR4T3VrWFBoZm03SUljXy0xNVBLbFAwMUpsOS1pS21uUVhJTVdRdHJ5ZUhvZjdiZjIwb2lVblFyS3ZFS05JbDNERkxyZmpwMjh2ZWZaRUtjZHVPSG9wVk5sNklMNDdocWhLN0libXdsdmtPcnNqaDRpaVdDS0ZMUEZkOVU?oc=5
 
-### 4. Elon Musk Começa 2027 Como o Homem Mais Rico do Mundo, Pelo Segundo Ano Consecutivo - Forbes Brasil
+### 4. Banco Central cria novas regras para identificar consumidores superendividados - G1
+
+- Impacto: Médio
+- Ativos afetados: KNCR11, CDB 100% CDI
+- Fonte: G1
+- Explicação: pode afetar FII de papel, CDI, CRIs ou inadimplência; pode afetar a rentabilidade do caixa/CDI
+- Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxON3BMaWhsWVExSDlTcXdJdENfZ1ppVzZYLTROVElkSGRkMV9GMmQ1dVBLMlJLNUxjWXNIdmJVV244WXk4UmFMYjdSU2lqQTdIWnBQRG1WcXd3TzJ3bloxZFBxekY1c2JRUEo0MmNNZ3c0blhmS3A2blp4SGhpckRseUlGU2xCSG9WZmtnU000T1NDVHlEaVlEU3JuOGRRY3hscFhpU3B6ajRMRDFBNmJ4dXdtR2FHZzMtWG9oaE1xYWxOdGh3eVd4TmxqYnVjeXdBdUJPR1FTWnVudXFPSUhOeXZCY1lmQ2ZfbjU00gH6AUFVX3lxTE01Y05aS1E0RXBCbTVSd1VMSXNVT29ZUEdHbTZQX3lxaTdOOXVzWlBHcUo0OVBUWUpUZVpaMlNpTTd5eVk0X29kRmNjX3JmRjhNTGcyckJvTnE4d0ZxU3diQXF6Ri1XS0VCaFJ5YmEtZVlscllHUTV1OFlZTjREX0hnT0pTeTVtbEI5bmZ1dlBSTHVzSTIxdENMeTNmOXE3RXhJZ01ZZlp6em5jRTNQTEdLUnN1TmVSb0JyUzc0M2lwQkxFTEJCWHlmbzlmdVhfdHZBZzdZS29JOU1Cbi1nVUdPVEJCQWdwcDZqSGZhcGpNbFB1WjFGdkpybHc?oc=5
+
+### 5. Bancos passam a analisar dívidas antes de conceder crédito rotativo - Agência Brasil
+
+- Impacto: Médio
+- Ativos afetados: IBOB11
+- Fonte: Agência Brasil
+- Explicação: pode mexer com bolsa brasileira/IBOV
+- Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVgtRmR4NzNJcTM3eDlyOHZ3NG9rUkRZS2FKbUJWbWRHMWdabzhFb3A2SVlvWXBYenNhUUNzWUZLUGR0RE5aZHNTZm1ja0xBbUpMOThCSmVaQVBmVlR2VDNmSlVSeTN5MDRXdlM3NkhRY1UyYUc3aVBSMHA3NlRuN1MwbDVUSXlzSTkzMnlDNzBneUpuZTRpcENXbzNVTnEtVlZzTzVSN2prVWZ6b2gzMU1xbDNEWVVwMFdqcjZSOHRJZlNQdVhQYWtvVmNjMkxfRC1oNXk4d0FlQTQ?oc=5
+
+### 6. Com fortuna de R$ 5,45 trilhões, Elon Musk inicia 2027 como o homem mais rico do mundo - Portal IN - Pompeu Vasconcelos
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
-- Fonte: Forbes Brasil
+- Fonte: Portal IN - Pompeu Vasconcelos
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1JR3YtVmg5V2k0bG1xTG4tMTVZMkNmYkZRd0VTSjJFd0tvampiVzVUcWFicWo4ZUwwNzFGNWpUa2twbUtfYV9WUzUwa19DcHFxbEpBZUpQeXE2WXNRcDZ3cjZvcGNmcnFqZXhXNEYxMmxqLXRaNDBGRjFHR1VjU2NJVGJYRkJ4RjUwR1hxckNZSFJQSlBsNWVvdjVOZmp0VkZYdWN1cjdkZkEzUUpMOUhoVjgwU1Q1dFg3VllvcXVxdzdY?oc=5
+- Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQZUcwdVA3ZlpNRE05YUpyYXhBX2VaM3NmTW9SYUNLNGN0ZkZuRUplZDFJWDZmNGpKVjU2VFlUNHdCMXBBSEJ0cGY0emtJYzkzeUNoa05qaEFyZUhUbjFvQUVLSGtVVXZ4TmJ0U2VLcUR5M1FDaG1WdWxVUDR6OGVmRGdyWkVkRExrZ2VLejhMLWkxbTNiU2sxVTZ4eGJnWG5lN3BNZU44Y2gwTTlVMHl0Y3ViZERzTjJrd0kxaXpB?oc=5
 
-### 5. Elon Musk aponta duas coisas "pretensiosas" em empresas de IA - Notícias ao Minuto Brasil
+### 7. Elon Musk repercute ação da Prefeitura de Rondonópolis de conectar escolas rurais com Starlink - Prefeitura de Rondonópolis
 
 - Impacto: Baixo
 - Ativos afetados: SPCX34
-- Fonte: Notícias ao Minuto Brasil
+- Fonte: Prefeitura de Rondonópolis
 - Explicação: pode afetar SpaceX/BDR e tecnologia internacional
-- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3IxOGFYVkljZFhxQUVVZlJDMWJfS1ZNNUVETXhvXzk4RXB2MHdIYnFtMHZKWnFjZXo4c2NLSllzLVJvNGo0VXZidl81Z0dQNVRYbmJrMlhxMHR0aTNUV2ZNb19VbXNHOG1VSW5qVHdTTXVQUktldnl0dFZvazZIUVlCR2pmakc2R1lBN2ROVnloS0lpczh1a0w4ajY1cWJWTWJPUXRCX3ctN2V2?oc=5
-
-### 6. O que muda no cartão de crédito com a regra do Banco Central - Jornal do Brasil
-
-- Impacto: Baixo
-- Ativos afetados: CDB 100% CDI
-- Fonte: Jornal do Brasil
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNVjVqaTFMeHE2UHRPLVZtRl9JU09iSXBPWXBnQVZNWVZTTHB0MENxRjRTQzJIejlnWXJ1MVAxZXoxdVlXaWN6d3FfVjkxQVc5OVdHQi1US0FZcXZMVWlsVC1VUGlURkFhVThUUlJRUlZzYlVYRlNTR253T19MWmhUNERRcG5hTVVFY2tMbVZldjlVWUpRaW1aSFJFMkZoWlgzRUJISkxMVExHZndPYlFz0gG0AUFVX3lxTE5FX011Z2JsNzAxd2dGTllabTM4UjJGQml3YVhsejM4N3A0YS01aU5PUERiZTNUVTh6Q0NLSUxWZW1zaGhXYzRXRWtPSWdIdlJ5dElYbFFOZVhUaW1rQ1ZDSzQyTHNVd0dDaDEzUlZST2NDa1YtcmJlVDdTWUNNRTAwRHd3T2JsZGkxQk1DRVU3MWNvVnFaVEhHSlZ0TldJTHdqSWlsdi12eDlHdXp2bUtEN1RSbg?oc=5
-
-### 7. Concurso do Banco Central prevê 100 vagas e salários de até R$ 20 mil - O GLOBO
-
-- Impacto: Baixo
-- Ativos afetados: CDB 100% CDI
-- Fonte: O GLOBO
-- Explicação: pode afetar a rentabilidade do caixa/CDI
-- Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSXItYWN0UmFnVk9PX2Y2WDFMNHc5cnFQcUJ1cmVJR3M0WjlqSDhmdlBEemQ0VGxYWl9IdjdlVXAydXVncHNxOTFnM0k1N1NFZm5zUTdrWERnWm8tNEZoU084VGlBREluQmVHaWFhQklJU3l5MTAxTkNjM1E1SXQ1TE1OQi13LUVUR3V3TXNOQ25mWWVaUTlScVFObERfWWZKUEJDRkp0cVRDWXEzM1A4ZU5MTktZR2FjQUlEVjhVdzh1UXJoSG9FeTNGdkFKZTFHMDBfSXhrQTYzeFpS0gHrAUFVX3lxTE5KNjR3Q3lzVXBzOWUzdmpfSmhaSDdNTDlaS1Rja3RNc1pqNGtMOEYwVmZPTjdhNHRMRGZrcWVtZEpZNC1vcjctRHFNdk9iV0FxYUpXSFZremFWTWVEWnVNYndpMzhuWWJSOS05eTMwRFUwQ0FFNUc1ZmZydWQyT3Qxa05QeGk1YUdubVlYYnAxeEpUS2ZudklmaklTUndFN1dmRkNkWGlSOGhOZjJibnpUU254TUJVZlZJT3h0S2tVMTk2V19wMG9lSElmMDk1ZmlrVkc2cTZmS3N1YS0xaXhjWDk0Z3o3MmJfNWs?oc=5
+- Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa1FwWEFXT3lqZU9mb2hyUEtILTNfUlpEYjh4Zkc1aGJGUXRsZXpBTldmdjFQcEJCblBYRVkwYmZtdkVFS2l4Sm9VT1Q1YUdXNmNDVXRrcUVubjEwWGlQUmxNUDdJeFFkRnpxWXdyMWZmQnl0Z3pSVGpQMVp5OHZOLTV5ZHpDZE0yclRTZk1SVDVEVGw5Q3oweFRaUVJJVXJPUTZSNGFqQnlRTVh0U1R0Q3FYSXNrMmxOS3ZnT1o5NmtxbjRCWG5DWnhZM0dWc0tnWEVjVlNR?oc=5
 
 ## Conclusão para o próximo aporte
 
