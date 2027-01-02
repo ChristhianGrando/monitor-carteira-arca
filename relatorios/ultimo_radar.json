@@ -1,26 +1,72 @@
 [
   {
-    "titulo": "Banco Central cria novas regras para identificar consumidores superendividados - G1",
-    "resumo": "Banco Central cria novas regras para identificar consumidores superendividados G1",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON3BMaWhsWVExSDlTcXdJdENfZ1ppVzZYLTROVElkSGRkMV9GMmQ1dVBLMlJLNUxjWXNIdmJVV244WXk4UmFMYjdSU2lqQTdIWnBQRG1WcXd3TzJ3bloxZFBxekY1c2JRUEo0MmNNZ3c0blhmS3A2blp4SGhpckRseUlGU2xCSG9WZmtnU000T1NDVHlEaVlEU3JuOGRRY3hscFhpU3B6ajRMRDFBNmJ4dXdtR2FHZzMtWG9oaE1xYWxOdGh3eVd4TmxqYnVjeXdBdUJPR1FTWnVudXFPSUhOeXZCY1lmQ2ZfbjU00gH6AUFVX3lxTE01Y05aS1E0RXBCbTVSd1VMSXNVT29ZUEdHbTZQX3lxaTdOOXVzWlBHcUo0OVBUWUpUZVpaMlNpTTd5eVk0X29kRmNjX3JmRjhNTGcyckJvTnE4d0ZxU3diQXF6Ri1XS0VCaFJ5YmEtZVlscllHUTV1OFlZTjREX0hnT0pTeTVtbEI5bmZ1dlBSTHVzSTIxdENMeTNmOXE3RXhJZ01ZZlp6em5jRTNQTEdLUnN1TmVSb0JyUzc0M2lwQkxFTEJCWHlmbzlmdVhfdHZBZzdZS29JOU1Cbi1nVUdPVEJCQWdwcDZqSGZhcGpNbFB1WjFGdkpybHc?oc=5",
-    "fonte": "G1",
-    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
-    "chave": "138bc3cad6f6095b0e8ca92aee27e6ba5622141d34fd61d7e6846b1ccc51d91a",
+    "titulo": "Alta de juros nos países ricos dificulta queda da Selic em 2027 - Poder360",
+    "resumo": "Alta de juros nos países ricos dificulta queda da Selic em 2027 Poder360",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNoRU5CYkxBUXFjZ1VURDFCSnVSSjNyT2pOdHBqWElEWEVBVDZFQ3dSYnpMVzlidEttbGFhR3htVU9FT2Exa2FRcVpjS2hlc3JRQTRiS2E1Nk51cFh5UzNnTnhLWnB4NENlSDdJRnRscm9RQnVBY1BhTEpBOGlEa1JvYVdlS3pVUzRmT3UtckszTk9ZbkJiYktySmhpSjFxRS1wQmhQdDZYaFk?oc=5",
+    "fonte": "Poder360",
+    "consulta": "Ibovespa OR IBOB11 OR BOVA11 OR Selic OR Copom OR IPCA",
+    "chave": "04b5f590e48e24e92c1d155cdfe869682b888f98652dbf5ed4c3620da2981409",
     "ativos": [
+      "IBOB11",
       "KNCR11",
       "CDB 100% CDI"
     ],
     "classes": [
+      "Ações Brasil",
       "Caixa / Reserva",
       "Real Estate / FIIs"
     ],
-    "score": 11,
+    "score": 15,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de oportunidade/compra/desconto",
+      "envolve macroeconomia/juros/dólar",
+      "afeta a classe mais abaixo da meta: Caixa / Reserva"
+    ],
+    "tipo": "Oportunidade de estudo",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Banco Central endurece monitoramento do crédito rotativo em 2027 - TCM Notícia",
+    "resumo": "Banco Central endurece monitoramento do crédito rotativo em 2027 TCM Notícia",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb21HNWY1MjZ4V1VabVlRNkgzM0FwdEtJR056cUdVcHdYeDRUWFFyaGU0V04yYk9nX2hpM25XM3FveEV2M0NnTkVDQ000NmNxZzBYYnM5S0o2Z0w3YnFRM0xfZ21CWDNlbnp6YjVaZkY4NTFrczZfZnBnN0N6MkI4X0w4TVpkd25FRzdJeEZVSVFRRXdGNTFIU292T004RWtsQ0E?oc=5",
+    "fonte": "TCM Notícia",
+    "consulta": "CDI OR Selic OR Banco Central OR Copom OR IPCA",
+    "chave": "c5ab5eda35ad17b60b027296e59126e90fd71f636fda7f8d256eaa0c500e8b4c",
+    "ativos": [
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Caixa / Reserva"
+    ],
+    "score": 10,
     "motivos": [
       "cita ativos ou temas ligados à sua carteira",
       "envolve macroeconomia/juros/dólar",
       "afeta a classe mais abaixo da meta: Caixa / Reserva"
     ],
     "tipo": "Acompanhamento",
+    "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
+  },
+  {
+    "titulo": "Projeto Meridian: Elon Musk integra iniciativa do Pentágono para estudar as guerras do futuro - Defesa em Foco",
+    "resumo": "Projeto Meridian: Elon Musk integra iniciativa do Pentágono para estudar as guerras do futuro Defesa em Foco",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeFBpbEtCWTl6TngxQ0J1MnAzdzFZVEh0RGU3NFFYMWdVcXp5MW5PeVNiUzVUN0h3RGNGYklhc3N0LXdTR2pYbGZLSTFxT0R5cm1SVUNkcWxLcTBvOUE1WlJ5UGZyaWZEYkkzcS05Z294N1dNVmctd0pMUFY4czRaa01HMEhVX1JhOW95R2lVYlpjVks5M3laOHRzcGJ1REw5UkNWSExjQjgtMGpSMjlBWkFVSWdDS29wZERiOVNiRnpNcXc?oc=5",
+    "fonte": "Defesa em Foco",
+    "consulta": "SPCX34 OR SpaceX OR Starlink OR Elon Musk OR Starship",
+    "chave": "33c0eb21b46b7b61c48c7e373105fb9b4623520b472037f8e1b20b645200db37",
+    "ativos": [
+      "SPCX34"
+    ],
+    "classes": [
+      "Ativos Internacionais"
+    ],
+    "score": 9,
+    "motivos": [
+      "cita ativos ou temas ligados à sua carteira",
+      "tem linguagem de risco/queda/alerta"
+    ],
+    "tipo": "Risco / Atenção",
     "acao": "Caixa/Reserva está abaixo de 20%. Mesmo com oportunidades, priorizar recompor CDB 100% CDI nos próximos aportes, salvo se você já tiver reserva fora do BTG."
   }
 ]
