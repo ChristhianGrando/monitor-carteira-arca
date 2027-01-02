@@ -1,23 +1,6 @@
 [
   {
     "data_envio": "2026-10-16 01:20:50",
-    "chave": "e1d540098673da6b727aca6f23604908bd5f429fcfaa8e02967085ffc33a2be9",
-    "titulo": "Fechamento (15/10) | Terceira queda seguida: Ibovespa recua 1,06%; dólar sobe a R$ 5,0868 - InvesTalk",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IOG1uYTl4elJSTUNXWHpLS3BCOHMwVXo3eGltZnFtbDRUQ093YWVoUUlXY296QzZFY2s1T3JOa2dCMFpNaEppRmlxZlNOblNERFUtZi1GZTd2MWdrMEIyRzd1aklPVENjR3hmT21oQkhJNHN3emc?oc=5",
-    "fonte": "InvesTalk",
-    "score": 11,
-    "tipo": "Oportunidade de estudo",
-    "ativos": [
-      "IBOB11",
-      "WRLD11"
-    ],
-    "classes": [
-      "Ativos Internacionais",
-      "Ações Brasil"
-    ]
-  },
-  {
-    "data_envio": "2026-10-16 01:20:50",
     "chave": "6f56f48cc644c39a515c6bc4aed62e94a4dbb21a4438e40cb71282833a1e7d45",
     "titulo": "Ibovespa cai mais de 1% com cenário eleitoral; dólar sobe a R$ 5,08 - CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSm1KOFZZY1FMcHlkYUJrY0JpRUd5NXhxekhpYmZFWWs3cXplV0hhOEtOTThwakFFMXRydkhuclhYV2VJOFlnbklFdnlSUjlHRDMxRjBXZHR3VmsxT2VUdnJSUEhxM3lyUUxRY3hLNGVlalNXajRaN1ZFUnBEcFlCOFRUS044UE9IdjREMzlOUlVXUTN5eW02NGtHNFNoV203czRjNg?oc=5",
@@ -17245,6 +17228,25 @@
     ],
     "classes": [
       "Ativos Internacionais"
+    ]
+  },
+  {
+    "data_envio": "2027-01-02 19:27:36",
+    "chave": "7aded70b4efd201a51ea994b565f7d7cf371880d6c50c04ca6d129b117754388",
+    "titulo": "Tesouro Prefixado ou IPCA+: qual pode se destacar em 2027? - BPMoney",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHduM1VOeXVQaFg4OWNuajdQYk9nVC1HdjBJV1p0eVhDeHJiWHZYQWdsaHo3MlFUVlNDU3o3cUIwVFNTc3U3VG5uaVNsbkR0UnZIbHVvUllsakV3QnhIMS1zMlI1bXhnOGtmZGNsd3JXV2kzTzFGQ3RkdFlWendUZTQ3TjdJaFlvdVNBSWMxZkp1QQ?oc=5",
+    "fonte": "BPMoney",
+    "score": 12,
+    "tipo": "Acompanhamento",
+    "ativos": [
+      "IBOB11",
+      "KNCR11",
+      "CDB 100% CDI"
+    ],
+    "classes": [
+      "Ações Brasil",
+      "Caixa / Reserva",
+      "Real Estate / FIIs"
     ]
   }
 ]
